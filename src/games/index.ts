@@ -5,6 +5,7 @@ import { context, int, mix, pick, shuffle, unique, type Ball, type Claim, type C
 import { numberRiddles, numbers } from "./skills/numbers";
 import * as op from "./skills/operations";
 import * as fr from "./skills/fractions";
+import { g1GameIds, grade1Deck, grade1Games, hasGrade1Games, type G1Deck } from "./grade-1";
 
 /** What each grade 5 topic practises, keyed by its URL slug. */
 const grade5: Record<string, Skill> = {
@@ -40,11 +41,13 @@ const grade5: Record<string, Skill> = {
 
 const skills: Partial<Record<number, Record<string, Skill>>> = { 5: grade5 };
 
-export const gameIds = ["blocks", "star", "show", "delivery", "memory", "balloons", "detective"] as const;
+/** Games of grades 5 and up; grade 1 has its own picture games (./grade-1). */
+const classicIds = ["blocks", "star", "show", "delivery", "memory", "balloons", "detective"] as const;
+export const gameIds = [...classicIds, ...g1GameIds] as const;
 export type GameId = (typeof gameIds)[number];
 export const isGameId = (v: string): v is GameId => (gameIds as readonly string[]).includes(v);
 
-export const hasGames = (grade: number, slug: string) => !!skills[grade]?.[slug];
+export const hasGames = (grade: number, slug: string) => (grade === 1 ? hasGrade1Games(slug) : !!skills[grade]?.[slug]);
 
 /** Questions in one round of the question games. */
 const ROUNDS = 15;
@@ -55,8 +58,10 @@ export const gameName = (grade: number, slug: string, game: GameId) =>
   game === "memory" && skills[grade]?.[slug]?.written ? ("write" as const) : game;
 
 /** The games a topic offers (blocks only where place value is studied). */
-export const gamesFor = (grade: number, slug: string) =>
-  gameIds.filter((id) => hasGames(grade, slug) && (id !== "blocks" || !!skills[grade]![slug].blocks));
+export const gamesFor = (grade: number, slug: string): GameId[] =>
+  grade === 1
+    ? grade1Games(slug)
+    : classicIds.filter((id) => hasGames(grade, slug) && (id !== "blocks" || !!skills[grade]![slug].blocks));
 
 /**
  * The topic's own skill plus the skills of every topic BEFORE it in the
@@ -91,8 +96,9 @@ function fewer(options: string[], answer: number, count: number) {
   return { options: left, answer: left.indexOf(right) };
 }
 
-/** The "learn first" cards of a topic. */
+/** The "learn first" cards of a topic (none in grade 1: its games are pictures, learnt in the lesson). */
 export function lessonFor(grade: number, slug: string, locale: Locale, game: GameId): Lesson[] {
+  if (grade === 1) return [];
   return bookDeep(studied(grade, slug).own.learn(context(locale), game));
 }
 
@@ -105,7 +111,8 @@ export type Deck =
   | { game: "write"; cards: Written[] }
   | { game: "blocks"; columns: number; tasks: number[] }
   | { game: "balloons"; waves: Ball[][] }
-  | { game: "detective"; claims: Claim[] };
+  | { game: "detective"; claims: Claim[] }
+  | G1Deck;
 
 /** A fresh, random set of rounds. Call from event handlers only. */
 export function buildDeck(game: GameId, grade: number, slug: string, locale: Locale): Deck {
@@ -182,6 +189,8 @@ export function buildDeck(game: GameId, grade: number, slug: string, locale: Loc
           }),
         };
       }
+      default:
+        return grade1Deck(game, slug, locale);
     }
   })();
   return bookDeep(deck);

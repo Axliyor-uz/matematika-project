@@ -44,4 +44,11 @@ export const gameArt = {
   memory: { main: icon("puzzle-piece-48"), a: icon("apps-32"), b: icon("search-sparkle-32"), ...pink },
   balloons: { main: icon("add-starburst-48"), a: icon("heart-32"), b: icon("weather-sunny-low-48"), ...warm },
   detective: { main: icon("search-sparkle-48"), a: icon("checkmark-circle-32"), b: icon("dismiss-circle-32"), ...blue },
+  // Grade 1 picture games
+  find: { main: icon("search-sparkle-48"), a: icon("star-32"), b: icon("lightbulb-32"), ...warm },
+  odd: { main: icon("question-circle-48"), a: icon("dismiss-circle-32"), b: icon("checkmark-circle-32"), ...pink },
+  next: { main: icon("data-trending-48"), a: icon("arrow-square-32"), b: icon("star-32"), ...green },
+  sort: { main: icon("apps-48"), a: icon("food-32"), b: icon("checkmark-circle-32"), ...blue },
+  count: { main: icon("food-48"), a: icon("number-symbol-square-32"), b: icon("add-circle-32"), ...warm },
+  pairs: { main: icon("puzzle-piece-48"), a: icon("apps-32"), b: icon("heart-32"), ...pink },
 } satisfies Record<string, Art>;

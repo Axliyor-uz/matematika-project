@@ -44,6 +44,20 @@ const wordProblems = (page: number, slug: string, subtitle: Localized): Lesson =
 });
 
 export const gradeTopics: Partial<Record<number, Chapter[]>> = {
+  // "Matematika", 1-sinf, I qism (I. V. Repyova) — darslar 1–5.
+  1: [
+    {
+      title: { uz: "I qism", ru: "Часть I", en: "Part I" },
+      page: 4,
+      lessons: [
+        { title: { uz: "Predmetlarning xossalari", ru: "Свойства предметов", en: "Properties of objects" }, page: 4, slug: "object-properties" },
+        { title: { uz: "Oʻxshashlik va farq", ru: "Сходство и различие", en: "Similarity and difference" }, page: 6, slug: "similarity-difference" },
+        { title: { uz: "Predmetlarning joylashishi", ru: "Расположение предметов", en: "Position of objects" }, page: 8, slug: "object-positions" },
+        { title: { uz: "Predmetlar sanogʻi", ru: "Счёт предметов", en: "Counting objects" }, page: 10, slug: "counting-objects" },
+        { title: { uz: "Yassi va hajmli shakllar", ru: "Плоские и объёмные фигуры", en: "Flat and solid shapes" }, page: 12, slug: "flat-solid-shapes" },
+      ],
+    },
+  ],
   5: [
     {
       title: { uz: "Natural sonlar", ru: "Натуральные числа", en: "Natural numbers" },

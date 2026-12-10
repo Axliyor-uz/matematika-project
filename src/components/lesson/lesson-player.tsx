@@ -44,8 +44,8 @@ export type StepApi = {
 };
 
 export type LessonStep = {
-  /** Task number as printed in the textbook. */
-  task: number;
+  /** Task number as printed in the textbook; none for the unnumbered warm-up in a page's header. */
+  task?: number;
   /** Sub-part of the task, e.g. "a" for a), b) … */
   part?: string;
   title: string;
@@ -276,7 +276,7 @@ export function LessonPlayer({
               ) : (
                 <>
                   <div className="flex items-start gap-3">
-                    <TaskBadge n={step.task} />
+                    {step.task !== undefined && <TaskBadge n={step.task} />}
                     {step.part && (
                       <span className="mt-1 grid h-8 min-w-8 shrink-0 place-items-center rounded-full bg-book-sky px-2 text-base font-black text-book-sky-ink sm:mt-1.5">
                         {step.part})
@@ -286,7 +286,7 @@ export function LessonPlayer({
                       {keepNumbers(step.title)}
                     </h1>
                   </div>
-                  <p className="mt-2 flex items-center gap-2 pl-12 text-[15px] font-semibold text-ink-2 sm:pl-13 sm:text-base">
+                  <p className={cn("mt-2 flex items-center gap-2 text-[15px] font-semibold text-ink-2 sm:text-base", step.task !== undefined && "pl-12 sm:pl-13")}>
                     <HandTapIcon size={20} weight="duotone" className="shrink-0 text-book-orange" />
                     {keepNumbers(step.hint)}
                   </p>

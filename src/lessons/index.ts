@@ -4,6 +4,11 @@ import type { LessonLabels } from "@/components/lesson/lesson-player";
 import { gradeTopics } from "@/content/topics";
 import { workbookFor } from "@/content/workbook";
 import { hasGames } from "@/games";
+import { ObjectProperties } from "./grade-1/object-properties";
+import { SimilarityDifference } from "./grade-1/similarity-difference";
+import { ObjectPositions } from "./grade-1/object-positions";
+import { CountingObjects } from "./grade-1/counting-objects";
+import { FlatSolidShapes } from "./grade-1/flat-solid-shapes";
 import { Recall100000 } from "./grade-5/recall-100000";
 import { WorkbookEslang } from "./grade-5/workbook-eslang";
 
@@ -14,6 +19,11 @@ const key = (grade: number, slug: string) => `${grade}/${slug}`;
 
 /** Interactive textbook lessons, keyed "<grade>/<topic slug>". */
 export const lessons: Record<string, ComponentType<LessonProps>> = {
+  "1/object-properties": ObjectProperties,
+  "1/similarity-difference": SimilarityDifference,
+  "1/object-positions": ObjectPositions,
+  "1/counting-objects": CountingObjects,
+  "1/flat-solid-shapes": FlatSolidShapes,
   "5/recall-100000": Recall100000,
 };
 

@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useLayoutEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
@@ -35,6 +36,12 @@ import { WriteGame } from "./write";
 import { BlocksGame } from "./blocks";
 import type { GameProps, PlayLabels } from "./types";
 
+// Grade 1 picture games, loaded only when one is played (they bring their pictures with them).
+const PickGame = dynamic(() => import("./pick-game").then((m) => m.PickGame));
+const SortGame = dynamic(() => import("./sort-game").then((m) => m.SortGame));
+const CountGame = dynamic(() => import("./count-game").then((m) => m.CountGame));
+const PairsGame = dynamic(() => import("./pairs-game").then((m) => m.PairsGame));
+
 const emoji: Record<GameId, EmojiName> = {
   blocks: "books",
   star: "glowingStar",
@@ -43,6 +50,12 @@ const emoji: Record<GameId, EmojiName> = {
   memory: "sparkles",
   balloons: "partyPopper",
   detective: "lightBulb",
+  find: "pointer",
+  odd: "thinkingFace",
+  next: "sparkles",
+  sort: "books",
+  count: "abacus",
+  pairs: "starStruck",
 };
 
 type Result = { right: number; total: number; points?: number };
@@ -102,7 +115,8 @@ export function GamePlayer({
     // Show "0/15" from the first question on.
     const total =
       dealt.game === "star" || dealt.game === "show" ? dealt.questions.length
-      : dealt.game === "delivery" ? dealt.rounds.length
+      : dealt.game === "delivery" || dealt.game === "find" || dealt.game === "odd" || dealt.game === "next" || dealt.game === "count" ? dealt.rounds.length
+      : dealt.game === "sort" ? dealt.rounds.reduce((n, r) => n + r.items.length, 0)
       : dealt.game === "detective" ? dealt.claims.length
       : 0;
     setStep({ done: 0, total });
@@ -206,12 +220,12 @@ export function GamePlayer({
               </motion.div>
               <p className="mt-8 font-extrabold tracking-wide text-book-orange uppercase">{book(topic)}</p>
               <h1 className="mt-1 text-3xl font-black text-balance sm:text-[2.6rem]">{name.title}</h1>
-              <p className="mt-3 max-w-md text-lg font-semibold text-ink-2">{name.text}</p>
-              <p className="mt-2 max-w-md text-sm font-semibold text-ink-3">{play.note}</p>
               <Button variant="game" size="game" onClick={() => {
                   // Games fill the whole screen (not available on iPhone, where the page is already full-window).
                   if (fs.supported) fs.enter();
-                  setLearning(true);
+                  // Topics without "learn first" cards start right away.
+                  if (lessonFor(grade, slug, locale, game).length) setLearning(true);
+                  else start();
                 }} className="mt-8 w-full max-w-xs">
                 <PlayIcon weight="fill" />
                 {labels.start}
@@ -229,6 +243,10 @@ export function GamePlayer({
               {deck.game === "blocks" && <BlocksGame {...props} columns={deck.columns} tasks={deck.tasks} />}
               {deck.game === "balloons" && <BalloonGame {...props} waves={deck.waves} />}
               {deck.game === "detective" && <DetectiveGame {...props} claims={deck.claims} />}
+              {(deck.game === "find" || deck.game === "odd" || deck.game === "next") && <PickGame {...props} rounds={deck.rounds} />}
+              {deck.game === "sort" && <SortGame {...props} rounds={deck.rounds} />}
+              {deck.game === "count" && <CountGame {...props} rounds={deck.rounds} />}
+              {deck.game === "pairs" && <PairsGame {...props} pairs={deck.pairs} />}
             </div>
           )}
         </div>
