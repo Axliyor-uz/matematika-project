@@ -33,14 +33,44 @@ export type SortRound = { say: string; bins: Bin[]; items: { pic: Pic; bin: numb
 /** Count the pictures like `icon` in the scene. */
 export type CountRound = { say: string; icon: Pic; scene: { pic: Pic; target: boolean }[]; answer: number };
 
-export const g1GameIds = ["find", "odd", "next", "sort", "count", "pairs"] as const;
+/** A square of a board: [column, row], counted from the top left. */
+export type Cell = [number, number];
+export type PathHero = "rabbit" | "hedgehog" | "mouse" | "bear";
+/** Lead the animal to its food: build a row of arrows, then let it walk. */
+export type PathRound = {
+  say: string;
+  hero: PathHero;
+  cols: number;
+  rows: number;
+  start: Cell;
+  goal: Cell;
+  /** Stones and trees: the animal cannot walk through them. */
+  blocks: Cell[];
+  /** The shortest way, in steps. */
+  best: number;
+  /** The most arrows the row takes. */
+  max: number;
+};
+/** The words of the path game's buttons and messages. */
+export type PathWords = {
+  go: string;
+  undo: string;
+  clear: string;
+  empty: string;
+  bump: string;
+  short: string;
+  dirs: Record<Dir, string>;
+};
+
+export const g1GameIds = ["find", "odd", "next", "sort", "count", "pairs", "path"] as const;
 export type G1Game = (typeof g1GameIds)[number];
 
 export type G1Deck =
   | { game: "find" | "odd" | "next"; rounds: PickRound[] }
   | { game: "sort"; rounds: SortRound[] }
   | { game: "count"; rounds: CountRound[] }
-  | { game: "pairs"; pairs: [Pic, Pic][] };
+  | { game: "pairs"; pairs: [Pic, Pic][] }
+  | { game: "path"; rounds: PathRound[]; words: PathWords };
 
 type Topic = {
   find?: (c: Ctx) => PickRound;
@@ -49,6 +79,7 @@ type Topic = {
   sort?: (c: Ctx) => SortRound;
   count?: (c: Ctx) => CountRound;
   pairs?: (c: Ctx) => [Pic, Pic][];
+  path?: (c: Ctx) => PathRound;
 };
 
 type Words = [string, string, string];
@@ -249,35 +280,6 @@ const similarity: Topic = {
     const unit = pick(c.by([[0, 1]], [[0, 0, 1], [0, 1, 1]], [[0, 1, 2], [2, 1, 0]]));
     return pattern(c.t("Davom ettiring: navbatdagi rasm qanday boʻladi?", "Продолжите: какой будет следующая картинка?", "Continue: what comes next?"), el, unit, c.by(6, 6, 7));
   },
-  sort: (c) => {
-    const half = shuffle(Array.from({ length: 6 }, (_, i) => i % 2));
-    if (c.level === 1)
-      return {
-        say: c.t("Katta va kichik narsalarni ajrating.", "Разложите большие и маленькие предметы.", "Sort the big and the small things."),
-        bins: [
-          { label: c.t("Katta", "Большие", "Big"), pic: shape("circle", "none", 1) },
-          { label: c.t("Kichik", "Маленькие", "Small"), pic: shape("circle", "none", 0.45) },
-        ],
-        items: half.map((bin) => ({ pic: thing(pick(everyday), bin ? 0.45 : 1), bin })),
-      };
-    if (c.level === 2)
-      return {
-        say: c.t("Baland va past minoralarni ajrating.", "Разложите высокие и низкие башни.", "Sort the tall and the low towers."),
-        bins: [
-          { label: c.t("Baland", "Высокие", "Tall"), pic: { kind: "tower", height: 1, width: 0.4, color: "orange" } },
-          { label: c.t("Past", "Низкие", "Low"), pic: { kind: "tower", height: 0.2, width: 0.4, color: "orange" } },
-        ],
-        items: half.map((bin) => ({ pic: { kind: "tower", height: bin ? 0.1 + Math.random() * 0.25 : 0.8 + Math.random() * 0.2, width: Math.random(), color: pick(paints) }, bin })),
-      };
-    return {
-      say: c.t("Uzun va qisqa tasmalarni ajrating.", "Разложите длинные и короткие ленты.", "Sort the long and the short ribbons."),
-      bins: [
-        { label: c.t("Uzun", "Длинные", "Long"), pic: { kind: "ribbon", length: 1, width: 0.4, color: "red" } },
-        { label: c.t("Qisqa", "Короткие", "Short"), pic: { kind: "ribbon", length: 0.3, width: 0.4, color: "red" } },
-      ],
-      items: half.map((bin) => ({ pic: { kind: "ribbon", length: bin ? 0.2 + Math.random() * 0.2 : 0.85 + Math.random() * 0.15, width: Math.random(), color: pick(paints) }, bin })),
-    };
-  },
 };
 
 /* ---- 3-dars. Predmetlarning joylashishi: tepada, pastda, chapda, oʻngda ---- */
@@ -295,6 +297,77 @@ const dirWords: Record<Dir, Words> = {
   up: ["tepa", "вверх", "up"],
   down: ["past", "вниз", "down"],
 };
+
+/* The path game: boards, and the shortest way across them. */
+
+export const steps: Record<Dir, Cell> = { left: [-1, 0], right: [1, 0], up: [0, -1], down: [0, 1] };
+const same2 = (a: Cell, b: Cell) => a[0] === b[0] && a[1] === b[1];
+
+/** Steps of the shortest way from `a` to `b` around the blocks, or -1 if there is none. */
+function shortest(cols: number, rows: number, blocks: Cell[], a: Cell, b: Cell) {
+  const seen = new Set([a.join()]);
+  let wave: Cell[] = [a];
+  for (let n = 0; wave.length; n++) {
+    if (wave.some((c) => same2(c, b))) return n;
+    const next: Cell[] = [];
+    for (const [x, y] of wave)
+      for (const [dx, dy] of Object.values(steps)) {
+        const c: Cell = [x + dx, y + dy];
+        if (c[0] < 0 || c[1] < 0 || c[0] >= cols || c[1] >= rows || seen.has(c.join()) || blocks.some((k) => same2(k, c))) continue;
+        seen.add(c.join());
+        next.push(c);
+      }
+    wave = next;
+  }
+  return -1;
+}
+
+/** Is the straight way along `first`, then along the other side, free? */
+function freeCorner(blocks: Cell[], [x0, y0]: Cell, [x1, y1]: Cell, first: "x" | "y") {
+  const way: Cell[] = [];
+  const turn: Cell = first === "x" ? [x1, y0] : [x0, y1];
+  for (const [[ax, ay], [bx, by]] of [[[x0, y0], turn], [turn, [x1, y1]]] as [Cell, Cell][])
+    for (let x = Math.min(ax, bx); x <= Math.max(ax, bx); x++) for (let y = Math.min(ay, by); y <= Math.max(ay, by); y++) way.push([x, y]);
+  return !way.some((c) => blocks.some((k) => same2(k, c)));
+}
+
+const heroes: { hero: PathHero; say: Words }[] = [
+  { hero: "rabbit", say: ["Quyonni sabziga olib boring.", "Доведите зайца до морковки.", "Lead the rabbit to the carrot."] },
+  { hero: "hedgehog", say: ["Tipratikanni olmaga olib boring.", "Доведите ёжика до яблока.", "Lead the hedgehog to the apple."] },
+  { hero: "mouse", say: ["Sichqonni pishloqqa olib boring.", "Доведите мышку до сыра.", "Lead the mouse to the cheese."] },
+  { hero: "bear", say: ["Ayiqni asalga olib boring.", "Доведите медведя до мёда.", "Lead the bear to the honey."] },
+];
+
+/**
+ * Level 1: a straight way on a small board. Level 2: the way turns once.
+ * Level 3: stones and trees stand in the way.
+ */
+function pathRound(c: Ctx): PathRound {
+  const [cols, rows] = c.by<Cell>([4, 3], [4, 4], [5, 4]);
+  const cell = (): Cell => [int(0, cols - 1), int(0, rows - 1)];
+  const { hero, say: words } = pick(heroes);
+  for (;;) {
+    const start = cell();
+    const goal = cell();
+    const dx = Math.abs(goal[0] - start[0]);
+    const dy = Math.abs(goal[1] - start[1]);
+    if (c.level === 1 ? (dx && dy) || dx + dy < 2 : !dx || !dy || dx + dy < 3) continue;
+    const blocks: Cell[] = [];
+    if (c.level === 3) {
+      const n = int(3, 4);
+      while (blocks.length < n) {
+        const k = cell();
+        if (!same2(k, start) && !same2(k, goal) && !blocks.some((b) => same2(b, k))) blocks.push(k);
+      }
+      // Stones must stand in the way: at least one of the two plain corners is closed.
+      if (freeCorner(blocks, start, goal, "x") && freeCorner(blocks, start, goal, "y")) continue;
+    }
+    const best = shortest(cols, rows, blocks, start, goal);
+    // No way at all, or one too long for a first-grader.
+    if (best < 0 || best > 7) continue;
+    return { say: say(c, words), hero, cols, rows, start, goal, blocks, best, max: Math.min(best + 4, 12) };
+  }
+}
 
 const positions: Topic = {
   find: (c) => {
@@ -366,6 +439,7 @@ const positions: Topic = {
       items: shuffle(Array.from({ length: count }, (_, i) => i % ways.length)).map((bin) => ({ pic: { kind: "arrow", dir: ways[bin] }, bin })),
     };
   },
+  path: pathRound,
 };
 
 /* ---- 4-dars. Predmetlar sanogʻi: 1–9 ---- */
@@ -517,6 +591,7 @@ export const grade1Games = (slug: string) => g1GameIds.filter((g) => topics[slug
 
 const pickLevels: Level[] = [1, 1, 1, 2, 2, 2, 3, 3, 3, 3];
 const countLevels: Level[] = [1, 1, 2, 2, 2, 3, 3, 3];
+const pathLevels: Level[] = [1, 1, 2, 2, 2, 3, 3, 3];
 const same = (x: unknown) => [JSON.stringify(x)];
 
 /** A fresh, random deck. Call from event handlers only. */
@@ -536,5 +611,26 @@ export function grade1Deck(game: G1Game, slug: string, locale: Locale): G1Deck {
       return { game, rounds: unique(countLevels.length, (i) => topic.count!(at(countLevels)(i)), same) };
     case "pairs":
       return { game, pairs: topic.pairs!(context(locale)) };
+    case "path": {
+      const c = context(locale);
+      return {
+        game,
+        rounds: unique(pathLevels.length, (i) => topic.path!(at(pathLevels)(i)), same),
+        words: {
+          go: c.t("Yurish", "Вперёд", "Go"),
+          undo: c.t("Oxirgi strelkani oʻchirish", "Убрать последнюю стрелку", "Remove the last arrow"),
+          clear: c.t("Hammasini oʻchirish", "Убрать все стрелки", "Remove all arrows"),
+          empty: c.t("Strelkalarni bosib, yoʻlni tuzing.", "Нажимайте на стрелки и составьте путь.", "Tap the arrows to build the way."),
+          bump: c.t("Bu yerdan oʻtib boʻlmaydi. Strelkalarni tuzating.", "Здесь не пройти. Исправьте стрелки.", "You can't go there. Fix the arrows."),
+          short: c.t("Hali yetib bormadi. Strelkalarni tuzating.", "Ещё не дошли. Исправьте стрелки.", "Not there yet. Fix the arrows."),
+          dirs: {
+            left: c.t("Chapga", "Влево", "Left"),
+            right: c.t("Oʻngga", "Вправо", "Right"),
+            up: c.t("Tepaga", "Вверх", "Up"),
+            down: c.t("Pastga", "Вниз", "Down"),
+          },
+        },
+      };
+    }
   }
 }

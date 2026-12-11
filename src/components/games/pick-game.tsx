@@ -12,6 +12,9 @@ import { cn } from "@/lib/cn";
 import { Prompt } from "./prompt";
 import type { GameProps } from "./types";
 
+/** One size for the pattern and its choices, so that sizes can be compared. */
+const rowPic = "size-11 sm:size-16";
+
 /** How big a choice is drawn, by what it shows and where it stands. */
 function boxOf(pic: Pic, layout: PickRound["layout"]) {
   if (pic.kind === "ribbon") return "h-14 w-full px-3 sm:h-16";
@@ -68,7 +71,7 @@ export function PickGame({ rounds, locale, play, progress, finish }: GameProps &
       {r.row && (
         <Panel className="mt-5 flex-row flex-wrap items-center justify-center gap-2 py-4 sm:gap-3">
           {r.row.map((p, k) => (
-            <Picture key={k} pic={p} className="size-11 sm:size-16" />
+            <Picture key={k} pic={p} className={rowPic} />
           ))}
           <span className="grid size-11 place-items-center rounded-2xl border-2 border-dashed border-book-orange font-book text-3xl font-black text-book-orange sm:size-16">
             {solved ? <Picture pic={r.options[r.answer]} className="size-full" /> : "?"}
@@ -100,9 +103,9 @@ export function PickGame({ rounds, locale, play, progress, finish }: GameProps &
             state={solved ? (k === r.answer ? "right" : "dim") : wrong.k === k ? "wrong" : "idle"}
             shake={wrong.n}
             onClick={() => tap(k)}
-            className={boxOf(p, layout)}
+            className={r.row ? "p-3 sm:p-4" : boxOf(p, layout)}
           >
-            <Picture pic={p} className={p.kind === "car" ? "w-full" : "size-full"} />
+            <Picture pic={p} className={r.row ? rowPic : p.kind === "car" ? "w-full" : "size-full"} />
           </Tile>
         ))}
       </div>

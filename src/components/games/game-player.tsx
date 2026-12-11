@@ -41,6 +41,7 @@ const PickGame = dynamic(() => import("./pick-game").then((m) => m.PickGame));
 const SortGame = dynamic(() => import("./sort-game").then((m) => m.SortGame));
 const CountGame = dynamic(() => import("./count-game").then((m) => m.CountGame));
 const PairsGame = dynamic(() => import("./pairs-game").then((m) => m.PairsGame));
+const PathGame = dynamic(() => import("./path-game").then((m) => m.PathGame));
 
 const emoji: Record<GameId, EmojiName> = {
   blocks: "books",
@@ -56,6 +57,7 @@ const emoji: Record<GameId, EmojiName> = {
   sort: "books",
   count: "abacus",
   pairs: "starStruck",
+  path: "rabbitFace",
 };
 
 type Result = { right: number; total: number; points?: number };
@@ -115,7 +117,7 @@ export function GamePlayer({
     // Show "0/15" from the first question on.
     const total =
       dealt.game === "star" || dealt.game === "show" ? dealt.questions.length
-      : dealt.game === "delivery" || dealt.game === "find" || dealt.game === "odd" || dealt.game === "next" || dealt.game === "count" ? dealt.rounds.length
+      : dealt.game === "delivery" || dealt.game === "find" || dealt.game === "odd" || dealt.game === "next" || dealt.game === "count" || dealt.game === "path" ? dealt.rounds.length
       : dealt.game === "sort" ? dealt.rounds.reduce((n, r) => n + r.items.length, 0)
       : dealt.game === "detective" ? dealt.claims.length
       : 0;
@@ -247,6 +249,7 @@ export function GamePlayer({
               {deck.game === "sort" && <SortGame {...props} rounds={deck.rounds} />}
               {deck.game === "count" && <CountGame {...props} rounds={deck.rounds} />}
               {deck.game === "pairs" && <PairsGame {...props} pairs={deck.pairs} />}
+              {deck.game === "path" && <PathGame {...props} rounds={deck.rounds} words={deck.words} />}
             </div>
           )}
         </div>

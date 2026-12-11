@@ -51,4 +51,5 @@ export const gameArt = {
   sort: { main: icon("apps-48"), a: icon("food-32"), b: icon("checkmark-circle-32"), ...blue },
   count: { main: icon("food-48"), a: icon("number-symbol-square-32"), b: icon("add-circle-32"), ...warm },
   pairs: { main: icon("puzzle-piece-48"), a: icon("apps-32"), b: icon("heart-32"), ...pink },
+  path: { main: icon("pin-48"), a: icon("arrow-square-32"), b: icon("flag-32"), ...green },
 } satisfies Record<string, Art>;

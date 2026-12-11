@@ -119,6 +119,7 @@ const uz = {
       sort: { title: "Saralang", text: "Har bir rasmni oʻz savatiga soling." },
       count: { title: "Sanang", text: "Rasmlarni sanang va sonni bosing." },
       pairs: { title: "Juftini toping", text: "Kartalarni ochib, mos juftlarni toping." },
+      path: { title: "Yoʻlni koʻrsating", text: "Strelkalardan yoʻl tuzing va hayvonchani ovqatiga olib boring." },
     },
     hint: "Yordam",
     how: "Qanday yechiladi?",

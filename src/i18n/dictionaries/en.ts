@@ -121,6 +121,7 @@ const en: Dictionary = {
       sort: { title: "Sort it", text: "Put every picture into its basket." },
       count: { title: "Count", text: "Count the pictures and tap the number." },
       pairs: { title: "Find the pair", text: "Open the cards and find the matching pairs." },
+      path: { title: "Show the way", text: "Build a way out of arrows and lead the animal to its food." },
     },
     hint: "Hint",
     how: "Show me how",

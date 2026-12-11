@@ -11,6 +11,7 @@ import lightBulb from "@iconify-icons/fluent-emoji/light-bulb";
 import openBook from "@iconify-icons/fluent-emoji/open-book";
 import partyPopper from "@iconify-icons/fluent-emoji/party-popper";
 import pointer from "@iconify-icons/fluent-emoji/backhand-index-pointing-up";
+import rabbitFace from "@iconify-icons/fluent-emoji/rabbit-face";
 import sparkles from "@iconify-icons/fluent-emoji/sparkles";
 import starStruck from "@iconify-icons/fluent-emoji/star-struck";
 import thinkingFace from "@iconify-icons/fluent-emoji/thinking-face";
@@ -26,6 +27,7 @@ export const emojis = {
   openBook,
   partyPopper,
   pointer,
+  rabbitFace,
   sparkles,
   starStruck,
   thinkingFace,
