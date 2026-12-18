@@ -1,36 +1,103 @@
-import Link from "next/link";
+import { gradeLabel, grades, levels } from "@/content/education";
+import { gradeTopics } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LogoMark } from "./logo-mark";
-import { LocaleSwitcher } from "./locale-switcher";
-import { A11yMenu } from "./a11y-menu";
+import { hasTopic } from "@/lessons";
+import { MainNav } from "./nav/main-nav";
+import { gradeGroups } from "./nav/grade-groups";
+import type { NavData, SearchItem } from "./nav/types";
 
+/**
+ * Site header. Builds the menu and search data from real content on the
+ * server (grades with lessons, topics with pages) and hands it to the client
+ * navigation, so nothing in the menus points to a page that does not exist.
+ */
 export async function SiteHeader() {
   const [t, locale] = await Promise.all([getDictionary(), getLocale()]);
+  const base = `/${locale}`;
+  const fill = (template: string, n: number) => template.replace("{n}", String(n));
 
-  return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-paper/80 backdrop-blur-xl backdrop-saturate-150">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:h-[4.5rem] sm:px-6">
-        <Link
-          href={`/${locale}`}
-          aria-label={`${t.site.name} — ${t.nav.home}`}
-          className="group flex min-w-0 items-center gap-3"
-        >
-          <LogoMark />
-          <span className="flex min-w-0 flex-col leading-tight">
-            <span className="truncate text-[15px] font-semibold tracking-tight">
-              {t.site.name}
-            </span>
-            <span className="hidden truncate text-xs text-ink-3 sm:block">
-              {t.site.tagline}
-            </span>
-          </span>
-        </Link>
+  const groups = gradeGroups(t, locale);
 
-        <div className="flex shrink-0 items-center gap-2">
-          <A11yMenu labels={t.a11y} />
-          <LocaleSwitcher current={locale} label={t.nav.language} />
-        </div>
-      </div>
-    </header>
-  );
+  // Search index: levels, grades and every topic that has a page.
+  const items: SearchItem[] = [
+    ...levels.map((level) => ({
+      id: `level-${level}`,
+      group: "levels" as const,
+      title: t.levels[level].title,
+      meta: t.levels[level].meta,
+      href: `${base}/${level}`,
+      keywords: `${t.nav[level]} ${t.levels[level].description}`.toLowerCase(),
+      suggested: true,
+    })),
+    ...grades.map((n) => {
+      const chapters = gradeTopics[n];
+      const count = chapters?.reduce((sum, c) => sum + c.lessons.filter((l) => hasTopic(n, l.slug)).length, 0) ?? 0;
+      return {
+        id: `grade-${n}`,
+        group: "grades" as const,
+        title: gradeLabel(t.school.grade, n),
+        meta: count ? fill(t.school.topics, count) : t.nav.soon,
+        href: chapters ? `${base}/school/${n}` : `${base}/school`,
+        keywords: `${t.nav.school} ${n}`.toLowerCase(),
+        suggested: count > 0,
+      };
+    }),
+    ...Object.entries(gradeTopics).flatMap(([g, chapters]) => {
+      const n = Number(g);
+      return (chapters ?? []).flatMap((chapter) =>
+        chapter.lessons
+          .filter((l) => hasTopic(n, l.slug))
+          .map((l) => ({
+            id: `topic-${n}-${l.slug}`,
+            group: "topics" as const,
+            title: (l.subtitle ?? l.title)[locale],
+            meta: `${gradeLabel(t.school.grade, n)} · ${chapter.title[locale]}`,
+            href: `${base}/school/${n}/${l.slug}`,
+            keywords: `${l.title[locale]} ${chapter.title[locale]}`.toLowerCase(),
+          })),
+      );
+    }),
+  ];
+
+  const olympiadHref = `${base}#olympiad`;
+
+  const data: NavData = {
+    locale,
+    siteName: t.site.name,
+    homeHref: base,
+    closeLabel: t.lesson.close,
+    labels: { ...t.nav, a11y: t.a11y },
+    kindergarten: { href: `${base}/kindergarten` },
+    school: {
+      groups,
+      available: t.menu.school.available,
+      all: { key: "all", title: t.menu.school.all, href: `${base}/school` },
+    },
+    university: {
+      intro: t.menu.university.intro,
+      status: t.menu.university.status,
+      items: (["analysis", "algebra", "probability"] as const).map((key) => ({
+        key,
+        ...t.menu.university.subjects[key],
+        href: `${base}/university`,
+        soon: true,
+      })),
+      all: { key: "all", title: t.menu.university.all, href: `${base}/university` },
+    },
+    olympiad: {
+      title: t.menu.olympiad.title,
+      text: t.menu.olympiad.text,
+      status: t.home.olympiad.status,
+      items: (["prep", "practice", "archive", "contests"] as const).map((key) => ({
+        key,
+        ...t.menu.olympiad.items[key],
+        href: olympiadHref,
+        soon: true,
+      })),
+      about: { key: "about", title: t.menu.olympiad.about, href: olympiadHref },
+    },
+    search: { ...t.search, items },
+  };
+
+  return <MainNav data={data} />;
 }

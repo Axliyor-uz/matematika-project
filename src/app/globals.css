@@ -10,17 +10,67 @@
    ========================================================================== */
 
 @theme {
-  /* Neutrals */
-  --color-paper: #fff9ea;
-  --color-surface: #ffffff;
-  --color-ink: #0e1b2c;
-  --color-ink-2: #45556a;
-  --color-ink-3: #758396;
-  --color-line: #ece2c9;
+  /* ------------------------------------------------------------------
+     "Modern Mathematical Clarity" — semantic tokens.
+     Neutrals are warm (paper, not screen-white); ink leans green so it
+     sits with the brand. Contrast on paper: ink 14.5:1 · ink-2 7.6:1 ·
+     ink-3 4.7:1 · brand 6.1:1 (all AA for body text). ink-4 is decorative only.
+     ------------------------------------------------------------------ */
 
-  /* Brand (state blue, tuned for AA contrast on white) */
-  --color-brand: #0a6f9e;
-  --color-brand-soft: #e2f0f6;
+  /* Neutrals */
+  --color-paper: #faf9f6; /* page background */
+  --color-surface: #ffffff; /* cards, panels, menus */
+  --color-sunken: #f3f1ec; /* inset wells, hover on paper */
+  --color-ink: #1f2723; /* text: primary */
+  --color-ink-2: #47534d; /* text: body */
+  --color-ink-3: #65736b; /* text: secondary, captions */
+  --color-ink-4: #9aa59f; /* text: disabled, placeholders (non-essential only) */
+  --color-line: #e6e3db; /* hairlines, card borders */
+  --color-line-strong: #d3cfc4; /* input borders, dividers that must read */
+
+  /* Brand: deep forest green */
+  --color-brand: #176b55;
+  --color-brand-hover: #125a47;
+  --color-brand-active: #0d4a3a;
+  --color-brand-soft: #d8f0e5; /* primary container */
+  --color-brand-tint: #eef7f2; /* quiet green surface */
+  --color-brand-ink: #0b3b2e; /* text on brand-soft */
+
+  /* Accent: restrained gold — fills and markers, never body text.
+     Named "gold" because shadcn/ui owns the "accent" name (a neutral hover). */
+  --color-gold: #f5b942;
+  --color-gold-deep: #d9952a;
+  --color-gold-soft: #fdf1d6;
+  --color-gold-ink: #6b4700; /* text on gold / gold-soft */
+
+  /* Night: the Olympiad surface */
+  --color-night: #0f2b23;
+  --color-night-2: #163a2f;
+  --color-night-line: #2a4d42;
+  --color-night-ink: #e7efe9;
+  --color-night-ink-2: #a9bdb2;
+
+  /* Typography scale (fluid between 320px and 1440px) */
+  --text-display: clamp(2.5rem, 1.75rem + 3.4vw, 4.35rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 600;
+  --text-title: clamp(1.85rem, 1.4rem + 1.9vw, 2.85rem);
+  --text-title--line-height: 1.08;
+  --text-title--letter-spacing: -0.032em;
+  --text-title--font-weight: 600;
+  --text-heading: 1.3125rem;
+  --text-heading--line-height: 1.25;
+  --text-heading--letter-spacing: -0.018em;
+  --text-heading--font-weight: 600;
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-lead--line-height: 1.6;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.6;
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--line-height: 1.2;
+  --text-eyebrow--letter-spacing: 0.01em;
+  --text-eyebrow--font-weight: 600;
 
   /* Preschool: warm sunflower */
   --color-kinder: #e39500;
@@ -92,8 +142,10 @@
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
   --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
 
-  --shadow-card: 0 1px 2px rgb(14 27 44 / 0.04), 0 4px 16px -4px rgb(14 27 44 / 0.06);
-  --shadow-card-hover: 0 2px 4px rgb(14 27 44 / 0.04), 0 24px 48px -16px rgb(14 27 44 / 0.18);
+  --shadow-card: 0 1px 2px rgb(31 39 35 / 0.04), 0 4px 16px -4px rgb(31 39 35 / 0.06);
+  --shadow-card-hover: 0 2px 4px rgb(31 39 35 / 0.04), 0 24px 48px -16px rgb(31 39 35 / 0.18);
+  /* Menus and popovers: one crisp contact shadow + one soft ambient. */
+  --shadow-pop: 0 1px 2px rgb(31 39 35 / 0.06), 0 18px 48px -12px rgb(31 39 35 / 0.22);
 
   /* Entrance: works without JavaScript, so content never waits for hydration. */
   --animate-rise: rise 0.8s var(--ease-out-quart) both;
@@ -137,6 +189,8 @@
   /* Nunito has no ʻ ʼ (Uzbek oʻ, gʻ, taʼlim) — Onest supplies those glyphs. */
   --font-book: var(--font-nunito), var(--font-onest), ui-rounded, ui-sans-serif, sans-serif;
   --font-heading: var(--font-onest), ui-sans-serif, sans-serif;
+  /* Mathematical notation: STIX Two Text (italic variables, proper minus and ≤). */
+  --font-math: var(--font-stix), "STIX Two Math", "Cambria Math", "Times New Roman", serif;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -175,6 +229,8 @@
     -webkit-tap-highlight-color: transparent;
     text-rendering: optimizeLegibility;
     scroll-behavior: smooth;
+    /* In-page anchors land below the sticky header. */
+    scroll-padding-top: 5.5rem;
     @apply font-sans;
   }
 
@@ -185,7 +241,7 @@
   }
 
   ::selection {
-    background: color-mix(in oklab, var(--color-brand) 22%, transparent);
+    background: color-mix(in oklab, var(--color-brand) 20%, transparent);
   }
 
   :focus-visible {
@@ -224,7 +280,7 @@
 
 /* Fine dot grid for artwork panels, fading towards the edges. */
 @utility bg-dots {
-  background-image: radial-gradient(rgb(14 27 44 / 0.13) 1px, transparent 1.3px);
+  background-image: radial-gradient(rgb(31 39 35 / 0.13) 1px, transparent 1.3px);
   background-size: 18px 18px;
   mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 35%, transparent 80%);
 }
@@ -232,8 +288,8 @@
 /* Graph-paper background that fades out from the top. */
 @utility bg-graph {
   background-image:
-    linear-gradient(to right, rgb(14 27 44 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(14 27 44 / 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgb(23 107 85 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(23 107 85 / 0.07) 1px, transparent 1px);
   background-size: 32px 32px;
   background-position: -1px -1px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 30%, transparent 75%);
@@ -274,23 +330,51 @@
 
 /* shadcn/ui variables, mapped onto the site palette */
 :root {
-  --background: #fff9ea;
-  --foreground: #0e1b2c;
+  --background: #faf9f6;
+  --foreground: #1f2723;
   --card: #ffffff;
-  --card-foreground: #0e1b2c;
+  --card-foreground: #1f2723;
   --popover: #ffffff;
-  --popover-foreground: #0e1b2c;
-  --primary: #0e1b2c;
+  --popover-foreground: #1f2723;
+  --primary: #1f2723;
   --primary-foreground: #ffffff;
-  --secondary: #f6efdc;
-  --secondary-foreground: #0e1b2c;
-  --muted: #f6efdc;
-  --muted-foreground: #5d6b7d;
-  --accent: #f6efdc;
-  --accent-foreground: #0e1b2c;
+  --secondary: #f3f1ec;
+  --secondary-foreground: #1f2723;
+  --muted: #f3f1ec;
+  --muted-foreground: #65736b;
+  --accent: #f3f1ec;
+  --accent-foreground: #1f2723;
   --destructive: #d93a3f;
-  --border: #ece2c9;
-  --input: #ece2c9;
-  --ring: #0a6f9e;
+  --border: #e6e3db;
+  --input: #e6e3db;
+  --ring: #176b55;
   --radius: 0.625rem;
+}
+
+/* ==========================================================================
+   Homepage helpers
+   ========================================================================== */
+
+/* Fine graph paper for figure panels (no fade). */
+@utility bg-plot {
+  background-image:
+    linear-gradient(to right, rgb(23 107 85 / 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(23 107 85 / 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+/* Same grid in light lines, for the night (Olympiad) surface. */
+@utility bg-plot-night {
+  background-image:
+    linear-gradient(to right, rgb(231 239 233 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(231 239 233 / 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: -1px -1px;
+  mask-image: radial-gradient(ellipse 75% 85% at 70% 45%, #000 30%, transparent 80%);
+}
+
+/* Disclosure marker for <details>: hide the default triangle. */
+summary::-webkit-details-marker {
+  display: none;
 }

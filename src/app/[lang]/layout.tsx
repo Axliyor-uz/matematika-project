@@ -42,7 +42,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#fff9ea",
+  themeColor: "#faf9f6",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
@@ -52,6 +52,9 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
     <html
       lang={htmlLang[locale]}
       className={`${onest.variable} ${nunito.variable} antialiased`}
+      // globals.css sets smooth scrolling for in-page anchors; this tells Next.js
+      // to switch it off during route transitions.
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>

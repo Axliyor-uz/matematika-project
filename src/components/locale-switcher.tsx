@@ -21,15 +21,36 @@ function remember(locale: Locale) {
   document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=31536000; samesite=lax`;
 }
 
-export function LocaleSwitcher({ current, label }: { current: Locale; label: string }) {
+/**
+ * Language switcher.
+ * - "auto" (default): segmented control from `sm`, compact dropdown below it.
+ * - "compact": always the dropdown (dense headers).
+ * - "inline": always the full-width segmented control (mobile menu sheet).
+ */
+export function LocaleSwitcher({
+  current,
+  label,
+  variant = "auto",
+}: {
+  current: Locale;
+  label: string;
+  variant?: "auto" | "compact" | "inline";
+}) {
   const hrefFor = useLocaleHref();
+
+  if (variant === "compact") {
+    return <MobileLocaleMenu current={current} label={label} hrefFor={hrefFor} always />;
+  }
 
   return (
     <>
       {/* Tablet & desktop: segmented control with a sliding indicator */}
       <nav
         aria-label={label}
-        className="hidden items-center rounded-full bg-surface p-1 ring-1 ring-line sm:flex"
+        className={cn(
+          "items-center rounded-full bg-surface p-1 ring-1 ring-line",
+          variant === "inline" ? "flex w-full *:flex-1" : "hidden sm:flex",
+        )}
       >
         {locales.map((locale) => {
           const active = locale === current;
@@ -49,7 +70,7 @@ export function LocaleSwitcher({ current, label }: { current: Locale; label: str
             >
               {active && (
                 <motion.span
-                  layoutId="locale-pill"
+                  layoutId={`locale-pill-${variant}`}
                   className="absolute inset-0 rounded-full bg-ink"
                   transition={{ type: "spring", stiffness: 500, damping: 38 }}
                 />
@@ -61,7 +82,7 @@ export function LocaleSwitcher({ current, label }: { current: Locale; label: str
       </nav>
 
       {/* Mobile: compact dropdown */}
-      <MobileLocaleMenu current={current} label={label} hrefFor={hrefFor} />
+      {variant === "auto" && <MobileLocaleMenu current={current} label={label} hrefFor={hrefFor} />}
     </>
   );
 }
@@ -70,10 +91,13 @@ function MobileLocaleMenu({
   current,
   label,
   hrefFor,
+  always = false,
 }: {
   current: Locale;
   label: string;
   hrefFor: (l: Locale) => string;
+  /** Show at every width (otherwise only below `sm`). */
+  always?: boolean;
 }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -93,7 +117,7 @@ function MobileLocaleMenu({
   }, [open]);
 
   return (
-    <div ref={ref} className="relative sm:hidden">
+    <div ref={ref} className={cn("relative", !always && "sm:hidden")}>
       <button
         type="button"
         aria-label={label}
@@ -102,7 +126,7 @@ function MobileLocaleMenu({
         onClick={() => setOpen((v) => !v)}
         className="inline-flex h-10 items-center gap-1.5 rounded-full bg-surface pr-3 pl-2.5 text-sm font-semibold ring-1 ring-line active:scale-95 transition-transform"
       >
-        <GlobeSimpleIcon size={18} weight="duotone" className="text-brand" />
+        <GlobeSimpleIcon size={18} weight="regular" className="text-ink-2" />
         {localeNames[current].short}
         <CaretDownIcon
           size={12}
@@ -132,7 +156,7 @@ function MobileLocaleMenu({
                     remember(locale);
                     setOpen(false);
                   }}
-                  className="flex h-11 items-center justify-between rounded-xl px-3 text-[15px] hover:bg-paper"
+                  className="flex h-11 items-center justify-between rounded-xl px-3 text-[15px] hover:bg-sunken focus-visible:bg-sunken"
                 >
                   <span className="flex items-center gap-3">
                     <span className="w-6 text-xs font-semibold text-ink-3">
