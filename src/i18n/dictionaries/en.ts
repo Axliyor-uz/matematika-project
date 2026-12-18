@@ -3,26 +3,30 @@ import type { Dictionary } from "./uz";
 const en: Dictionary = {
   site: {
     name: "Mathematics",
+    /** The institute behind the platform, as shown in the header (two lines). */
+    institute: ["V.I. Romanovskiy", "Institute of Mathematics"],
+    instituteFull: "V.I. Romanovskiy Institute of Mathematics",
     tagline: "National learning platform",
     description:
-      "The national platform for learning mathematics step by step — from kindergarten to university.",
+      "The national platform for learning mathematics step by step — from school to university.",
   },
   nav: {
     home: "Home",
     skip: "Skip to main content",
-    language: "Language",
     main: "Main navigation",
-    kindergarten: "Preschool",
     school: "School",
     university: "University",
     olympiad: "Olympiad",
-    search: "Search",
+    about: "About us",
+    news: "News",
+    contact: "Contact",
+    account: "Account menu",
     signIn: "Sign in",
     register: "Sign up",
-    accountSoon: "Personal accounts are coming soon",
     menu: "Menu",
     closeMenu: "Close menu",
     soon: "Soon",
+    theme: { light: "Day mode", dark: "Night mode", toggle: "Night mode", label: "Appearance" },
   },
   menu: {
     school: {
@@ -56,45 +60,25 @@ const en: Dictionary = {
       about: "About this section",
     },
   },
-  search: {
-    placeholder: "Search for a grade or topic…",
-    empty: "Nothing found",
-    hint: "For example: fractions, grade 5, counting",
-    groups: { levels: "Levels", grades: "Grades", topics: "Topics" },
-    keys: { move: "select", open: "open", close: "close" },
-  },
-  a11y: {
-    open: "Accessibility",
-    textSize: "Text size",
-    sizes: ["Default", "Large", "Extra large"],
-    grayscale: "Grayscale mode",
-    reset: "Reset settings",
-  },
   home: {
     choose: "Choose your level of education",
     hero: {
-      eyebrow: "From preschool to university",
-      title: "Learn mathematics by *understanding* it",
-      text: "Interactive lessons, exercises and games built on the national textbook. Every idea is something you can see and try for yourself.",
+      eyebrow: "School mathematics · Grades 1–11",
+      /** Before, accent, after: the middle part is highlighted. */
+      title: ["Learn maths the ", "easy, clear", " way."],
+      text: "Discover maths through interactive exercises, fun games and hands-on tasks — and strengthen what you know.",
       primary: "Start learning",
-      secondary: "Choose a level",
-      facts: ["Built on the national textbook", "In Uzbek, Russian and English", "Accessibility options built in"],
-      figure: {
-        caption: "The unit circle and the sine wave",
-        hint: "Drag the point around the circle",
-        label: "Angle θ",
-        description: "Interactive figure: the height of a point on the circle draws the sine wave.",
-      },
+      secondary: "Choose a grade",
+      image: "Two pupils in school uniform learning together on a tablet",
     },
     paths: {
       eyebrow: "Learning paths",
       title: "A path for every stage",
-      text: "Children learn to count through play, pupils follow the textbook grade by grade, and students go deep into higher mathematics.",
+      text: "Pupils follow the textbook grade by grade, and students go deep into higher mathematics.",
       available: "Lessons available",
       soon: "In preparation",
       open: "Open section",
       pickGrade: "Choose a grade",
-      kindergarten: ["Counting", "Shapes", "Logic"],
     },
     approach: {
       eyebrow: "Our approach",
@@ -134,11 +118,6 @@ const en: Dictionary = {
     },
   },
   levels: {
-    kindergarten: {
-      title: "Preschool",
-      meta: "Ages 3–7",
-      description: "Counting, shapes and logic — through play.",
-    },
     school: {
       title: "School",
       meta: "Grades 1–11",
@@ -259,10 +238,74 @@ const en: Dictionary = {
     nice: "Nice work!",
     keep: "Keep practising — you can do it!",
   },
+  account: {
+    defaultName: "Teacher",
+    profile: {
+      title: "Profile",
+      text: "The main details of your account.",
+      name: "Name",
+      role: "Role",
+    },
+    settings: {
+      title: "Settings",
+      text: "Make the platform your own.",
+      appearance: "Appearance",
+      appearanceText: "Day or night mode",
+      language: "Language",
+      languageText: "Interface language",
+      languageValue: "Oʻzbekcha",
+    },
+  },
+  info: {
+    about: {
+      title: "About us",
+      text: "The interactive learning platform of the V.I. Romanovskiy Institute of Mathematics. Lessons, exercises and games are built on the national textbooks.",
+      status: "This page is being prepared",
+    },
+    news: {
+      title: "News",
+      text: "News about the platform and the institute will be published here.",
+      status: "No news yet",
+    },
+    contact: {
+      title: "Contact",
+      text: "Contact details for questions and suggestions will appear here.",
+      status: "Details are being prepared",
+    },
+  },
   notFound: {
     title: "Page not found",
     text: "The page you are looking for does not exist or has been moved.",
     home: "Back to home",
+  },
+  auth: {
+    home: "Back to home",
+    back: "Back",
+    login: {
+      title: "Sign in to your account",
+      text: "Enter your details to continue learning.",
+      identifier: "Phone number or email",
+      identifierHint: "+998 90 123 45 67",
+      password: "Password",
+      showPassword: "Show password",
+      hidePassword: "Hide password",
+      submit: "Sign in",
+      unavailable: "Accounts are not available yet. Lessons are open without signing up.",
+      noAccount: "No account yet?",
+      toSignup: "Sign up",
+    },
+    signup: {
+      title: "Create an account",
+      text: "How will you use the platform?",
+      choose: "Continue",
+      roles: {
+        teacher: { title: "Teacher", text: "I teach mathematics at a school or university." },
+        student: { title: "Student", text: "I study mathematics at school or university." },
+        parent: { title: "Parent", text: "I follow my child’s progress in mathematics." },
+      },
+      hasAccount: "Already have an account?",
+      toLogin: "Sign in",
+    },
   },
 };
 

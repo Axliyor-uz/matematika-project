@@ -5,7 +5,7 @@ import { ArrowRightIcon } from "@phosphor-icons/react/ssr";
 import { findTopic } from "@/content/topics";
 import { workbookFor } from "@/content/workbook";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
+import { LevelPage } from "@/components/catalog/level-page";
 import { topicsWithContent, workbookPlayerFor } from "@/lessons";
 import { cn } from "@/lib/cn";
 
@@ -67,7 +67,7 @@ export default async function WorkbookPage({ params }: PageProps<"/[lang]/school
               {href && (
                 <span
                   aria-hidden="true"
-                  className="grid size-9 shrink-0 place-items-center self-center rounded-full bg-ink text-white transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
+                  className="grid size-9 shrink-0 place-items-center self-center rounded-full bg-ink text-paper transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
                 >
                   <ArrowRightIcon size={16} weight="bold" />
                 </span>

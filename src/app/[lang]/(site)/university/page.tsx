@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
+import { LevelPage } from "@/components/catalog/level-page";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary();

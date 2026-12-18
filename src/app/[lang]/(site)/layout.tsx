@@ -1,6 +1,6 @@
-import { SiteHeader } from "@/components/site-header";
+import { SiteHeader } from "@/components/layout/site-header";
 
-/** Regular site pages: header + content. (Lessons use the full-screen "(play)" group.) */
+/** Learning catalogue (school, university): the header with the section menus. */
 export default function SiteLayout({ children }: LayoutProps<"/[lang]">) {
   return (
     <>

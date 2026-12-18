@@ -2,7 +2,9 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
+/* Dark theme: `dark` class on <html>. Lesson screens opt out with
+   [data-force-light] (they keep the textbook's printed palette). */
+@custom-variant dark (&:where(html.dark:not(:has([data-force-light])) *));
 
 /* ==========================================================================
    Design tokens
@@ -35,6 +37,7 @@
   --color-brand-soft: #d8f0e5; /* primary container */
   --color-brand-tint: #eef7f2; /* quiet green surface */
   --color-brand-ink: #0b3b2e; /* text on brand-soft */
+  --color-on-brand: #ffffff; /* text on brand fills */
 
   /* Accent: restrained gold — fills and markers, never body text.
      Named "gold" because shadcn/ui owns the "accent" name (a neutral hover). */
@@ -42,6 +45,22 @@
   --color-gold-deep: #d9952a;
   --color-gold-soft: #fdf1d6;
   --color-gold-ink: #6b4700; /* text on gold / gold-soft */
+
+  /* Day / night switch: soft lavender-grey by day, slate indigo by night.
+     Fixed values: the switch shows its own state in either page theme. */
+  --color-switch-day: #dde1eb;
+  --color-switch-night: #646b96;
+  --color-switch-knob: #ffffff;
+  --color-switch-knob-shade: #eceef4;
+  --color-switch-sun: #f59a1b;
+  --color-switch-moon: #4152d0;
+  --color-switch-ghost-day: #b2b8ca;
+  --color-switch-ghost-night: #a6acd0;
+  --color-switch-shadow: #1e2346;
+
+  /* Grid lines of graph-paper backgrounds */
+  --color-grid: rgb(23 107 85 / 0.07);
+  --color-dot: rgb(31 39 35 / 0.13);
 
   /* Night: the Olympiad surface */
   --color-night: #0f2b23;
@@ -53,11 +72,11 @@
   /* Typography scale (fluid between 320px and 1440px) */
   --text-display: clamp(2.5rem, 1.75rem + 3.4vw, 4.35rem);
   --text-display--line-height: 1.02;
-  --text-display--letter-spacing: -0.04em;
+  --text-display--letter-spacing: -0.035em;
   --text-display--font-weight: 600;
   --text-title: clamp(1.85rem, 1.4rem + 1.9vw, 2.85rem);
   --text-title--line-height: 1.08;
-  --text-title--letter-spacing: -0.032em;
+  --text-title--letter-spacing: -0.028em;
   --text-title--font-weight: 600;
   --text-heading: 1.3125rem;
   --text-heading--line-height: 1.25;
@@ -72,10 +91,10 @@
   --text-eyebrow--letter-spacing: 0.01em;
   --text-eyebrow--font-weight: 600;
 
-  /* Preschool: warm sunflower */
-  --color-kinder: #e39500;
-  --color-kinder-soft: #fff2d3;
-  --color-kinder-ink: #5f3b00;
+  /* Warm sunflower: primary grades (1–4) */
+  --color-warm: #e39500;
+  --color-warm-soft: #fff2d3;
+  --color-warm-ink: #5f3b00;
   --color-coral: #ee6a4d;
   --color-sun: #f5b400;
   --color-sky: #3a8dde;
@@ -149,6 +168,10 @@
 
   /* Entrance: works without JavaScript, so content never waits for hydration. */
   --animate-rise: rise 0.8s var(--ease-out-quart) both;
+  /* A line drawing itself (give the path pathLength="1" and stroke-dasharray: 1). */
+  --animate-draw: draw 1.6s var(--ease-out-quart) both;
+  /* Plain fade, for parts of a figure that appear after the main line. */
+  --animate-fade: fade 0.7s ease-out both;
 
   /* "Press me" ring around the one active element in a lesson step. */
   --animate-nudge: nudge 1.6s ease-out infinite;
@@ -182,9 +205,23 @@
       transform: translateY(14px);
     }
   }
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
 }
 
 @theme inline {
+  /* Onest: warm, slightly rounded sans with the Uzbek ʻ ʼ and Cyrillic. */
   --font-sans: var(--font-onest), ui-sans-serif, system-ui, sans-serif;
   /* Nunito has no ʻ ʼ (Uzbek oʻ, gʻ, taʼlim) — Onest supplies those glyphs. */
   --font-book: var(--font-nunito), var(--font-onest), ui-rounded, ui-sans-serif, sans-serif;
@@ -250,16 +287,6 @@
     border-radius: 0.5rem;
   }
 
-  /* Accessibility settings (set by the a11y menu, applied before first paint) */
-  html[data-fs="1"] {
-    font-size: 112.5%;
-  }
-  html[data-fs="2"] {
-    font-size: 125%;
-  }
-  html[data-gray="1"] {
-    filter: grayscale(1);
-  }
 
   @media (prefers-reduced-motion: reduce) {
     html {
@@ -280,7 +307,7 @@
 
 /* Fine dot grid for artwork panels, fading towards the edges. */
 @utility bg-dots {
-  background-image: radial-gradient(rgb(31 39 35 / 0.13) 1px, transparent 1.3px);
+  background-image: radial-gradient(var(--color-dot) 1px, transparent 1.3px);
   background-size: 18px 18px;
   mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 35%, transparent 80%);
 }
@@ -288,8 +315,8 @@
 /* Graph-paper background that fades out from the top. */
 @utility bg-graph {
   background-image:
-    linear-gradient(to right, rgb(23 107 85 / 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(23 107 85 / 0.07) 1px, transparent 1px);
+    linear-gradient(to right, var(--color-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-grid) 1px, transparent 1px);
   background-size: 32px 32px;
   background-position: -1px -1px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 30%, transparent 75%);
@@ -358,8 +385,8 @@
 /* Fine graph paper for figure panels (no fade). */
 @utility bg-plot {
   background-image:
-    linear-gradient(to right, rgb(23 107 85 / 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(23 107 85 / 0.08) 1px, transparent 1px);
+    linear-gradient(to right, var(--color-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-grid) 1px, transparent 1px);
   background-size: 24px 24px;
   background-position: -1px -1px;
 }
@@ -378,3 +405,74 @@
 summary::-webkit-details-marker {
   display: none;
 }
+
+/* ==========================================================================
+   Dark theme — same roles, night values. Lessons ([data-force-light]) keep
+   the light values. Contrast on paper: ink 15.7:1 · ink-2 10:1 · ink-3 6.5:1 ·
+   brand 8.7:1; on-brand on brand 7.5:1.
+   ========================================================================== */
+
+html.dark:not(:has([data-force-light])) {
+  color-scheme: dark;
+
+  --color-paper: #0e1311;
+  --color-surface: #151c19;
+  --color-sunken: #1b2420;
+  --color-ink: #e6ece8;
+  --color-ink-2: #b4c0b9;
+  --color-ink-3: #8d9b93;
+  --color-ink-4: #5c6962;
+  --color-line: #243029;
+  --color-line-strong: #33413a;
+
+  --color-brand: #4fc49c;
+  --color-brand-hover: #6fd3b0;
+  --color-brand-active: #3fb08a;
+  --color-brand-soft: #163a2f;
+  --color-brand-tint: #111f1a;
+  --color-brand-ink: #bdeedb;
+  --color-on-brand: #04261b;
+
+  --color-gold-deep: #e3a33d;
+  --color-gold-soft: #2c2412;
+  --color-gold-ink: #f2cd84;
+
+  --color-night: #10261f;
+  --color-night-2: #163529;
+  --color-night-line: #28493e;
+
+  --color-warm-soft: #2a2113;
+  --color-warm-ink: #f3d08e;
+  --color-school-soft: #13281b;
+  --color-school-ink: #a9e5bf;
+  --color-school-grid: #1f3b2a;
+  --color-uni-soft: #172338;
+  --color-uni-ink: #c8daf8;
+
+  --color-grid: rgb(140 210 180 / 0.06);
+  --color-dot: rgb(230 236 232 / 0.12);
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 4px 16px -4px rgb(0 0 0 / 0.35);
+  --shadow-card-hover: 0 2px 4px rgb(0 0 0 / 0.35), 0 24px 48px -16px rgb(0 0 0 / 0.6);
+  --shadow-pop: 0 1px 2px rgb(0 0 0 / 0.4), 0 18px 48px -12px rgb(0 0 0 / 0.65);
+
+  /* shadcn/ui */
+  --background: #0e1311;
+  --foreground: #e6ece8;
+  --card: #151c19;
+  --card-foreground: #e6ece8;
+  --popover: #151c19;
+  --popover-foreground: #e6ece8;
+  --primary: #e6ece8;
+  --primary-foreground: #0e1311;
+  --secondary: #1b2420;
+  --secondary-foreground: #e6ece8;
+  --muted: #1b2420;
+  --muted-foreground: #8d9b93;
+  --accent: #1b2420;
+  --accent-foreground: #e6ece8;
+  --border: #243029;
+  --input: #33413a;
+  --ring: #4fc49c;
+}
+

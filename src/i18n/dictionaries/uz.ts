@@ -1,26 +1,30 @@
 const uz = {
   site: {
     name: "Matematika",
+    /** The institute behind the platform, as shown in the header (two lines). */
+    institute: ["V.I. Romanovskiy nomidagi", "Matematika instituti"],
+    instituteFull: "V.I. Romanovskiy nomidagi Matematika instituti",
     tagline: "Milliy taʼlim platformasi",
     description:
-      "Bogʻchadan universitetgacha matematikani bosqichma-bosqich oʻrganish uchun davlat taʼlim platformasi.",
+      "Maktabdan universitetgacha matematikani bosqichma-bosqich oʻrganish uchun davlat taʼlim platformasi.",
   },
   nav: {
     home: "Bosh sahifa",
     skip: "Asosiy mazmunga oʻtish",
-    language: "Til",
     main: "Asosiy navigatsiya",
-    kindergarten: "Bogʻcha",
     school: "Maktab",
     university: "Universitet",
     olympiad: "Olimpiada",
-    search: "Qidirish",
+    about: "Biz haqimizda",
+    news: "Yangiliklar",
+    contact: "Aloqa",
+    account: "Hisob menyusi",
     signIn: "Kirish",
     register: "Roʻyxatdan oʻtish",
-    accountSoon: "Shaxsiy kabinet tez orada ishga tushadi",
     menu: "Menyu",
     closeMenu: "Menyuni yopish",
     soon: "Tez orada",
+    theme: { light: "Kunduzgi rejim", dark: "Tungi rejim", toggle: "Tungi rejim", label: "Koʻrinish" },
   },
   menu: {
     school: {
@@ -54,45 +58,25 @@ const uz = {
       about: "Boʻlim haqida",
     },
   },
-  search: {
-    placeholder: "Sinf yoki mavzuni qidiring…",
-    empty: "Hech narsa topilmadi",
-    hint: "Masalan: kasrlar, 5-sinf, sanash",
-    groups: { levels: "Taʼlim bosqichlari", grades: "Sinflar", topics: "Mavzular" },
-    keys: { move: "tanlash", open: "ochish", close: "yopish" },
-  },
-  a11y: {
-    open: "Maxsus imkoniyatlar",
-    textSize: "Matn oʻlchami",
-    sizes: ["Oddiy", "Katta", "Juda katta"],
-    grayscale: "Oq-qora rejim",
-    reset: "Asl holatga qaytarish",
-  },
   home: {
     choose: "Taʼlim bosqichini tanlang",
     hero: {
-      eyebrow: "Bogʻchadan universitetgacha",
-      title: "Matematikani *tushunib* oʻrganing",
-      text: "Davlat darsligi asosidagi interaktiv darslar, mashqlar va oʻyinlar. Har bir tushunchani koʻrish va oʻzingiz sinab koʻrish mumkin.",
-      primary: "Oʻrganishni boshlash",
-      secondary: "Yoʻnalishni tanlash",
-      facts: ["Davlat darsligi asosida", "Oʻzbek, rus va ingliz tillarida", "Maxsus imkoniyatlar bilan"],
-      figure: {
-        caption: "Birlik aylana va sinusoida",
-        hint: "Nuqtani aylana boʻylab suring",
-        label: "Burchak θ",
-        description: "Interaktiv chizma: aylanadagi nuqtaning balandligi sinusoidani chizadi.",
-      },
+      eyebrow: "Maktab matematikasi · 1–11-sinf",
+      /** Before, accent, after: the middle part is highlighted. */
+      title: ["Matematikani ", "oson va tushunarli", " oʻrganing."],
+      text: "Interaktiv mashqlar, qiziqarli oʻyinlar va amaliy topshiriqlar orqali matematikani kashf eting va bilimlaringizni mustahkamlang.",
+      primary: "Oʻqishni boshlash",
+      secondary: "Sinfni tanlash",
+      image: "Maktab formasidagi ikki oʻquvchi planshetda birga oʻrganmoqda",
     },
     paths: {
       eyebrow: "Taʼlim yoʻnalishlari",
       title: "Har bir bosqich uchun oʻz yoʻli",
-      text: "Bolalar oʻyin orqali sanashni oʻrganadi, oʻquvchilar darslik boʻyicha sinfma-sinf yuradi, talabalar oliy matematikaga chuqur kirib boradi.",
+      text: "Oʻquvchilar darslik boʻyicha sinfma-sinf yuradi, talabalar esa oliy matematikaga chuqur kirib boradi.",
       available: "Darslar mavjud",
       soon: "Tayyorlanmoqda",
       open: "Boʻlimga oʻtish",
       pickGrade: "Sinfni tanlang",
-      kindergarten: ["Sanash", "Shakllar", "Mantiq"],
     },
     approach: {
       eyebrow: "Yondashuv",
@@ -132,11 +116,6 @@ const uz = {
     },
   },
   levels: {
-    kindergarten: {
-      title: "Maktabgacha taʼlim",
-      meta: "3–7 yosh",
-      description: "Sanash, shakllar va mantiq — oʻyin orqali.",
-    },
     school: {
       title: "Maktab",
       meta: "1–11-sinf",
@@ -257,10 +236,74 @@ const uz = {
     nice: "Yaxshi natija!",
     keep: "Mashq qiling — albatta uddalaysiz!",
   },
+  account: {
+    defaultName: "Oʻqituvchi",
+    profile: {
+      title: "Profil",
+      text: "Hisobingiz haqidagi asosiy maʼlumotlar.",
+      name: "Ism",
+      role: "Rol",
+    },
+    settings: {
+      title: "Sozlamalar",
+      text: "Platformani oʻzingizga moslang.",
+      appearance: "Koʻrinish",
+      appearanceText: "Kunduzgi yoki tungi rejim",
+      language: "Til",
+      languageText: "Interfeys tili",
+      languageValue: "Oʻzbekcha",
+    },
+  },
+  info: {
+    about: {
+      title: "Biz haqimizda",
+      text: "V.I. Romanovskiy nomidagi Matematika institutining interaktiv taʼlim platformasi. Darslar, mashqlar va oʻyinlar davlat darsliklari asosida tayyorlanadi.",
+      status: "Sahifa tayyorlanmoqda",
+    },
+    news: {
+      title: "Yangiliklar",
+      text: "Platforma va institut yangiliklari shu yerda eʼlon qilinadi.",
+      status: "Hozircha yangiliklar yoʻq",
+    },
+    contact: {
+      title: "Aloqa",
+      text: "Savol va takliflaringiz uchun aloqa maʼlumotlari shu yerda joylanadi.",
+      status: "Maʼlumotlar tayyorlanmoqda",
+    },
+  },
   notFound: {
     title: "Sahifa topilmadi",
     text: "Siz izlagan sahifa mavjud emas yoki koʻchirilgan.",
     home: "Bosh sahifaga qaytish",
+  },
+  auth: {
+    home: "Bosh sahifaga qaytish",
+    back: "Orqaga",
+    login: {
+      title: "Hisobingizga kiring",
+      text: "Oʻqishni davom ettirish uchun maʼlumotlaringizni kiriting.",
+      identifier: "Telefon raqami yoki elektron pochta",
+      identifierHint: "+998 90 123 45 67",
+      password: "Parol",
+      showPassword: "Parolni koʻrsatish",
+      hidePassword: "Parolni yashirish",
+      submit: "Kirish",
+      unavailable: "Hisoblar tizimi hali ishga tushmagan. Darslardan roʻyxatdan oʻtmasdan foydalanishingiz mumkin.",
+      noAccount: "Hisobingiz yoʻqmi?",
+      toSignup: "Roʻyxatdan oʻting",
+    },
+    signup: {
+      title: "Roʻyxatdan oʻtish",
+      text: "Platformadan kim sifatida foydalanasiz?",
+      choose: "Davom etish",
+      roles: {
+        teacher: { title: "Oʻqituvchi", text: "Maktab yoki oliygohda matematikadan dars beraman." },
+        student: { title: "Oʻquvchi", text: "Maktabda yoki oliygohda matematikani oʻrganaman." },
+        parent: { title: "Ota-ona", text: "Farzandimning matematikadan oʻqishini kuzatib boraman." },
+      },
+      hasAccount: "Hisobingiz bormi?",
+      toLogin: "Kirish",
+    },
   },
 };
 

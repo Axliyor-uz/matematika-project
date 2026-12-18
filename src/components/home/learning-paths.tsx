@@ -3,9 +3,9 @@ import { ArrowRightIcon } from "@phosphor-icons/react/ssr";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
 import { cn } from "@/lib/cn";
-import { gradeGroups } from "../nav/grade-groups";
-import { GradeTile } from "../nav/nav-panels";
-import { bandMark, unitOf } from "../nav/shared";
+import { gradeGroups } from "@/components/layout/nav/grade-groups";
+import { GradeTile } from "@/components/layout/nav/nav-panels";
+import { bandMark, unitOf } from "@/components/layout/nav/shared";
 import { ArrowLink, Container, SectionHeader } from "./primitives";
 
 function Status({ ready, children }: { ready: boolean; children: string }) {
@@ -19,33 +19,6 @@ function Status({ ready, children }: { ready: boolean; children: string }) {
       <span aria-hidden="true" className={cn("size-1.5 rounded-full", ready ? "bg-brand" : "bg-ink-4")} />
       {children}
     </span>
-  );
-}
-
-/** Counting chart: 1 circle, 2 triangles, 3 squares. */
-function PreschoolMotif() {
-  const rows = [1, 2, 3];
-  return (
-    <svg viewBox="0 0 168 132" aria-hidden="true" className="h-auto w-full">
-      {rows.map((n, r) => {
-        const y = 26 + r * 40;
-        return (
-          <g key={n}>
-            <text x="10" y={y + 7} className="fill-kinder-ink font-math" fontSize="22">
-              {n}
-            </text>
-            <line x1="32" y1={y - 16} x2="32" y2={y + 16} className="stroke-kinder-ink/20" />
-            {Array.from({ length: n }, (_, i) => {
-              const x = 56 + i * 38;
-              if (r === 0) return <circle key={i} cx={x} cy={y} r="13" className="fill-gold" />;
-              if (r === 1)
-                return <path key={i} d={`M${x},${y - 14} L${x + 14},${y + 12} L${x - 14},${y + 12} Z`} className="fill-gold-deep" strokeLinejoin="round" />;
-              return <rect key={i} x={x - 12} y={y - 12} width="24" height="24" rx="3" className="fill-surface stroke-kinder-ink/70" strokeWidth="2" />;
-            })}
-          </g>
-        );
-      })}
-    </svg>
   );
 }
 
@@ -91,20 +64,9 @@ export function LearningPaths({ t, locale }: { t: Dictionary; locale: Locale }) 
   const groups = gradeGroups(t, locale);
   const tileCols = { primary: "grid-cols-5 sm:grid-cols-2", lower: "grid-cols-5 sm:grid-cols-3", upper: "grid-cols-5 sm:grid-cols-2" };
 
-  const small = [
-    {
-      key: "kindergarten" as const,
-      motif: <PreschoolMotif />,
-      panel: "bg-gold-soft",
-      tags: p.kindergarten,
-    },
-    {
-      key: "university" as const,
-      motif: <UniversityMotif />,
-      panel: "bg-uni-soft",
-      tags: [t.menu.university.subjects.analysis.title, t.menu.university.subjects.algebra.title, t.menu.university.subjects.probability.title],
-    },
-  ];
+  const uni = {
+    tags: [t.menu.university.subjects.analysis.title, t.menu.university.subjects.algebra.title, t.menu.university.subjects.probability.title],
+  };
 
   return (
     <section id="paths" aria-labelledby="paths-title" className="pt-14 pb-20 lg:pt-20 lg:pb-28">
@@ -115,7 +77,7 @@ export function LearningPaths({ t, locale }: { t: Dictionary; locale: Locale }) 
           {/* School — the main path, with every grade one click away */}
           <article
             aria-labelledby="path-school"
-            className="flex flex-col rounded-[1.25rem] bg-surface p-5 shadow-card ring-1 ring-line sm:p-7 lg:col-span-12 xl:col-span-7 xl:row-span-2"
+            className="flex flex-col rounded-[1.25rem] bg-surface p-5 shadow-card ring-1 ring-line sm:p-7 lg:col-span-12 xl:col-span-7"
           >
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-sm font-medium text-ink-3">{t.levels.school.meta}</p>
@@ -156,46 +118,45 @@ export function LearningPaths({ t, locale }: { t: Dictionary; locale: Locale }) 
             </div>
           </article>
 
-          {/* Preschool and University */}
-          {small.map(({ key, motif, panel, tags }) => (
-            <article
-              key={key}
-              aria-labelledby={`path-${key}`}
-              className="group relative flex flex-col gap-5 rounded-[1.25rem] bg-surface p-5 shadow-card ring-1 ring-line transition-[box-shadow,translate] duration-300 ease-(--ease-out-quart) hover:-translate-y-0.5 hover:shadow-card-hover sm:flex-row sm:p-6 lg:col-span-6 xl:col-span-5"
-            >
-              <div className="flex min-w-0 flex-1 flex-col">
-                <div className="flex flex-wrap items-center gap-3">
-                  <p className="text-sm font-medium text-ink-3">{t.levels[key].meta}</p>
-                  <Status ready={false}>{p.soon}</Status>
-                </div>
-                <h3 id={`path-${key}`} className="mt-3 text-heading">
-                  {t.levels[key].title}
-                </h3>
-                <p className="mt-1.5 text-body text-ink-2">{t.levels[key].description}</p>
-                <ul className="mt-4 flex flex-wrap gap-1.5">
-                  {tags.map((tag) => (
-                    <li key={tag} className="rounded-full bg-paper px-2.5 py-1 text-xs font-medium text-ink-2 ring-1 ring-line">
-                      {tag}
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  href={`/${locale}/${key}`}
-                  className="mt-auto inline-flex items-center gap-1.5 pt-5 text-[15px] font-semibold text-brand after:absolute after:inset-0 after:rounded-[1.25rem] hover:text-brand-hover"
-                >
-                  {p.open}
-                  <ArrowRightIcon
-                    size={15}
-                    weight="bold"
-                    className="transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
-                  />
-                </Link>
+          {/* University */}
+          <article
+            aria-labelledby="path-university"
+            className="group relative flex flex-col gap-5 rounded-[1.25rem] bg-surface p-5 shadow-card ring-1 ring-line transition-[box-shadow,translate] duration-300 ease-(--ease-out-quart) hover:-translate-y-0.5 hover:shadow-card-hover sm:flex-row sm:p-6 lg:col-span-12 xl:col-span-5 xl:flex-col"
+          >
+            <div className="flex min-w-0 flex-1 flex-col">
+              <div className="flex flex-wrap items-center gap-3">
+                <p className="text-sm font-medium text-ink-3">{t.levels.university.meta}</p>
+                <Status ready={false}>{p.soon}</Status>
               </div>
-              <div className={cn("grid place-items-center rounded-xl p-4 sm:w-44 sm:shrink-0", panel)}>
-                <div className="w-full max-w-44">{motif}</div>
+              <h3 id="path-university" className="mt-3 text-heading">
+                {t.levels.university.title}
+              </h3>
+              <p className="mt-1.5 text-body text-ink-2">{t.levels.university.description}</p>
+              <ul className="mt-4 flex flex-wrap gap-1.5">
+                {uni.tags.map((tag) => (
+                  <li key={tag} className="rounded-full bg-paper px-2.5 py-1 text-xs font-medium text-ink-2 ring-1 ring-line">
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={`/${locale}/university`}
+                className="mt-auto inline-flex items-center gap-1.5 pt-5 text-[15px] font-semibold text-brand after:absolute after:inset-0 after:rounded-[1.25rem] hover:text-brand-hover"
+              >
+                {p.open}
+                <ArrowRightIcon
+                  size={15}
+                  weight="bold"
+                  className="transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
+                />
+              </Link>
+            </div>
+            <div className="grid place-items-center rounded-xl bg-uni-soft p-4 sm:w-52 sm:shrink-0 xl:w-auto xl:flex-1 xl:p-6">
+              <div className="w-full max-w-56">
+                <UniversityMotif />
               </div>
-            </article>
-          ))}
+            </div>
+          </article>
         </div>
       </Container>
     </section>
