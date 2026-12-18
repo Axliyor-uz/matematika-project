@@ -2,6 +2,7 @@ import { gradeLabel, grades, levels } from "@/content/education";
 import { gradeTopics } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
 import { hasTopic } from "@/lessons";
+import { boardDictionaries } from "@/smartboard/i18n";
 import { MainNav } from "./nav/main-nav";
 import { gradeGroups } from "./nav/grade-groups";
 import type { NavData, SearchItem } from "./nav/types";
@@ -29,6 +30,15 @@ export async function SiteHeader() {
       keywords: `${t.nav[level]} ${t.levels[level].description}`.toLowerCase(),
       suggested: true,
     })),
+    {
+      id: "smart-board",
+      group: "levels" as const,
+      title: boardDictionaries[locale].title,
+      meta: boardDictionaries[locale].tagline,
+      href: `${base}/board`,
+      keywords: "board whiteboard doska доска tahta graph grafik график 3d",
+      suggested: true,
+    },
     ...grades.map((n) => {
       const chapters = gradeTopics[n];
       const count = chapters?.reduce((sum, c) => sum + c.lessons.filter((l) => hasTopic(n, l.slug)).length, 0) ?? 0;

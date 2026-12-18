@@ -1,0 +1,49 @@
+/* Smart Math Board: theme tokens and the few shared control styles. */
+/* In the components layer so Tailwind utilities (absolute, w-*, …) on the same element still win. */
+@layer components {
+.sb-root {
+  --sb-bg: #1b2a26;
+  --sb-dot: rgba(255, 255, 255, 0.09);
+  --sb-panel: #22332e;
+  --sb-line: rgba(255, 255, 255, 0.16);
+  --sb-ink: #f4f1e8;
+  --sb-widget: rgba(20, 32, 28, 0.55);
+  --sb-hover: rgba(255, 255, 255, 0.1);
+  --sb-on: rgba(77, 163, 255, 0.28);
+  background: var(--sb-bg);
+  color: var(--sb-ink);
+  font-family: var(--font-onest), system-ui, sans-serif;
+}
+.sb-root[data-theme="light"] {
+  --sb-bg: #fbfaf6;
+  --sb-dot: rgba(29, 36, 51, 0.13);
+  --sb-panel: #ffffff;
+  --sb-line: rgba(29, 36, 51, 0.16);
+  --sb-ink: #1d2433;
+  --sb-widget: rgba(255, 255, 255, 0.6);
+  --sb-hover: rgba(29, 36, 51, 0.07);
+  --sb-on: rgba(77, 163, 255, 0.22);
+}
+.sb-root { user-select: none; -webkit-user-select: none; }
+.sb-root input, .sb-root textarea { user-select: text; -webkit-user-select: text; }
+.sb-root button, .sb-root select, .sb-root input { font: inherit; color: inherit; }
+.sb-root button { cursor: pointer; }
+.sb-root button:disabled { opacity: 0.4; cursor: default; }
+.sb-btn, .sb-btn-sm {
+  position: relative; display: inline-grid; place-items: center; flex: none;
+  border-radius: 0.85rem; border: 0; background: transparent; transition: background 0.12s, transform 0.12s;
+}
+.sb-btn { width: 44px; height: 44px; }
+.sb-btn-sm { width: 36px; height: 36px; border-radius: 0.6rem; }
+/* keep every small control at a 44px touch target without making it look big */
+.sb-btn-sm::after { content: ""; position: absolute; inset: -4px; }
+.sb-btn:hover, .sb-btn-sm:hover { background: var(--sb-hover); }
+.sb-btn:active, .sb-btn-sm:active { transform: scale(0.94); }
+.sb-btn-on { background: var(--sb-on); box-shadow: inset 0 0 0 2px #4da3ff; }
+.sb-chip { background: var(--sb-hover); border: 1px solid var(--sb-line); }
+.sb-chip:hover { background: var(--sb-on); }
+.sb-ai-item { background: var(--sb-panel); border: 1px solid var(--sb-line); border-radius: 999px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); }
+.sb-root :focus-visible { outline: 2px solid #4da3ff; outline-offset: 2px; }
+.sb-root .katex { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .sb-root * { transition: none !important; } }
+}
