@@ -4,7 +4,7 @@ import "katex/dist/katex.min.css";
 import katex from "katex";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EyeIcon, EyeSlashIcon, MagnifyingGlassMinusIcon, MagnifyingGlassPlusIcon, PauseIcon, PencilSimpleIcon, PlayIcon, PlusIcon, ArrowCounterClockwiseIcon, TrashIcon } from "@phosphor-icons/react";
-import { useBoard } from "../board/store";
+import { uid, useBoard } from "../board/store";
 import type { GraphWidget } from "../board/types";
 import { useT } from "../i18n/context";
 import { analyze, type Mark } from "../math/analyze";
@@ -180,7 +180,7 @@ export function GraphView({ widget }: { widget: GraphWidget }) {
             <EquationInput
               initial="" onCancel={() => setAdding(false)}
               onSubmit={(src) => {
-                update({ equations: [...widget.equations, { id: crypto.randomUUID().slice(0, 8), source: src, color: CURVE_COLORS[widget.equations.length % CURVE_COLORS.length], visible: true }] });
+                update({ equations: [...widget.equations, { id: uid(), source: src, color: CURVE_COLORS[widget.equations.length % CURVE_COLORS.length], visible: true }] });
                 setAdding(false);
               }}
             />

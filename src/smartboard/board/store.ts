@@ -5,7 +5,11 @@ import {
 } from "./types";
 
 /** Short random id. Only call from event handlers / effects (never while rendering). */
-export const uid = () => crypto.randomUUID().slice(0, 8);
+/**
+ * `crypto.randomUUID` only exists in secure contexts (https / localhost), so opening the dev server
+ * from a phone at http://192.168.x.x would crash drawing. `getRandomValues` works everywhere.
+ */
+export const uid = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (b) => b.toString(16).padStart(2, "0")).join("");
 
 const HISTORY_LIMIT = 100;
 const emptyView = (): View => ({ x: 0, y: 0, k: 1 });
