@@ -4,6 +4,7 @@ import type { LessonLabels } from "@/components/lesson/lesson-player";
 import { gradeTopics } from "@/content/topics";
 import { workbookFor } from "@/content/workbook";
 import { hasGames } from "@/games";
+import { videoFor } from "@/content/videos";
 import { ObjectProperties } from "./grade-1/object-properties";
 import { SimilarityDifference } from "./grade-1/similarity-difference";
 import { ObjectPositions } from "./grade-1/object-positions";
@@ -38,7 +39,8 @@ export const workbookPlayerFor = (grade: number, slug: string) =>
 
 /** A topic opens (to its textbook / workbook / games hub) once it has any content. */
 export const hasTopic = (grade: number, slug?: string) =>
-  !!slug && (!!lessonFor(grade, slug) || !!workbookPlayerFor(grade, slug) || hasGames(grade, slug));
+  !!slug &&
+  (!!lessonFor(grade, slug) || !!videoFor(grade, slug) || !!workbookPlayerFor(grade, slug) || hasGames(grade, slug));
 
 /** All topics with content, for static generation. */
 export const topicsWithContent = () =>
@@ -49,9 +51,10 @@ export const topicsWithContent = () =>
       .map((l) => ({ grade: Number(g), slug: l.slug! })),
   );
 
-/** Which materials a topic has: interactive textbook, workbook, games. */
+/** Which materials a topic has: interactive textbook, video, workbook, games. */
 export const topicMaterials = (grade: number, slug?: string) => ({
   book: !!slug && !!lessonFor(grade, slug),
+  video: !!videoFor(grade, slug),
   workbook: !!slug && !!workbookPlayerFor(grade, slug),
   games: !!slug && hasGames(grade, slug),
 });

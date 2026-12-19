@@ -1,13 +1,10 @@
 import type { ComponentType, ReactNode } from "react";
 import {
   BookOpenTextIcon,
-  ChartBarIcon,
   CircleIcon,
   HashIcon,
   ScalesIcon,
-  SquaresFourIcon,
   TriangleIcon,
-  WaveSineIcon,
   ChartLineUpIcon,
   ClockCounterClockwiseIcon,
   DiceFiveIcon,
@@ -23,7 +20,6 @@ import type { Dictionary } from "@/i18n/dictionaries/uz";
 import { CertificateArt } from "@/components/art/certificate-art";
 import { ImoArt } from "@/components/art/imo-art";
 import { KindergartenArt } from "@/components/art/kindergarten-art";
-import { SatArt } from "@/components/art/sat-art";
 import { UniversityArt } from "@/components/art/university-art";
 import { cn } from "@/lib/cn";
 
@@ -172,22 +168,6 @@ export function TeacherKindergarten({ t }: { t: Dictionary }) {
       art={<KindergartenArt />}
       listTitle={t.teacher.sections.contents}
       items={(["count", "shapes", "compare", "patterns"] as const).map((key) => ({ key, ...k[key], icon: icons[key], tone: tone[key] }))}
-    />
-  );
-}
-
-export function TeacherSat({ t }: { t: Dictionary }) {
-  const s = t.teacher.sections.sat;
-  const icons = { algebra: SquaresFourIcon, advanced: WaveSineIcon, data: ChartBarIcon, geometry: TriangleIcon };
-  const tone = { algebra: tones.brand, advanced: tones.sky, data: tones.sun, geometry: tones.coral };
-  return (
-    <SectionPage
-      title={t.teacher.nav.sat}
-      text={s.text}
-      status={t.teacher.sections.status}
-      art={<SatArt />}
-      listTitle={t.teacher.sections.contents}
-      items={(["algebra", "advanced", "data", "geometry"] as const).map((key) => ({ key, ...s[key], icon: icons[key], tone: tone[key] }))}
     />
   );
 }
