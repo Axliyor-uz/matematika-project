@@ -4,15 +4,18 @@ import Link from "next/link";
 import type { ComponentType } from "react";
 import {
   ArrowRightIcon,
+  BookOpenTextIcon,
+  ClockCounterClockwiseIcon,
   DiceFiveIcon,
   FunctionIcon,
   GridNineIcon,
-  MedalIcon,
+  PencilSimpleLineIcon,
+  TrophyIcon,
   type IconProps,
 } from "@phosphor-icons/react";
 import type { Band } from "@/content/education";
 import { cn } from "@/lib/cn";
-import { bandMark, unitOf } from "./shared";
+import { bandMark } from "./shared";
 import type { NavData, NavGrade, NavLink, NavMenus } from "./types";
 
 
@@ -102,40 +105,50 @@ export function GradeTile({
    School: all eleven grades, grouped by stage
    -------------------------------------------------------------------------- */
 
-export function SchoolPanel({ data, onNavigate }: PanelProps<"school">) {
-  const cols: Record<Band, string> = {
-    primary: "grid-cols-2",
-    lower: "grid-cols-3",
-    upper: "grid-cols-2",
-  };
+const bandChip: Record<Band, string> = {
+  primary: "bg-warm-soft text-warm-ink ring-warm/25 hover:bg-warm hover:text-white hover:ring-warm",
+  lower: "bg-school-soft text-school-ink ring-school/25 hover:bg-school hover:text-white hover:ring-school",
+  upper: "bg-uni-soft text-uni-ink ring-uni/25 hover:bg-uni hover:text-white hover:ring-uni",
+};
 
+/** One row per stage: its name, then the grades as round number buttons. */
+export function SchoolPanel({ data, onNavigate }: PanelProps<"school">) {
   return (
     <div>
-      <div className="grid grid-cols-[2fr_3fr_2fr] divide-x divide-line">
+      <ul className="grid gap-1">
         {data.groups.map((group) => (
-          <section key={group.band} aria-labelledby={`nav-band-${group.band}`} className="px-5 first:pl-0 last:pr-0">
-            <span aria-hidden="true" className={cn("block h-[3px] w-6 rounded-full", bandMark[group.band])} />
-            <h3 id={`nav-band-${group.band}`} className="mt-3 text-[15px] font-semibold tracking-tight text-ink">
+          <li
+            key={group.band}
+            className="grid grid-cols-[10.5rem_1fr] items-center gap-4 rounded-xl px-3 py-2.5 transition-colors hover:bg-paper"
+          >
+            <h3 className="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight text-ink">
+              <span aria-hidden="true" className={cn("size-2 shrink-0 rounded-full", bandMark[group.band])} />
               {group.title}
             </h3>
-            <p className="mt-0.5 text-xs font-medium text-ink-3">{group.range}</p>
-            <p className="mt-2 min-h-[2.6rem] text-[13px] leading-snug text-ink-2">{group.text}</p>
-            <ul className={cn("mt-4 grid gap-2", cols[group.band])}>
+            <ul className="flex flex-wrap gap-2">
               {group.grades.map((grade) => (
                 <li key={grade.n}>
-                  <GradeTile grade={grade} unit={unitOf(grade.label, grade.n)} onNavigate={onNavigate} />
+                  <Link
+                    href={grade.href}
+                    onClick={onNavigate}
+                    aria-label={grade.label}
+                    className={cn(
+                      "grid size-11 place-items-center rounded-full text-[15px] font-semibold tabular-nums ring-1 transition-[background-color,color,box-shadow,transform] duration-200 ease-(--ease-out-quart) hover:-translate-y-0.5 active:scale-95",
+                      grade.available
+                        ? bandChip[group.band]
+                        : "bg-surface text-ink-3 ring-line hover:bg-sunken hover:text-ink",
+                    )}
+                  >
+                    {grade.n}
+                  </Link>
                 </li>
               ))}
             </ul>
-          </section>
+          </li>
         ))}
-      </div>
+      </ul>
 
-      <div className="mt-5 flex items-center justify-between border-t border-line pt-3">
-        <p className="flex items-center gap-2 text-xs font-medium text-ink-3">
-          <span aria-hidden="true" className="size-1.5 rounded-full bg-brand" />
-          {data.available}
-        </p>
+      <div className="mt-2 flex justify-end border-t border-line pt-2">
         <FooterLink link={data.all} onNavigate={onNavigate} />
       </div>
     </div>
@@ -143,8 +156,71 @@ export function SchoolPanel({ data, onNavigate }: PanelProps<"school">) {
 }
 
 /* --------------------------------------------------------------------------
-   University: core courses
+   University and Olympiad: the same quiet rows, a round icon and a title
    -------------------------------------------------------------------------- */
+
+type Tone = "uni" | "gold";
+
+const toneChip: Record<Tone, string> = {
+  uni: "bg-uni-soft text-uni-ink ring-uni/25 group-hover:bg-uni group-hover:text-white group-hover:ring-uni",
+  gold: "bg-gold-soft text-gold-ink ring-gold/35 group-hover:bg-gold group-hover:text-night group-hover:ring-gold",
+};
+
+function RowList({
+  items,
+  icons,
+  tone,
+  labels,
+  onNavigate,
+}: {
+  items: NavLink[];
+  icons: Record<string, ComponentType<IconProps>>;
+  tone: Tone;
+  labels: NavData["labels"];
+  onNavigate: () => void;
+}) {
+  return (
+    <ul className="grid gap-1">
+      {items.map((item) => {
+        const Icon = icons[item.key] ?? FunctionIcon;
+        return (
+          <li key={item.key}>
+            <Link
+              href={item.href}
+              onClick={onNavigate}
+              className="group flex items-center gap-3.5 rounded-xl px-3 py-2 transition-colors hover:bg-paper"
+            >
+              <span
+                className={cn(
+                  "grid size-11 shrink-0 place-items-center rounded-full ring-1 transition-[background-color,color,box-shadow,transform] duration-200 ease-(--ease-out-quart) group-hover:-translate-y-0.5",
+                  toneChip[tone],
+                )}
+              >
+                <Icon size={20} weight="regular" />
+              </span>
+              <span className="min-w-0 flex-1 text-[15px] font-semibold tracking-tight text-ink">{item.title}</span>
+              <ArrowRightIcon
+                size={14}
+                weight="bold"
+                aria-hidden="true"
+                className="shrink-0 -translate-x-1 text-ink-3 opacity-0 transition-[opacity,transform] duration-200 group-hover:translate-x-0 group-hover:opacity-100"
+              />
+              {item.soon && <span className="sr-only">({labels.soon})</span>}
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function PanelFooter({ link, onNavigate }: { link: NavLink; onNavigate: () => void }) {
+  return (
+    <div className="mt-2 flex justify-end border-t border-line pt-2">
+      <FooterLink link={link} onNavigate={onNavigate} />
+    </div>
+  );
+}
 
 const subjectIcon: Record<string, ComponentType<IconProps>> = {
   analysis: FunctionIcon,
@@ -155,90 +231,24 @@ const subjectIcon: Record<string, ComponentType<IconProps>> = {
 export function UniversityPanel({ data, labels, onNavigate }: PanelProps<"university">) {
   return (
     <div>
-      <div className="flex items-center justify-between gap-4 pb-3">
-        <p className="text-[13px] text-ink-2">{data.intro}</p>
-        <SoonTag>{data.status}</SoonTag>
-      </div>
-      <ul className="-mx-2 grid gap-0.5">
-        {data.items.map((item) => {
-          const Icon = subjectIcon[item.key] ?? FunctionIcon;
-          return (
-            <li key={item.key}>
-              <Link
-                href={item.href}
-                onClick={onNavigate}
-                className="group flex items-center gap-4 rounded-xl p-2 transition-colors hover:bg-sunken"
-              >
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-uni-soft text-uni transition-colors group-hover:bg-uni group-hover:text-white">
-                  <Icon size={22} weight="regular" />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[15px] font-semibold tracking-tight text-ink">{item.title}</span>
-                  <span className="mt-0.5 block text-[13px] leading-snug text-ink-3">{item.text}</span>
-                </span>
-                {item.soon && <span className="sr-only">({labels.soon})</span>}
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-      <div className="mt-3 flex justify-end border-t border-line pt-3">
-        <FooterLink link={data.all} onNavigate={onNavigate} />
-      </div>
+      <RowList items={data.items} icons={subjectIcon} tone="uni" labels={labels} onNavigate={onNavigate} />
+      <PanelFooter link={data.all} onNavigate={onNavigate} />
     </div>
   );
 }
 
-/* --------------------------------------------------------------------------
-   Olympiad: a distinct night-and-gold card + resources
-   -------------------------------------------------------------------------- */
+const olympiadIcon: Record<string, ComponentType<IconProps>> = {
+  prep: BookOpenTextIcon,
+  practice: PencilSimpleLineIcon,
+  archive: ClockCounterClockwiseIcon,
+  contests: TrophyIcon,
+};
 
 export function OlympiadPanel({ data, labels, onNavigate }: PanelProps<"olympiad">) {
   return (
-    <div className="grid grid-cols-[14rem_1fr] gap-4">
-      <Link
-        href={data.about.href}
-        onClick={onNavigate}
-        className="group relative flex flex-col overflow-hidden rounded-xl bg-night p-4 text-night-ink"
-      >
-        <span aria-hidden="true" className="bg-plot-night absolute inset-0" />
-        <span className="relative grid size-10 place-items-center rounded-lg bg-gold text-night">
-          <MedalIcon size={22} weight="fill" />
-        </span>
-        <span className="relative mt-auto pt-8 text-[15px] leading-tight font-semibold tracking-tight">
-          {data.title}
-        </span>
-        <span className="relative mt-1.5 text-[13px] leading-snug text-night-ink-2">{data.text}</span>
-        <span className="relative mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-gold">
-          {data.about.title}
-          <ArrowRightIcon
-            size={14}
-            weight="bold"
-            className="transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
-          />
-        </span>
-      </Link>
-
-      <div className="flex flex-col">
-        <div className="flex justify-end pb-1">
-          <SoonTag>{data.status}</SoonTag>
-        </div>
-        <ul className="grid grid-cols-2 gap-1">
-          {data.items.map((item) => (
-            <li key={item.key}>
-              <Link
-                href={item.href}
-                onClick={onNavigate}
-                className="flex h-full flex-col rounded-xl p-3 transition-colors hover:bg-sunken"
-              >
-                <span className="text-[15px] font-semibold tracking-tight text-ink">{item.title}</span>
-                <span className="mt-1 text-[13px] leading-snug text-ink-3">{item.text}</span>
-                {item.soon && <span className="sr-only">({labels.soon})</span>}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
+    <div>
+      <RowList items={data.items} icons={olympiadIcon} tone="gold" labels={labels} onNavigate={onNavigate} />
+      <PanelFooter link={data.about} onNavigate={onNavigate} />
     </div>
   );
 }

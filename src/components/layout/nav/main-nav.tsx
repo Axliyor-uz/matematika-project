@@ -15,7 +15,7 @@ import { ProfileMenu } from "./profile-menu";
 import type { MenuKey, NavData, OpenKey } from "./types";
 
 /** Desired panel widths (px); clamped to the viewport. */
-const PANEL_WIDTH: Record<MenuKey, number> = { school: 760, university: 520, olympiad: 660 };
+const PANEL_WIDTH: Record<MenuKey, number> = { school: 520, university: 340, olympiad: 340 };
 const EDGE = 16;
 
 const FOCUSABLE = "a[href], button:not([disabled])";
@@ -33,8 +33,10 @@ const itemIdle = "text-ink-2 hover:bg-sunken hover:text-ink";
  * the menu sits on the true centre line whatever the side widths.
  * The centre holds either plain links or section dropdowns; the right side
  * either Sign in / Sign up or the profile menu.
- * - popovers open on click; clicking the open trigger, clicking outside,
- *   Escape or tabbing away closes them; only one is open at a time;
+ * - with a mouse, section popovers open on hover (after a short intent delay)
+ *   and close soon after the pointer leaves; a click keeps them open;
+ * - on touch and keyboard they open on click; clicking the open trigger,
+ *   clicking outside, Escape or tabbing away closes them; one at a time;
  * - ArrowDown on a trigger opens it and moves inside, arrows move between
  *   links inside, ArrowLeft/Right move between top-level items.
  */
@@ -49,6 +51,8 @@ export function MainNav({ data }: { data: NavData }) {
   const triggers = useRef<Partial<Record<OpenKey, HTMLButtonElement | null>>>({});
   const panels = useRef<Partial<Record<OpenKey, HTMLDivElement | null>>>({});
   const focusOnOpen = useRef(false);
+  const hoverTimer = useRef<number | undefined>(undefined);
+  const lastPointer = useRef("");
   const uid = useId();
   const mobileId = `${uid}-mobile`;
 
@@ -101,6 +105,30 @@ export function MainNav({ data }: { data: NavData }) {
       document.removeEventListener("keydown", onKey);
     };
   }, [open, place, close]);
+
+  useEffect(() => () => window.clearTimeout(hoverTimer.current), []);
+
+  /* Hover (mouse only) --------------------------------------------------- */
+
+  const hoverEnter = (key: MenuKey) => (e: React.PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    window.clearTimeout(hoverTimer.current);
+    // Moving between open sections switches at once; a fresh open waits a beat.
+    const delay = open && open !== "account" ? 0 : 90;
+    hoverTimer.current = window.setTimeout(() => setOpen(key), delay);
+  };
+
+  const hoverLeave = (key: MenuKey) => (e: React.PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    window.clearTimeout(hoverTimer.current);
+    hoverTimer.current = window.setTimeout(() => setOpen((c) => (c === key ? null : c)), 200);
+  };
+
+  const onTriggerClick = (key: MenuKey) => (e: React.MouseEvent) => {
+    window.clearTimeout(hoverTimer.current);
+    if (e.detail !== 0 && lastPointer.current === "mouse") setOpen(key);
+    else toggle(key);
+  };
 
   const closeMobile = useCallback(() => setMobileOpen(false), []);
   const toggle = (key: OpenKey) => setOpen((current) => (current === key ? null : key));
@@ -217,7 +245,12 @@ export function MainNav({ data }: { data: NavData }) {
               const active = section === key;
               const panelId = `${uid}-${key}`;
               return (
-                <li key={key} onBlur={onItemBlur}>
+                <li
+                  key={key}
+                  onBlur={onItemBlur}
+                  onPointerEnter={hoverEnter(key)}
+                  onPointerLeave={hoverLeave(key)}
+                >
                   <button
                     ref={(el) => {
                       triggers.current[key] = el;
@@ -226,7 +259,10 @@ export function MainNav({ data }: { data: NavData }) {
                     data-nav-top
                     aria-expanded={expanded}
                     aria-controls={panelId}
-                    onClick={() => toggle(key)}
+                    onPointerDown={(e) => {
+                      lastPointer.current = e.pointerType;
+                    }}
+                    onClick={onTriggerClick(key)}
                     onKeyDown={(e) => onTopKey(e, key)}
                     className={cn(topItem, active ? itemActive : expanded ? itemOpen : itemIdle)}
                   >
@@ -256,7 +292,12 @@ export function MainNav({ data }: { data: NavData }) {
                         exit={{ opacity: 0, y: -4, transition: { duration: 0.12 } }}
                         transition={{ duration: 0.2, ease: [0.25, 1, 0.5, 1] }}
                         style={{ left: panelLeft, width: panelWidth || PANEL_WIDTH[key] }}
-                        className="absolute top-[calc(100%+8px)] rounded-2xl bg-surface p-5 shadow-pop ring-1 ring-line"
+                        className={cn(
+                          "absolute top-[calc(100%+8px)] rounded-2xl bg-surface shadow-pop ring-1 ring-line",
+                          // An invisible bridge over the gap, so the pointer can reach the panel.
+                          "before:absolute before:inset-x-0 before:-top-3 before:h-3",
+                          "p-3",
+                        )}
                       >
                         {panelFor(key)}
                       </motion.div>

@@ -1,23 +1,24 @@
 import { getDictionary, getLocale } from "@/i18n/server";
 import { SiteFooter } from "@/components/layout/site-footer";
-import { ApproachSection } from "./approach-section";
+import { CtaSection } from "./cta-section";
+import { ModulesSection } from "./modules-section";
 import { HeroSection } from "./hero-section";
-import { LearningPaths } from "./learning-paths";
+import { LevelsSection } from "./levels-section";
 import { mathFont } from "./math";
-import { OlympiadSection } from "./olympiad-section";
-import { StartSection } from "./start-section";
+import { ProgramsSection } from "./programs-section";
 
 /** The home page sections and footer. Shared by `/` and the teacher area. */
 export async function HomeContent() {
   const [t, locale] = await Promise.all([getDictionary(), getLocale()]);
 
   return (
+    // mathFont: formulas inside the illustrations use `font-math`.
     <div className={mathFont.variable}>
       <HeroSection t={t} locale={locale} />
-      <LearningPaths t={t} locale={locale} />
-      <ApproachSection t={t} />
-      <OlympiadSection t={t} locale={locale} />
-      <StartSection t={t} locale={locale} />
+      <LevelsSection t={t} locale={locale} />
+      <ProgramsSection t={t} />
+      <ModulesSection t={t} />
+      <CtaSection t={t} locale={locale} />
       <SiteFooter t={t} locale={locale} />
     </div>
   );

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { findTopic } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -26,7 +27,16 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/school/[gr
   return { title: (topic.subtitle ?? topic.title)[locale] };
 }
 
-export default async function TopicLessonPage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/book">) {
+/** Params are URL data: read them inside Suspense so navigation stays instant. */
+export default function TopicLessonPage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/book">) {
+  return (
+    <Suspense fallback={<div aria-hidden="true" className="min-h-dvh bg-paper" />}>
+      <TopicLessonPageContent params={params} />
+    </Suspense>
+  );
+}
+
+async function TopicLessonPageContent({ params }: { params: PageProps<"/[lang]/school/[grade]/[topic]/book">["params"] }) {
   const [t, locale, { grade, slug, Lesson }] = await Promise.all([getDictionary(), getLocale(), readTopic(params)]);
   return <Lesson locale={locale} backHref={`/${locale}/school/${grade}/${slug}`} labels={t.lesson} />;
 }

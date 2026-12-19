@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRightIcon } from "@phosphor-icons/react/ssr";
+import { ArrowRightIcon, ClockIcon } from "@phosphor-icons/react/ssr";
 import { cn } from "@/lib/cn";
 import { pill } from "@/lib/pill";
 
@@ -103,5 +103,20 @@ export function ArrowLink({ href, children, className }: ButtonProps) {
         className="transition-transform duration-300 ease-(--ease-spring) group-hover:translate-x-0.5"
       />
     </Link>
+  );
+}
+
+/** Small "coming soon" tag, shared by cards that have no page yet. */
+export function SoonTag({ children, className }: { children: string; className?: string }) {
+  return (
+    <span
+      className={cn(
+        "inline-flex shrink-0 items-center gap-1.5 rounded-full bg-sunken px-3 py-1.5 text-xs font-semibold text-ink-3",
+        className,
+      )}
+    >
+      <ClockIcon aria-hidden="true" size={14} weight="bold" />
+      {children}
+    </span>
   );
 }

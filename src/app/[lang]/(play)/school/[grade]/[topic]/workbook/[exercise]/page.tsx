@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { workbookExercise, workbookFor } from "@/content/workbook";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -30,9 +31,16 @@ export async function generateMetadata({
   return { title: `${ex.n}. ${ex.title[locale]}` };
 }
 
-export default async function WorkbookExercisePage({
-  params,
-}: PageProps<"/[lang]/school/[grade]/[topic]/workbook/[exercise]">) {
+/** Params are URL data: read them inside Suspense so navigation stays instant. */
+export default function WorkbookExercisePage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/workbook/[exercise]">) {
+  return (
+    <Suspense fallback={<div aria-hidden="true" className="min-h-dvh bg-paper" />}>
+      <WorkbookExercisePageContent params={params} />
+    </Suspense>
+  );
+}
+
+async function WorkbookExercisePageContent({ params }: { params: PageProps<"/[lang]/school/[grade]/[topic]/workbook/[exercise]">["params"] }) {
   const [t, locale, { grade, slug, n, Player }] = await Promise.all([getDictionary(), getLocale(), readExercise(params)]);
   return <Player n={n} locale={locale} backHref={`/${locale}/school/${grade}/${slug}/workbook`} labels={t.lesson} />;
 }

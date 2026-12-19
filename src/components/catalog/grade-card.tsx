@@ -1,64 +1,105 @@
 import Link from "next/link";
 import { ArrowRightIcon } from "@phosphor-icons/react/ssr";
-import { bandOf } from "@/content/education";
+import type { Band } from "@/content/education";
+import { GradeIllustration } from "@/components/art/grade-illustrations";
+import { SoonButton } from "@/components/teacher/soon-toast";
 import { cn } from "@/lib/cn";
 import { bandStyles } from "./band-styles";
 
 /**
- * School-page card for one grade — a clean, catalogue-style card. With `href`
- * (the grade has content) the whole card is a link with an "Open" button;
- * without it the card is quiet and says "Coming soon".
+ * A grade as a horizontal card: an illustration panel (with the grade number),
+ * the grade's name, its topic count and an arrow. Every grade looks the same;
+ * without `href` the grade is not ready and pressing it shows the
+ * "coming soon" notice instead.
+ * The drawing lives in `GradeIllustration`; this component only lays it out.
  */
 export function GradeCard({
-  grade,
+  n,
   label,
+  band,
+  meta,
   href,
-  labels,
-  wide = false,
+  delay = 0,
 }: {
-  grade: number;
+  n: number;
   label: string;
+  band: Band;
+  /** "26 mavzu"; left out when there is nothing to count yet. */
+  meta?: string;
   href?: string;
-  labels: { open: string; soon: string };
-  wide?: boolean;
+  delay?: number;
 }) {
-  const s = bandStyles[bandOf(grade)];
+  const s = bandStyles[band];
 
-  return (
-    <li
-      className={cn(
-        "group relative flex aspect-square flex-col overflow-hidden rounded-3xl bg-surface p-4 shadow-card ring-1 ring-line sm:aspect-5/4 sm:p-5",
-        href && "transition-[translate,box-shadow] duration-500 ease-(--ease-out-quart) hover:-translate-y-1 hover:shadow-card-hover",
-        wide && "max-sm:col-span-2 max-sm:aspect-[2.2/1]",
-      )}
-    >
-      {/* Grade band colour */}
-      <span aria-hidden="true" className={cn("absolute inset-x-0 top-0 h-1.5", s.bar)} />
-
-      <span className="text-sm font-medium text-ink-2">{label}</span>
-
-      <span className="mt-auto flex items-end justify-between gap-2">
+  const body = (
+    <>
+      <span
+        className={cn(
+          "relative grid h-[5.5rem] w-[7.25rem] shrink-0 place-items-center overflow-hidden rounded-xl px-2 pt-2 pb-1 transition-colors duration-300",
+          s.soft,
+        )}
+      >
         <span
           className={cn(
-            "text-[3.5rem] leading-[0.8] font-semibold tracking-[-0.05em] tabular-nums sm:text-[4.5rem]",
-            href ? s.ink : "text-ink/20",
+            "absolute top-1.5 left-1.5 z-10 grid h-6 min-w-6 place-items-center rounded-lg px-1.5 text-[13px] leading-none font-bold tabular-nums",
+            "bg-surface/90 shadow-[0_1px_2px_rgb(0_0_0/0.06)]",
+            s.ink,
           )}
         >
-          {grade}
+          {n}
         </span>
+        <span className="block size-full transition-transform duration-500 ease-(--ease-spring) group-hover:-translate-y-0.5 group-hover:scale-[1.04] motion-reduce:transition-none">
+          <GradeIllustration grade={n} />
+        </span>
+      </span>
 
-        {href ? (
-          <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-ink px-3.5 text-sm font-semibold text-paper transition-[gap] duration-300 group-hover:gap-2.5">
-            {labels.open}
-            <ArrowRightIcon size={14} weight="bold" />
+      <span className="min-w-0 flex-1">
+        <span className="block text-[17px] leading-tight font-semibold tracking-[-0.01em] text-ink">
+          {label}
+        </span>
+        {meta && (
+          <span className="mt-1 flex items-center gap-1.5 text-[13px] font-medium text-ink-2">
+            <span
+              aria-hidden="true"
+              className={cn("size-1.5 rounded-full", s.bar)}
+            />
+            {meta}
           </span>
-        ) : (
-          <span className="pb-1 text-xs font-medium text-ink-3">{labels.soon}</span>
         )}
       </span>
 
-      {/* Stretched link: the whole card is clickable */}
-      {href && <Link href={href} aria-label={label} className="absolute inset-0 rounded-3xl" />}
+      <span
+        aria-hidden="true"
+        className="grid size-9 shrink-0 place-items-center rounded-full bg-brand-tint text-brand transition-colors duration-300 group-hover:bg-brand group-hover:text-on-brand"
+      >
+        <ArrowRightIcon
+          size={16}
+          weight="bold"
+          className="transition-transform duration-300 group-hover:translate-x-0.5"
+        />
+      </span>
+    </>
+  );
+
+  const frame = cn(
+    "group flex h-full w-full items-center gap-4 rounded-2xl bg-surface p-2.5 pr-4 text-left shadow-card ring-1 ring-line",
+    "transition-[translate,box-shadow] duration-300 ease-(--ease-out-quart) hover:-translate-y-0.5 hover:shadow-card-hover hover:ring-line-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand motion-reduce:transition-none",
+  );
+
+  return (
+    <li
+      className="animate-rise motion-reduce:animate-none"
+      style={{ animationDelay: `${delay}ms` }}
+    >
+      {href ? (
+        <Link href={href} className={frame}>
+          {body}
+        </Link>
+      ) : (
+        <SoonButton name={label} className={frame}>
+          {body}
+        </SoonButton>
+      )}
     </li>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { findTopic } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -27,7 +28,16 @@ export async function generateMetadata({
   return { title: `${t.play.games[gameName(grade, slug, game)].title} · ${(topic.subtitle ?? topic.title)[locale]}` };
 }
 
-export default async function GamePage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/games/[game]">) {
+/** Params are URL data: read them inside Suspense so navigation stays instant. */
+export default function GamePage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/games/[game]">) {
+  return (
+    <Suspense fallback={<div aria-hidden="true" className="min-h-dvh bg-paper" />}>
+      <GamePageContent params={params} />
+    </Suspense>
+  );
+}
+
+async function GamePageContent({ params }: { params: PageProps<"/[lang]/school/[grade]/[topic]/games/[game]">["params"] }) {
   const [t, locale, { grade, slug, topic, game }] = await Promise.all([getDictionary(), getLocale(), readGame(params)]);
   return (
     <GamePlayer
