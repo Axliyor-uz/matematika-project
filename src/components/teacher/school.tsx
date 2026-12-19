@@ -36,7 +36,6 @@ import {
   GradeTopics,
   type GradeChapter,
 } from "./grade-topics";
-import { SoonToaster } from "./soon-toast";
 
 const fill = (template: string, n: number | string) =>
   template.replace("{n}", String(n));
@@ -147,6 +146,9 @@ export function TeacherSchool({
     (gradeTopics[n] ?? [])
       .flatMap((c) => c.lessons)
       .filter((l) => hasTopic(n, l.slug)).length;
+  // A grade still in the works shows how many topics its textbook has, if known.
+  const lessonCount = (n: number) =>
+    (gradeTopics[n] ?? []).flatMap((c) => c.lessons).length;
 
   return (
     <div className="space-y-10">
@@ -187,7 +189,9 @@ export function TeacherSchool({
                 meta={
                   grade.available
                     ? fill(t.school.topics, topicCount(grade.n))
-                    : t.school.soon
+                    : lessonCount(grade.n)
+                      ? fill(t.school.topics, lessonCount(grade.n))
+                      : undefined
                 }
                 href={
                   grade.available
@@ -281,8 +285,6 @@ export function TeacherGrade({
           labels={{
             all: t.teacher.topic.all,
             empty: t.teacher.topic.empty,
-            soonTitle: t.teacher.topic.soonTitle,
-            soonText: t.teacher.topic.soonText,
             page: t.school.pageN,
             topics: t.school.topics,
             exercises: t.school.exercises,
@@ -378,11 +380,6 @@ export function TeacherTopic({
         text={t.school.hubText}
         chips={[fill(t.school.pageN, topic.page)]}
         aside={<GradeIllustration grade={grade} />}
-      />
-
-      <SoonToaster
-        title={t.teacher.topic.soonTitle}
-        text={t.teacher.topic.soonText}
       />
 
       <section aria-labelledby="steps-title">

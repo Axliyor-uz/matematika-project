@@ -90,6 +90,7 @@ const uz = {
       items: {
         imo: { title: "IMO", text: "Nostandart masalalar, mantiqiy fikrlash va olimpiada usullari — gʻalabaga eltuvchi yoʻl." },
         certificate: { title: "Milliy sertifikat", text: "Matematikadan milliy sertifikat imtihoniga bosqichma-bosqich tayyorgarlik: mavzular takrori va test topshiriqlari." },
+        sat: { title: "SAT", text: "SAT imtihonining matematika boʻlimiga tayyorgarlik: toʻrt yoʻnalish boʻyicha mavzular va testlar." },
       },
     },
     modules: {
@@ -261,7 +262,20 @@ const uz = {
   teacher: {
     eyebrow: "Oʻqituvchi kabineti",
     greeting: "Xush kelibsiz, {name}!",
-    text: "Darsga tayyorlanish uchun barcha materiallar bir joyda: interaktiv darslik, mashq daftari va oʻyinlar.",
+    home: {
+      text: "Bugun qaysi boʻlimdan boshlaymiz?",
+      cards: {
+        kindergarten: "Sanash, shakllar va taqqoslash",
+        school: "1–11-sinflar uchun darslar",
+        university: "Oliy matematika kurslari",
+        imo: "Olimpiada masalalari va usullari",
+        sat: "SAT matematika boʻlimiga tayyorgarlik",
+        certificate: "Milliy sertifikat imtihoniga tayyorgarlik",
+        boardGames: "Doskada guruh bilan oʻynaladigan oʻyinlar",
+        library: "Adabiyotlar, darsliklar, qoʻllanmalar va maqolalar",
+        classes: "Sinflaringizni boshqaring",
+      },
+    },
     sidebar: {
       label: "Oʻqituvchi menyusi",
       sections: "Boʻlimlar",
@@ -281,31 +295,6 @@ const uz = {
       boardGames: "Doskada oʻyinlar",
       library: "Kutubxona",
       classes: "Sinflarim",
-    },
-    stats: {
-      topics: "Tayyor mavzular",
-      lessons: "Interaktiv darslar",
-      exercises: "Mashq topshiriqlari",
-      games: "Oʻyinlar",
-    },
-    progress: {
-      title: "Sinflar boʻyicha materiallar",
-      text: "Har bir sinfda qancha mavzu tayyor ekanini koʻring.",
-      ready: "{ready} / {total} mavzu tayyor",
-    },
-    plan: {
-      title: "Dars rejasi",
-      text: "Har bir mavzuni uch bosqichda oʻting.",
-      steps: [
-        { title: "Tushuntiring", text: "Interaktiv darslikni sinf ekranida oching." },
-        { title: "Mustahkamlang", text: "Mashq daftaridagi topshiriqlarni birga bajaring." },
-        { title: "Sinab koʻring", text: "Oʻyinlar bilan bilimni qiziqarli tekshiring." },
-      ],
-    },
-    gradePage: "Sinf sahifasi",
-    tip: {
-      title: "Darsni sinfda koʻrsating",
-      text: "Interaktiv darslikni proyektor yoki elektron doskada oching va topshiriqlarni oʻquvchilar bilan birga bajaring.",
     },
     sections: {
       status: "Tayyorlanmoqda",
@@ -343,39 +332,22 @@ const uz = {
     pages: {
       library: {
         title: "Kutubxona",
-        text: "Interaktiv darsliklar va mashq daftarlari — sinfma-sinf, mavzu boʻyicha.",
+        text: "Adabiyotlar, darsliklar, qoʻllanmalar va maqolalar.",
+        shelves: {
+          literature: "Adabiyotlar",
+          textbooks: "Darsliklar",
+          guides: "Qoʻllanmalar",
+          articles: "Maqolalar",
+        },
       },
       boardGames: {
         title: "Doskada oʻyinlar",
-        text: "Butun sinf bilan oʻynash uchun: oʻyinni elektron doskada oching va oʻquvchilar navbat bilan javob bersin.",
+        text: "Doskada guruh bilan oʻynaladigan oʻyinlar.",
       },
     },
     classes: {
       title: "Sinflarim",
-      text: "Sinflaringizni qoʻshing, oʻquvchilar roʻyxatini yuriting va oʻtilgan mavzularni belgilab boring.",
-      local: "Maʼlumotlar faqat shu brauzerda saqlanadi.",
-      add: "Sinf qoʻshish",
-      name: "Sinf nomi",
-      namePlaceholder: "Masalan, 5-A",
-      grade: "Sinf",
-      create: "Qoʻshish",
-      cancel: "Bekor qilish",
-      emptyTitle: "Hali sinf yoʻq",
-      emptyText: "Birinchi sinfingizni qoʻshing: oʻquvchilar roʻyxati va mavzular shu yerda boʻladi.",
-      students: "Oʻquvchilar",
-      studentsCount: "{n} oʻquvchi",
-      addStudent: "Qoʻshish",
-      studentPlaceholder: "Oʻquvchining ism-familiyasi",
-      noStudents: "Roʻyxat hozircha boʻsh.",
-      remove: "Oʻchirish",
-      topics: "Mavzular",
-      covered: "{done} / {total} mavzu oʻtildi",
-      markDone: "Oʻtildi deb belgilash",
-      noTopics: "Bu sinf uchun interaktiv mavzular hali tayyor emas.",
-      open: "Ochish",
-      back: "Barcha sinflar",
-      deleteClass: "Sinfni oʻchirish",
-      confirmDelete: "“{name}” sinfi va uning roʻyxati oʻchiriladi. Davom etasizmi?",
+      text: "Sinflaringizni boshqaring.",
     },
   },
   account: {
@@ -433,6 +405,9 @@ const uz = {
       unavailable: "Hisoblar tizimi hali ishga tushmagan. Darslardan roʻyxatdan oʻtmasdan foydalanishingiz mumkin.",
       noAccount: "Hisobingiz yoʻqmi?",
       toSignup: "Roʻyxatdan oʻting",
+      or: "yoki",
+      demo: "Demo akkaunt orqali davom etish",
+      demoNote: "Oʻqituvchi kabinetini roʻyxatdan oʻtmasdan koʻrib chiqing.",
     },
     signup: {
       title: "Roʻyxatdan oʻtish",

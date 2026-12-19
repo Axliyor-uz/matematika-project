@@ -92,6 +92,7 @@ const en: Dictionary = {
       items: {
         imo: { title: "IMO", text: "Non-standard problems, logical thinking and olympiad methods — the road to winning." },
         certificate: { title: "National Certificate", text: "Step-by-step preparation for the national certificate exam in mathematics: topic review and test tasks." },
+        sat: { title: "SAT", text: "Preparation for the SAT maths section: topics and tests in four areas." },
       },
     },
     modules: {
@@ -263,7 +264,20 @@ const en: Dictionary = {
   teacher: {
     eyebrow: "Teacher's room",
     greeting: "Welcome, {name}!",
-    text: "Everything you need to prepare a lesson in one place: the interactive textbook, the workbook and games.",
+    home: {
+      text: "Where shall we start today?",
+      cards: {
+        kindergarten: "Counting, shapes and comparing",
+        school: "Lessons for grades 1–11",
+        university: "Higher mathematics courses",
+        imo: "Olympiad problems and methods",
+        sat: "Preparation for the SAT maths section",
+        certificate: "Preparation for the national certificate exam",
+        boardGames: "Whiteboard games for the whole group",
+        library: "Literature, textbooks, guides and articles",
+        classes: "Manage your classes",
+      },
+    },
     sidebar: {
       label: "Teacher menu",
       sections: "Sections",
@@ -283,31 +297,6 @@ const en: Dictionary = {
       boardGames: "Board games",
       library: "Library",
       classes: "My classes",
-    },
-    stats: {
-      topics: "Topics ready",
-      lessons: "Interactive lessons",
-      exercises: "Workbook tasks",
-      games: "Games",
-    },
-    progress: {
-      title: "Materials by grade",
-      text: "How many topics are ready in each grade.",
-      ready: "{ready} of {total} topics ready",
-    },
-    plan: {
-      title: "Lesson plan",
-      text: "Take every topic in three steps.",
-      steps: [
-        { title: "Explain", text: "Open the interactive textbook on the class screen." },
-        { title: "Practise", text: "Work through the workbook tasks together." },
-        { title: "Check", text: "Test what was learnt with games." },
-      ],
-    },
-    gradePage: "Grade page",
-    tip: {
-      title: "Show the lesson in class",
-      text: "Open the interactive textbook on a projector or interactive whiteboard and work through the tasks together with your students.",
     },
     sections: {
       status: "In preparation",
@@ -345,39 +334,22 @@ const en: Dictionary = {
     pages: {
       library: {
         title: "Library",
-        text: "Interactive textbooks and workbooks, by grade and topic.",
+        text: "Literature, textbooks, guides and articles.",
+        shelves: {
+          literature: "Literature",
+          textbooks: "Textbooks",
+          guides: "Guides",
+          articles: "Articles",
+        },
       },
       boardGames: {
         title: "Board games",
-        text: "For the whole class: open a game on the interactive whiteboard and let students answer in turn.",
+        text: "Games the whole group plays together on the whiteboard.",
       },
     },
     classes: {
       title: "My classes",
-      text: "Add your classes, keep student lists and mark the topics you have covered.",
-      local: "Data is stored only in this browser.",
-      add: "Add a class",
-      name: "Class name",
-      namePlaceholder: "For example, 5-A",
-      grade: "Grade",
-      create: "Add",
-      cancel: "Cancel",
-      emptyTitle: "No classes yet",
-      emptyText: "Add your first class: the student list and topics will live here.",
-      students: "Students",
-      studentsCount: "{n} students",
-      addStudent: "Add",
-      studentPlaceholder: "Student's full name",
-      noStudents: "The list is empty for now.",
-      remove: "Remove",
-      topics: "Topics",
-      covered: "{done} of {total} topics covered",
-      markDone: "Mark as covered",
-      noTopics: "Interactive topics for this grade are still being prepared.",
-      open: "Open",
-      back: "All classes",
-      deleteClass: "Delete class",
-      confirmDelete: "The class “{name}” and its list will be deleted. Continue?",
+      text: "Manage your classes.",
     },
   },
   account: {
@@ -435,6 +407,9 @@ const en: Dictionary = {
       unavailable: "Accounts are not available yet. Lessons are open without signing up.",
       noAccount: "No account yet?",
       toSignup: "Sign up",
+      or: "or",
+      demo: "Continue with a demo account",
+      demoNote: "Explore the teacher area without signing up.",
     },
     signup: {
       title: "Create an account",

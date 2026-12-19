@@ -13,7 +13,12 @@ export default async function TeacherSettingsPage() {
   const s = t.account.settings;
 
   return (
-    <AccountPage title={s.title} text={s.text} className="divide-y divide-line" inset>
+    <AccountPage
+      title={s.title}
+      text={s.text}
+      className="divide-y divide-line"
+      inset
+    >
       <AccountRow label={s.appearance} hint={s.appearanceText}>
         <ThemeToggle labels={t.nav.theme} />
       </AccountRow>

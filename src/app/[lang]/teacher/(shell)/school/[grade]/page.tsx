@@ -34,6 +34,10 @@ export default function TeacherGradePage({ params }: Props) {
 }
 
 async function Content({ params }: { params: Props["params"] }) {
-  const [t, locale, grade] = await Promise.all([getDictionary(), getLocale(), readGrade(params)]);
+  const [t, locale, grade] = await Promise.all([
+    getDictionary(),
+    getLocale(),
+    readGrade(params),
+  ]);
   return <TeacherGrade t={t} locale={locale} grade={grade} />;
 }

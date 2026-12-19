@@ -10,5 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
 /** Teacher dashboard: the teacher's own page, not the public preview. */
 export default async function TeacherPage() {
   const [t, locale] = await Promise.all([getDictionary(), getLocale()]);
-  return <TeacherDashboard t={t} locale={locale} name={t.account.defaultName} />;
+  return (
+    <TeacherDashboard t={t} locale={locale} name={t.account.defaultName} />
+  );
 }

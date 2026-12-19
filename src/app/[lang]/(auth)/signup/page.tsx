@@ -26,10 +26,12 @@ export default async function SignupPage() {
           <li key={role}>
             <RoleCard
               role={role}
-              href={routes.role(locale, role)}
+              // Only the teacher area is open for now; student and parent cannot be chosen yet.
+              href={role === "teacher" ? routes.role(locale, role) : undefined}
               title={s.roles[role].title}
               text={s.roles[role].text}
               cta={s.choose}
+              locked={t.nav.soon}
             />
           </li>
         ))}

@@ -9,12 +9,12 @@ import { cn } from "@/lib/cn";
  */
 
 /** A part that moves on hover; transforms around its own box unless told otherwise. */
-const move =
+export const move =
   "transition-transform duration-500 ease-(--ease-spring) [transform-box:fill-box] motion-reduce:transition-none";
-const soft = { fill: "currentColor", fillOpacity: 0.22 } as const;
-const tone = "var(--tone)";
+export const soft = { fill: "currentColor", fillOpacity: 0.22 } as const;
+export const tone = "var(--tone)";
 
-function Glyph({ className, children }: { className?: string; children: ReactNode }) {
+export function Glyph({ className, children }: { className?: string; children: ReactNode }) {
   return (
     <svg
       viewBox="0 0 48 48"
@@ -31,7 +31,7 @@ function Glyph({ className, children }: { className?: string; children: ReactNod
   );
 }
 
-type GlyphProps = { className?: string };
+export type GlyphProps = { className?: string };
 
 /** Oʻquv materiallari: an open book with a video play button on its page. */
 function Materials({ className }: GlyphProps) {

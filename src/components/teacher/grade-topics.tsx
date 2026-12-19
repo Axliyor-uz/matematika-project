@@ -19,7 +19,7 @@ import {
 import type { Band } from "@/content/education";
 import { cn } from "@/lib/cn";
 import { bandTheme } from "./band-theme";
-import { showSoon, SoonButton, SoonToaster } from "./soon-toast";
+import { showSoon, SoonButton } from "./soon-toast";
 
 /*
  * A grade's topics for the teacher: search, filter by material, and under each
@@ -55,8 +55,6 @@ export type GradeTopicsLabels = {
   materials: Record<Material, string>;
   exercises: string;
   games: string;
-  soonTitle: string;
-  soonText: string;
 };
 
 const icon: Record<Material, React.ComponentType<IconProps>> = {
@@ -334,8 +332,6 @@ export function GradeTopics({
 
   return (
     <div className="space-y-6">
-      <SoonToaster title={labels.soonTitle} text={labels.soonText} />
-
       {/* Filter by material: scrolls on phones, wraps on wider screens */}
       <div
         role="toolbar"

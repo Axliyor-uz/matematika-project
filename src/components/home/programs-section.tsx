@@ -5,6 +5,7 @@ import { cn } from "@/lib/cn";
 import { pill } from "@/lib/pill";
 import { CertificateArt } from "@/components/art/certificate-art";
 import { ImoArt } from "@/components/art/imo-art";
+import { SatArt } from "@/components/art/sat-art";
 import { Container, SectionHeader, SoonTag } from "./primitives";
 
 type ProgramKey = keyof Dictionary["home"]["programs"]["items"];
@@ -16,6 +17,8 @@ const textures: Record<ProgramKey, string> = {
   // Ruled exam paper.
   certificate:
     "bg-[repeating-linear-gradient(to_bottom,transparent_0_27px,var(--color-grid)_27px_28px)] [mask-image:radial-gradient(90%_80%_at_70%_100%,#000,transparent_75%)]",
+  // Dotted answer-sheet paper.
+  sat: "bg-dots [mask-image:radial-gradient(90%_80%_at_70%_100%,#000,transparent_75%)]",
 };
 
 function ProgramCard({
@@ -92,6 +95,7 @@ export function ProgramsSection({ t }: { t: Dictionary }) {
   const programs: { key: ProgramKey; art: React.ReactNode; href?: string }[] = [
     { key: "imo", art: <ImoArt /> },
     { key: "certificate", art: <CertificateArt /> },
+    { key: "sat", art: <SatArt /> },
   ];
 
   return (
@@ -99,9 +103,10 @@ export function ProgramsSection({ t }: { t: Dictionary }) {
     <section id="olympiad" aria-labelledby="programs-title" className="pb-20 lg:pb-28">
       <Container>
         <SectionHeader id="programs-title" eyebrow={p.eyebrow} title={p.title} text={p.text} />
-        <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-14 lg:gap-6">
-          {programs.map((program) => (
-            <li key={program.key}>
+        <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-14 lg:grid-cols-3 lg:gap-6">
+          {programs.map((program, i) => (
+            // On tablets the third card sits centred under the first two.
+            <li key={program.key} className={cn(i === 2 && "md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-[calc(50%-0.625rem)]")}>
               <ProgramCard
                 id={program.key}
                 item={p.items[program.key]}

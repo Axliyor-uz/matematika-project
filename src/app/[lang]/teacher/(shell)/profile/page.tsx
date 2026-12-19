@@ -20,7 +20,11 @@ export default async function TeacherProfilePage() {
         <Avatar name={account.name} className="size-16 text-2xl" />
         <div className="min-w-0">
           <p className="truncate text-heading">{account.name}</p>
-          {account.role !== account.name && <p className="mt-0.5 text-sm font-medium text-brand-ink">{account.role}</p>}
+          {account.role !== account.name && (
+            <p className="mt-0.5 text-sm font-medium text-brand-ink">
+              {account.role}
+            </p>
+          )}
         </div>
       </div>
       <div className="divide-y divide-line">

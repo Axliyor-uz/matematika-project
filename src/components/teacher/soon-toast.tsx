@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 /*
  * "Coming soon" without greying anything out: every material looks ready, and
  * pressing one that is not made yet shows a short notice at the bottom of the
- * screen. One <SoonToaster> per page; anything can call showSoon(name).
+ * screen. One <SoonToaster> in the teacher layout; anything can call showSoon(name).
  */
 
 type Notice = { id: number; name: string };
