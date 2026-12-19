@@ -4,10 +4,12 @@ import {
   ArrowRightIcon,
   BackpackIcon,
   NotePencilIcon,
+  PlayCircleIcon,
   PuzzlePieceIcon,
 } from "@phosphor-icons/react/ssr";
 import { bandOf, gradeLabel } from "@/content/education";
 import { findTopic, gradeTopics } from "@/content/topics";
+import { videoFor, youtubeEmbed } from "@/content/videos";
 import { workbookFor } from "@/content/workbook";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
@@ -231,7 +233,7 @@ export function TeacherGrade({
         const open = hasTopic(grade, lesson.slug);
         const m = open
           ? topicMaterials(grade, lesson.slug)
-          : { book: false, workbook: false, games: false };
+          : { book: false, video: false, workbook: false, games: false };
         const base = lesson.slug
           ? routes.teacherSchool(locale, grade, lesson.slug)
           : "";
@@ -244,7 +246,7 @@ export function TeacherGrade({
           href: open ? base : undefined,
           links: {
             book: m.book ? `${base}/book` : undefined,
-            video: undefined,
+            video: m.video ? `${base}/video` : undefined,
             workbook: m.workbook ? `${base}/workbook` : undefined,
             games: m.games ? `${base}/games` : undefined,
           },
@@ -339,7 +341,7 @@ export function TeacherTopic({
       title: t.school.video,
       meta: undefined,
       text: t.school.videoText,
-      href: undefined,
+      href: has.video ? `${base}/video` : undefined,
     },
     {
       key: "workbook",
@@ -545,6 +547,47 @@ export function TeacherTopicGames({
           </li>
         ))}
       </ul>
+    </div>
+  );
+}
+
+/** The topic's video lesson, embedded from YouTube. */
+export function TeacherTopicVideo({
+  t,
+  locale,
+  grade,
+  slug,
+}: {
+  t: Dictionary;
+  locale: Locale;
+  grade: number;
+  slug: string;
+}) {
+  const topic = findTopic(grade, slug)!;
+  const title = (topic.subtitle ?? topic.title)[locale];
+  const video = videoFor(grade, slug)!;
+
+  return (
+    <div className="space-y-8">
+      <TeacherHeading
+        crumbs={schoolCrumbs(t, locale, grade, { slug, title }, t.school.video)}
+        crumbsLabel={t.nav.breadcrumb}
+        badge={iconBadge(PlayCircleIcon, "bg-art-coral-soft text-warm-ink")}
+        title={t.school.video}
+        text={t.school.videoText}
+        chips={[title]}
+      />
+
+      <div className="animate-rise overflow-hidden rounded-[1.5rem] bg-black shadow-card ring-1 ring-line motion-reduce:animate-none">
+        <iframe
+          src={youtubeEmbed(video.youtubeId)}
+          title={`${t.school.video} · ${title}`}
+          className="aspect-video w-full"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      </div>
     </div>
   );
 }
