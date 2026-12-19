@@ -1,7 +1,3 @@
-/* Education levels shown on the home page. */
-export const levels = ["kindergarten", "school", "university"] as const;
-export type Level = (typeof levels)[number];
-
 /* School: grades 1–11 of the Uzbek general education system. */
 export const grades = Array.from({ length: 11 }, (_, i) => i + 1);
 

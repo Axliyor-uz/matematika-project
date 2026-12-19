@@ -4,9 +4,9 @@ import { gradeLabel } from "@/content/education";
 import { findTopic } from "@/content/topics";
 import { workbookFor } from "@/content/workbook";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
-import { ArtCard } from "@/components/art-card";
-import { topicHubArt } from "@/components/artwork";
+import { LevelPage } from "@/components/catalog/level-page";
+import { ArtCard } from "@/components/catalog/art-card";
+import { topicHubArt } from "@/components/catalog/artwork";
 import { hasTopic, lessonFor, topicsWithContent, workbookPlayerFor } from "@/lessons";
 import { gamesFor, hasGames } from "@/games";
 

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { gradeLabel, grades } from "@/content/education";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
-import { GradeCard } from "@/components/grade-card";
+import { LevelPage } from "@/components/catalog/level-page";
+import { GradeCard } from "@/components/catalog/grade-card";
 import { gradeTopics } from "@/content/topics";
 
 export async function generateMetadata(): Promise<Metadata> {

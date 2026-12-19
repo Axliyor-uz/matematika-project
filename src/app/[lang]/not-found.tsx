@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { SiteHeader } from "@/components/site-header";
+import { SiteHeader } from "@/components/layout/site-header";
 
 export default async function NotFound() {
   const [t, locale] = await Promise.all([getDictionary(), getLocale()]);
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader variant="public" />
       <section id="main" className="relative isolate">
         <div
           aria-hidden="true"
@@ -23,7 +23,7 @@ export default async function NotFound() {
           <p className="mt-2 text-ink-2">{t.notFound.text}</p>
           <Link
             href={`/${locale}`}
-            className="mt-8 inline-flex h-12 items-center rounded-full bg-ink px-6 font-medium text-white transition-transform active:scale-95"
+            className="mt-8 inline-flex h-12 items-center rounded-full bg-ink px-6 font-medium text-paper transition-transform active:scale-95"
           >
             {t.notFound.home}
           </Link>

@@ -3,9 +3,9 @@ import { notFound } from "next/navigation";
 import { bandOf, gradeLabel } from "@/content/education";
 import { gradeTopics, gradesWithTopics } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
-import { TopicCard, chapterAccents } from "@/components/topic-card";
-import { bandStyles } from "@/components/band-styles";
+import { LevelPage } from "@/components/catalog/level-page";
+import { TopicCard, chapterAccents } from "@/components/catalog/topic-card";
+import { bandStyles } from "@/components/catalog/band-styles";
 import { hasTopic } from "@/lessons";
 import { cn } from "@/lib/cn";
 

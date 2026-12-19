@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { findTopic } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/level-page";
-import { ArtCard } from "@/components/art-card";
-import { gameArt } from "@/components/artwork";
+import { LevelPage } from "@/components/catalog/level-page";
+import { ArtCard } from "@/components/catalog/art-card";
+import { gameArt } from "@/components/catalog/artwork";
 import { gameName, gamesFor, hasGames } from "@/games";
 import { topicsWithContent } from "@/lessons";
 
