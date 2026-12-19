@@ -6,14 +6,17 @@ export function AccountPage({
   text,
   children,
   className,
+  inset = false,
 }: {
   title: string;
   text: string;
   children: React.ReactNode;
   className?: string;
+  /** Inside an app shell (teacher sidebar): no centring or page padding. */
+  inset?: boolean;
 }) {
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
+    <div className={inset ? "w-full max-w-3xl" : "mx-auto w-full max-w-3xl px-4 pt-10 pb-20 sm:px-6 sm:pt-14"}>
       <h1 className="text-[2rem] leading-tight font-semibold tracking-[-0.028em]">{title}</h1>
       <p className="mt-2 text-lead text-ink-2">{text}</p>
       <div className={cn("mt-8 overflow-hidden rounded-[1.25rem] bg-surface shadow-card ring-1 ring-line", className)}>

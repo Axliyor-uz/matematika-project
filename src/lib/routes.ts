@@ -1,6 +1,17 @@
 import type { Locale } from "@/i18n/config";
 import type { Role } from "./roles";
 
+export type TeacherPage =
+  | "kindergarten"
+  | "school"
+  | "university"
+  | "imo"
+  | "sat"
+  | "certificate"
+  | "games"
+  | "library"
+  | "classes";
+
 /** App URLs in one place, so links and pages cannot drift apart. */
 export const routes = {
   home: (locale: Locale) => `/${locale}`,
@@ -14,4 +25,9 @@ export const routes = {
   role: (locale: Locale, role: Role) => `/${locale}/${role}`,
   profile: (locale: Locale, role: Role) => `/${locale}/${role}/profile`,
   settings: (locale: Locale, role: Role) => `/${locale}/${role}/settings`,
+  /** Teacher area pages: the dashboard is `role(locale, "teacher")`. */
+  teacher: (locale: Locale, page: TeacherPage) => `/${locale}/teacher/${page}`,
+  /** A grade, topic or topic page inside the teacher area: `teacherSchool(l, 5, "recall", "games")`. */
+  teacherSchool: (locale: Locale, ...parts: (string | number)[]) =>
+    [`/${locale}/teacher/school`, ...parts].join("/"),
 };

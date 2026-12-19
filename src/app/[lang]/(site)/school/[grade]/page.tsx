@@ -1,157 +1,131 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { bandOf, gradeLabel } from "@/content/education";
 import { gradeTopics, gradesWithTopics } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/catalog/level-page";
-import { TopicCard, chapterAccents } from "@/components/catalog/topic-card";
-import { bandStyles } from "@/components/catalog/band-styles";
-import { hasTopic } from "@/lessons";
-import { cn } from "@/lib/cn";
+import { GradeArt } from "@/components/art/grade-art";
+import { PageHero, PageSkeleton } from "@/components/catalog/page-hero";
+import { ChapterCard, TopicRow } from "@/components/catalog/topic-list";
+import { Container } from "@/components/home/primitives";
+import { hasTopic, topicMaterials } from "@/lessons";
+import { routes } from "@/lib/routes";
+
+type Params = PageProps<"/[lang]/school/[grade]">["params"];
 
 export async function generateStaticParams() {
   return gradesWithTopics.map((g) => ({ grade: String(g) }));
 }
 
-async function readGrade(params: PageProps<"/[lang]/school/[grade]">["params"]) {
+async function readGrade(params: Params) {
   const grade = Number((await params).grade);
   const chapters = gradeTopics[grade];
   if (!chapters) notFound();
   return { grade, chapters };
 }
 
-export async function generateMetadata({
-  params,
-}: PageProps<"/[lang]/school/[grade]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/[lang]/school/[grade]">): Promise<Metadata> {
   const [t, { grade }] = await Promise.all([getDictionary(), readGrade(params)]);
   return { title: gradeLabel(t.school.grade, grade) };
 }
 
 const fill = (template: string, n: number) => template.replace("{n}", String(n));
+const chip = "rounded-full bg-surface/80 px-3.5 py-1.5 text-sm font-semibold text-ink-2 ring-1 ring-line backdrop-blur-sm";
 
-export default async function GradePage({ params }: PageProps<"/[lang]/school/[grade]">) {
-  const [t, locale, { grade, chapters }] = await Promise.all([
-    getDictionary(),
-    getLocale(),
-    readGrade(params),
-  ]);
-  const band = bandStyles[bandOf(grade)];
-  const topicCount = chapters.reduce((n, c) => n + c.lessons.length, 0);
+/** Params are URL data: read them inside Suspense so the shell stays shared. */
+export default function GradePage({ params }: PageProps<"/[lang]/school/[grade]">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <GradeContent params={params} />
+    </Suspense>
+  );
+}
+
+async function GradeContent({ params }: { params: Params }) {
+  const [t, locale, { grade, chapters }] = await Promise.all([getDictionary(), getLocale(), readGrade(params)]);
+  const band = bandOf(grade);
+  const group = t.menu.school.groups[band];
+  const lessons = chapters.flatMap((c) => c.lessons);
+  const ready = lessons.filter((l) => hasTopic(grade, l.slug)).length;
+  const base = `${routes.school(locale)}/${grade}`;
 
   return (
-    <LevelPage back={{ href: `/${locale}/school`, label: t.levels.school.title }}>
-      <div className="grid gap-8 lg:grid-cols-[15rem_1fr] lg:gap-12">
-        {/* Grade summary + chapter jump links (sticky on desktop) */}
-        <aside className="self-start lg:sticky lg:top-28">
-          <div className="flex items-center gap-4 lg:block">
-            <div
-              className={cn(
-                "relative grid size-18 shrink-0 place-items-center rounded-3xl lg:aspect-4/3 lg:size-auto",
-                band.soft,
-              )}
-            >
-              <span
-                className={cn(
-                  "text-4xl leading-none font-semibold tracking-[-0.05em] tabular-nums lg:text-[6rem]",
-                  band.ink,
-                )}
-              >
-                {grade}
-              </span>
-            </div>
-            <div className="lg:mt-6">
-              <h1 className="text-[1.75rem] leading-tight font-semibold tracking-[-0.03em] lg:text-4xl">
-                {gradeLabel(t.school.grade, grade)}
-              </h1>
-              <p className="mt-1 text-sm text-ink-3">
-                {fill(t.school.chapters, chapters.length)} · {fill(t.school.topics, topicCount)}
-              </p>
-            </div>
-          </div>
+    <>
+      <PageHero
+        crumbs={[
+          { label: t.nav.home, href: routes.home(locale) },
+          { label: t.levels.school.title, href: routes.school(locale) },
+          { label: gradeLabel(t.school.grade, grade) },
+        ]}
+        crumbsLabel={t.nav.breadcrumb}
+        eyebrow={group.title}
+        title={gradeLabel(t.school.grade, grade)}
+        text={group.text}
+        art={<GradeArt grade={grade} band={band} />}
+      >
+        <ul className="flex flex-wrap gap-2">
+          <li className={chip}>{fill(t.school.chapters, chapters.length)}</li>
+          <li className={chip}>{fill(t.school.topics, lessons.length)}</li>
+          <li className={`${chip} text-brand`}>{fill(t.school.ready, ready)}</li>
+        </ul>
+      </PageHero>
 
-          <nav aria-label={t.school.contents} className="mt-8 hidden lg:block">
-            <p className="mb-2 text-xs font-semibold tracking-wider text-ink-3 uppercase">
-              {t.school.contents}
-            </p>
-            <ol className="space-y-0.5">
-              {chapters.map((c, i) => (
+      <Container className="py-12 sm:py-14 lg:py-16">
+        {chapters.length > 1 && (
+          <nav aria-label={t.school.contents} className="mb-8">
+            <ol className="flex flex-wrap gap-2">
+              {chapters.map((chapter, i) => (
                 <li key={i}>
                   <a
                     href={`#chapter-${i + 1}`}
-                    className="group flex items-center gap-3 rounded-xl px-2 py-2 text-[15px] text-ink-2 transition-colors hover:bg-surface hover:text-ink"
+                    className="inline-flex items-center gap-2 rounded-full bg-surface px-3.5 py-2 text-sm font-medium text-ink-2 ring-1 ring-line transition-colors hover:bg-brand-tint hover:text-brand-ink"
                   >
-                    <span
-                      className={cn(
-                        "size-2 shrink-0 rounded-full transition-transform group-hover:scale-150",
-                        chapterAccents[i % chapterAccents.length].badge,
-                      )}
-                    />
-                    {c.title[locale]}
+                    <span className="text-ink-4 tabular-nums">{i + 1}</span>
+                    {chapter.title[locale]}
                   </a>
                 </li>
               ))}
             </ol>
           </nav>
-        </aside>
+        )}
 
-        {/* Chapters, each with a grid of topic cards */}
-        <div className="space-y-12 sm:space-y-14">
+        <div className="space-y-6 sm:space-y-8">
           {chapters.map((chapter, i) => {
-            const accent = chapterAccents[i % chapterAccents.length];
             let lessonNo = 0;
-
             return (
-              <section
+              <ChapterCard
                 key={i}
                 id={`chapter-${i + 1}`}
-                aria-labelledby={`chapter-${i + 1}-title`}
-                className="scroll-mt-24"
+                badge={fill(t.school.chapter, i + 1)}
+                title={chapter.title[locale]}
+                meta={fill(t.school.topics, chapter.lessons.length)}
               >
-                <header className="mb-4 flex items-center gap-3 sm:mb-5">
-                  <span
-                    className={cn(
-                      "grid size-9 shrink-0 place-items-center rounded-full text-sm font-bold text-white",
-                      accent.badge,
-                    )}
-                  >
-                    {i + 1}
-                  </span>
-                  <h2
-                    id={`chapter-${i + 1}-title`}
-                    className="min-w-0 text-xl leading-snug font-semibold tracking-tight sm:text-2xl"
-                  >
-                    {chapter.title[locale]}
-                  </h2>
-                  <span className="ml-auto shrink-0 text-sm text-ink-3 tabular-nums">
-                    {fill(t.school.topics, chapter.lessons.length)}
-                  </span>
-                </header>
-
-                <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3">
-                  {chapter.lessons.map((lesson, j) => {
-                    if (!lesson.kind) lessonNo++;
-                    return (
-                      <TopicCard
-                        key={j}
-                        title={lesson.title[locale]}
-                        number={lessonNo}
-                        kind={lesson.kind}
-                        accent={accent}
-                        delay={j * 45}
-                        href={
-                          hasTopic(grade, lesson.slug)
-                            ? `/${locale}/school/${grade}/${lesson.slug}`
-                            : undefined
-                        }
-                      />
-                    );
-                  })}
-                </ul>
-              </section>
+                {chapter.lessons.map((lesson, j) => {
+                  if (!lesson.kind) lessonNo++;
+                  const open = hasTopic(grade, lesson.slug);
+                  return (
+                    <TopicRow
+                      key={j}
+                      lesson={lesson}
+                      number={lessonNo}
+                      locale={locale}
+                      href={open ? `${base}/${lesson.slug}` : undefined}
+                      materials={open ? topicMaterials(grade, lesson.slug) : undefined}
+                      labels={{
+                        page: fill(t.school.pageN, lesson.page),
+                        soon: t.school.soon,
+                        content: t.school.content,
+                        materials: { book: t.school.book, workbook: t.school.workbook, games: t.school.games },
+                      }}
+                      delay={Math.min(j, 10) * 35}
+                    />
+                  );
+                })}
+              </ChapterCard>
             );
           })}
         </div>
-      </div>
-    </LevelPage>
+      </Container>
+    </>
   );
 }

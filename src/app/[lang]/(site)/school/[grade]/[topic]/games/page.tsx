@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
+import { gradeLabel } from "@/content/education";
 import { findTopic } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { LevelPage } from "@/components/catalog/level-page";
+import { PageHero, PageSkeleton } from "@/components/catalog/page-hero";
+import { Container } from "@/components/home/primitives";
+import { routes } from "@/lib/routes";
 import { ArtCard } from "@/components/catalog/art-card";
 import { gameArt } from "@/components/catalog/artwork";
 import { gameName, gamesFor, hasGames } from "@/games";
@@ -30,30 +34,48 @@ export async function generateMetadata({
 }
 
 /** The topic's games; each card opens a full-screen game. */
-export default async function GamesPage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/games">) {
+export default function GamesPage({ params }: PageProps<"/[lang]/school/[grade]/[topic]/games">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <GamesContent params={params} />
+    </Suspense>
+  );
+}
+
+async function GamesContent({ params }: { params: PageProps<"/[lang]/school/[grade]/[topic]/games">["params"] }) {
   const [t, locale, { grade, slug, topic }] = await Promise.all([getDictionary(), getLocale(), readTopic(params)]);
-  const base = `/${locale}/school/${grade}/${slug}`;
+  const base = `${routes.school(locale)}/${grade}/${slug}`;
+  const title = (topic.subtitle ?? topic.title)[locale];
 
   return (
-    <LevelPage back={{ href: base, label: (topic.subtitle ?? topic.title)[locale] }}>
-      <h1 className="animate-rise text-[clamp(2rem,6vw,3rem)] leading-tight font-semibold tracking-[-0.035em] motion-reduce:animate-none">
-        {t.play.title}
-      </h1>
-      <p className="mt-2 text-[15px] text-ink-2">{t.play.note}</p>
-
-      <ul className="mt-6 grid gap-4 sm:mt-8 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {gamesFor(grade, slug).map((id, i) => (
-          <li key={id}>
-            <ArtCard
-              art={gameArt[id]}
-              href={`${base}/games/${id}`}
-              title={t.play.games[gameName(grade, slug, id)].title}
-              description={t.play.games[gameName(grade, slug, id)].text}
-              index={i}
-            />
-          </li>
-        ))}
-      </ul>
-    </LevelPage>
+    <>
+      <PageHero
+        crumbs={[
+          { label: t.levels.school.title, href: routes.school(locale) },
+          { label: gradeLabel(t.school.grade, grade), href: `${routes.school(locale)}/${grade}` },
+          { label: title, href: base },
+          { label: t.play.title },
+        ]}
+        crumbsLabel={t.nav.breadcrumb}
+        eyebrow={title}
+        title={t.play.title}
+        text={t.play.note}
+      />
+      <Container className="py-12 sm:py-14 lg:py-16">
+        <ul className="grid gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {gamesFor(grade, slug).map((id, i) => (
+            <li key={id}>
+              <ArtCard
+                art={gameArt[id]}
+                href={`${base}/games/${id}`}
+                title={t.play.games[gameName(grade, slug, id)].title}
+                description={t.play.games[gameName(grade, slug, id)].text}
+                index={i}
+              />
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </>
   );
 }

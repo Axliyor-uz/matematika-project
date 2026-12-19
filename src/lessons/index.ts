@@ -48,3 +48,10 @@ export const topicsWithContent = () =>
       .filter((l) => hasTopic(Number(g), l.slug))
       .map((l) => ({ grade: Number(g), slug: l.slug! })),
   );
+
+/** Which materials a topic has: interactive textbook, workbook, games. */
+export const topicMaterials = (grade: number, slug?: string) => ({
+  book: !!slug && !!lessonFor(grade, slug),
+  workbook: !!slug && !!workbookPlayerFor(grade, slug),
+  games: !!slug && hasGames(grade, slug),
+});
