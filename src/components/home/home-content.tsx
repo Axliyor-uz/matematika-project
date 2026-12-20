@@ -17,7 +17,7 @@ export async function HomeContent() {
       <HeroSection t={t} locale={locale} />
       <LevelsSection t={t} locale={locale} />
       <ProgramsSection t={t} />
-      <ModulesSection t={t} />
+      <ModulesSection t={t} locale={locale} />
       <CtaSection t={t} locale={locale} />
       <SiteFooter t={t} locale={locale} />
     </div>

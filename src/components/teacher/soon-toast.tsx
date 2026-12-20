@@ -21,7 +21,16 @@ export function showSoon(name: string) {
   listeners.forEach((fn) => fn(notice));
 }
 
-export function SoonToaster({ title, text }: { title: string; text: string }) {
+export function SoonToaster({
+  title,
+  text,
+  sidebar = false,
+}: {
+  title: string;
+  text: string;
+  /** Centre the notice beside the teacher sidebar instead of on the whole screen. */
+  sidebar?: boolean;
+}) {
   const [notice, setNotice] = useState<Notice | null>(null);
   const reduce = useReducedMotion();
 
@@ -38,7 +47,7 @@ export function SoonToaster({ title, text }: { title: string; text: string }) {
   }, [notice]);
 
   return (
-    <div aria-live="polite" role="status" className="pointer-events-none fixed inset-x-0 bottom-5 z-50 flex justify-center px-4 lg:pl-[18rem] collapsed:pl-[5rem]">
+    <div aria-live="polite" role="status" className={cn("pointer-events-none fixed inset-x-0 bottom-5 z-50 flex justify-center px-4", sidebar && "lg:pl-[18rem] collapsed:pl-[5rem]")}>
       <AnimatePresence>
         {notice && (
           <motion.div

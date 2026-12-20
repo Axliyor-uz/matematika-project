@@ -10,7 +10,14 @@ import { ProfileMenu } from "@/components/layout/nav/profile-menu";
 import type { NavAccount } from "@/components/layout/nav/types";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
 import { cn } from "@/lib/cn";
-import { isActive, SidebarNav, useSidebarBoot, type SidebarGroup, type SidebarLabels } from "./sidebar";
+import {
+  isActive,
+  SidebarNav,
+  useSidebarBoot,
+  type SchoolNav,
+  type SidebarGroup,
+  type SidebarLabels,
+} from "./sidebar";
 
 /** What the top bar needs to name every step of the current path. */
 export type TrailLabels = {
@@ -41,6 +48,7 @@ function trailOf(pathname: string, trail: TrailLabels, section?: { title: string
 
 type ShellProps = {
   groups: SidebarGroup[];
+  school: SchoolNav;
   trail: TrailLabels;
   labels: SidebarLabels & { title: string; menu: string; closeMenu: string; account: string; breadcrumb: string };
   theme: Dictionary["nav"]["theme"];
@@ -57,7 +65,7 @@ const FOCUSABLE = "a[href], button:not([disabled])";
  * beside it a slim top bar (where you are · theme · profile) above the page.
  * Below lg the sidebar becomes a drawer opened from the top bar.
  */
-export function TeacherShell({ groups, trail, labels, theme, institute, homeHref, account, children }: ShellProps) {
+export function TeacherShell({ groups, school, trail, labels, theme, institute, homeHref, account, children }: ShellProps) {
   useSidebarBoot();
   const pathname = usePathname() ?? "";
   const [drawer, setDrawer] = useState(false);
@@ -114,7 +122,7 @@ export function TeacherShell({ groups, trail, labels, theme, institute, homeHref
     items[Math.max(0, Math.min(items.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)))]?.focus();
   };
 
-  const navProps = { groups, labels, institute, homeHref };
+  const navProps = { groups, school, labels, institute, homeHref };
 
   return (
     <>

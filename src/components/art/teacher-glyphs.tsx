@@ -346,6 +346,22 @@ function Articles({ className }: GlyphProps) {
   );
 }
 
+/** Misollar yechish: a worksheet of sums; the check mark pops in on hover. */
+function Practice({ className }: GlyphProps) {
+  return (
+    <Glyph className={className}>
+      <rect x="8" y="5" width="32" height="38" rx="4.5" {...soft} />
+      <path d="M14 13.5h4M16 11.5v4M24 13.5h4" strokeWidth={2.2} />
+      <path d="M14 23h4M24 22h4M24 24h4" strokeWidth={2.2} />
+      <path d="M14 33h10" strokeWidth={2} opacity={0.8} />
+      <g className={cn(move, "origin-center group-hover:-translate-y-0.5 group-hover:scale-110")}>
+        <circle cx="33" cy="34" r="6.5" fill="currentColor" stroke="none" />
+        <path d="M30.2 34.2l2 2 3.8-4" stroke={tone} strokeWidth={2.2} />
+      </g>
+    </Glyph>
+  );
+}
+
 export type TeacherGlyphKey =
   | "kindergarten"
   | "school"
@@ -356,6 +372,7 @@ export type TeacherGlyphKey =
   | "boardGames"
   | "library"
   | "classes"
+  | "practice"
   | "literature"
   | "textbooks"
   | "guides"
@@ -374,6 +391,7 @@ export const teacherGlyphs: Record<
   boardGames: BoardGames,
   library: Library,
   classes: Classes,
+  practice: Practice,
   literature: Literature,
   textbooks: Textbooks,
   guides: Guides,

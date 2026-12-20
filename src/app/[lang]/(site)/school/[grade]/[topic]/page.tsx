@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { gradeLabel } from "@/content/education";
+import { bandOf, gradeLabel } from "@/content/education";
 import { findTopic, gradeTopics } from "@/content/topics";
 import { workbookFor } from "@/content/workbook";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { BookArt, GamesArt, WorkbookArt } from "@/components/art/mode-art";
-import { ModeCard } from "@/components/catalog/mode-card";
+import { BookArt, GamesArt, TestArt, VideoArt, WorkbookArt } from "@/components/art/mode-art";
 import { PageHero, PageSkeleton } from "@/components/catalog/page-hero";
 import { Container } from "@/components/home/primitives";
+import { MaterialCard } from "@/components/teacher/band-hero";
 import { gamesFor } from "@/games";
 import { hasTopic, topicMaterials, topicsWithContent } from "@/lessons";
 import { routes } from "@/lib/routes";
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/school/[gr
 
 const fill = (template: string, n: number | string) => template.replace("{n}", String(n));
 
-/** Topic hub: textbook lesson · workbook · games. */
+/** Topic hub: the five lesson steps — textbook · video · workbook · games · test. */
 export default function TopicHubPage({ params }: PageProps<"/[lang]/school/[grade]/[topic]">) {
   return (
     <Suspense fallback={<PageSkeleton />}>
@@ -50,6 +50,50 @@ async function TopicContent({ params }: { params: Params }) {
   const has = topicMaterials(grade, slug);
   const exercises = workbookFor(grade, slug)?.length ?? 0;
   const title = (topic.subtitle ?? topic.title)[locale];
+  const games = has.games ? gamesFor(grade, slug).length : 0;
+
+  const steps = [
+    {
+      key: "book",
+      art: <BookArt />,
+      title: t.school.book,
+      meta: fill(t.school.pageN, topic.page),
+      text: t.school.bookText,
+      href: has.book ? `${base}/book` : undefined,
+    },
+    {
+      key: "video",
+      art: <VideoArt />,
+      title: t.school.video,
+      meta: undefined,
+      text: t.school.videoText,
+      href: has.video ? `${base}/video` : undefined,
+    },
+    {
+      key: "workbook",
+      art: <WorkbookArt />,
+      title: t.school.workbook,
+      meta: exercises ? fill(t.school.exercises, exercises) : undefined,
+      text: t.school.workbookText,
+      href: has.workbook ? `${base}/workbook` : undefined,
+    },
+    {
+      key: "games",
+      art: <GamesArt />,
+      title: t.school.games,
+      meta: games ? fill(t.play.count, games) : undefined,
+      text: t.school.gamesText,
+      href: has.games ? `${base}/games` : undefined,
+    },
+    {
+      key: "test",
+      art: <TestArt />,
+      title: t.school.test,
+      meta: undefined,
+      text: t.school.testText,
+      href: undefined,
+    },
+  ];
 
   return (
     <>
@@ -67,34 +111,28 @@ async function TopicContent({ params }: { params: Params }) {
       />
 
       <Container className="py-12 sm:py-14 lg:py-16">
-        <ul className="grid gap-5 md:grid-cols-3 lg:gap-6">
-          <ModeCard
-            art={<BookArt />}
-            title={t.school.book}
-            meta={fill(t.school.pageN, topic.page)}
-            text={t.school.bookText}
-            href={has.book ? `${base}/book` : undefined}
-            soon={t.school.soon}
-          />
-          <ModeCard
-            art={<WorkbookArt />}
-            title={t.school.workbook}
-            meta={exercises ? fill(t.school.exercises, exercises) : undefined}
-            text={t.school.workbookText}
-            href={has.workbook ? `${base}/workbook` : undefined}
-            soon={t.school.soon}
-            delay={80}
-          />
-          <ModeCard
-            art={<GamesArt />}
-            title={t.school.games}
-            meta={has.games ? fill(t.play.count, gamesFor(grade, slug).length) : undefined}
-            text={t.school.gamesText}
-            href={has.games ? `${base}/games` : undefined}
-            soon={t.school.soon}
-            delay={160}
-          />
-        </ul>
+        <section aria-labelledby="steps-title">
+          <h2 id="steps-title" className="text-lg font-semibold tracking-tight text-ink">
+            {t.teacher.topic.steps}
+          </h2>
+          <ol className="mt-4 grid gap-5 md:grid-cols-2 lg:grid-cols-6">
+            {steps.map((s, i) => (
+              <MaterialCard
+                key={s.key}
+                band={bandOf(grade)}
+                step={fill(t.teacher.topic.step, i + 1)}
+                art={s.art}
+                title={s.title}
+                meta={s.meta}
+                text={s.text}
+                href={s.href}
+                open={t.school.open}
+                wide={i >= 3}
+                delay={80 + i * 70}
+              />
+            ))}
+          </ol>
+        </section>
       </Container>
     </>
   );

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Nunito, Onest } from "next/font/google";
+import { AssistantBubble } from "@/components/assistant/assistant-bubble";
 import { Providers } from "@/components/layout/providers";
 import { activeLocales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -67,7 +68,10 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
         >
           {t.nav.skip}
         </a>
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          <AssistantBubble t={t.assistant} locale={locale} />
+        </Providers>
       </body>
     </html>
   );
