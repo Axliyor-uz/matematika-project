@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
-import { TeacherCertificate } from "@/components/teacher/sections";
-import { getDictionary } from "@/i18n/server";
+import { MilliyHub } from "@/components/milliy/hub";
+import { allMilliyLabels } from "@/components/milliy/labels";
+import { getDictionary, getLocale } from "@/i18n/server";
+import { routes } from "@/lib/routes";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary();
@@ -8,6 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function TeacherCertificatePage() {
-  const t = await getDictionary();
-  return <TeacherCertificate t={t} />;
+  const locale = await getLocale();
+  const hub = routes.teacher(locale, "certificate");
+  return <MilliyHub labels={allMilliyLabels()} locale={locale} runBase={hub} resultBase={`${hub}/result`} />;
 }

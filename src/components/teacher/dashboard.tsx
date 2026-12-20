@@ -6,19 +6,22 @@ import {
   type TeacherGlyphKey,
 } from "@/components/art/teacher-glyphs";
 import { ToneCard } from "@/components/catalog/tone-card";
-import { routes, type TeacherPage } from "@/lib/routes";
+import type { AreaRole } from "@/lib/roles";
+import { routes, type AreaPage } from "@/lib/routes";
 
 type Card = {
   key: Exclude<
     TeacherGlyphKey,
     "literature" | "textbooks" | "guides" | "articles"
   >;
-  page: TeacherPage;
+  page: AreaPage;
   tone: string;
 };
 
+type Group = { key: "sections" | "prep" | "resources"; cards: Card[] };
+
 /** The dashboard mirrors the sidebar: the same three groups, in the same order. */
-const groups: { key: "sections" | "prep" | "resources"; cards: Card[] }[] = [
+const teacherGroups: Group[] = [
   {
     key: "sections",
     cards: [
@@ -53,17 +56,34 @@ const groups: { key: "sections" | "prep" | "resources"; cards: Card[] }[] = [
   },
 ];
 
-/** Teacher dashboard: a greeting, then every section of the teacher area as a card. */
+/** A student has the same sections and prep; their resources are the library and problem practice. */
+const studentGroups: Group[] = [
+  teacherGroups[0],
+  teacherGroups[1],
+  {
+    key: "resources",
+    cards: [
+      { key: "library", page: "library", tone: "var(--color-mod-sky)" },
+      { key: "practice", page: "practice", tone: "var(--color-mod-indigo)" },
+    ],
+  },
+];
+
+/** Role-area dashboard: a greeting, then every section of the area as a card. */
 export function TeacherDashboard({
   t,
   locale,
   name,
+  role = "teacher",
 }: {
   t: Dictionary;
   locale: Locale;
   name: string;
+  role?: AreaRole;
 }) {
   const T = t.teacher;
+  const groups = role === "student" ? studentGroups : teacherGroups;
+  const lead = role === "student" ? t.student.home.text : T.home.text;
 
   return (
     <div className="space-y-10">
@@ -78,7 +98,7 @@ export function TeacherDashboard({
               {T.greeting.replace("{name}", name)}
             </h1>
             <p className="mt-2.5 text-[15px] leading-relaxed text-ink-2 sm:text-base">
-              {T.home.text}
+              {lead}
             </p>
           </div>
           <div className="hidden md:block">
@@ -104,7 +124,7 @@ export function TeacherDashboard({
                 glyph={teacherGlyphs[card.key]}
                 title={T.nav[card.key]}
                 text={T.home.cards[card.key]}
-                href={routes.teacher(locale, card.page)}
+                href={routes.area(locale, role, card.page)}
                 delay={gi * 90 + i * 60}
               />
             ))}

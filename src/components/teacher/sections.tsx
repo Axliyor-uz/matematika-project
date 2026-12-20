@@ -5,19 +5,15 @@ import {
   HashIcon,
   ScalesIcon,
   TriangleIcon,
-  ChartLineUpIcon,
   ClockCounterClockwiseIcon,
   DiceFiveIcon,
-  ExamIcon,
   FunctionIcon,
   GridFourIcon,
-  ListChecksIcon,
   PencilSimpleLineIcon,
   TrophyIcon,
 } from "@phosphor-icons/react/ssr";
 import type { IconProps } from "@phosphor-icons/react";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
-import { CertificateArt } from "@/components/art/certificate-art";
 import { ImoArt } from "@/components/art/imo-art";
 import { KindergartenArt } from "@/components/art/kindergarten-art";
 import { UniversityArt } from "@/components/art/university-art";
@@ -136,22 +132,6 @@ export function TeacherImo({ t }: { t: Dictionary }) {
         icon: icons[key],
         tone: tone[key],
       }))}
-    />
-  );
-}
-
-export function TeacherCertificate({ t }: { t: Dictionary }) {
-  const c = t.teacher.sections.certificate;
-  const icons = { review: ListChecksIcon, tests: ExamIcon, mock: ChartLineUpIcon };
-  const tone = { review: tones.brand, tests: tones.sky, mock: tones.sun };
-  return (
-    <SectionPage
-      title={t.home.programs.items.certificate.title}
-      text={t.home.programs.items.certificate.text}
-      status={t.teacher.sections.status}
-      art={<CertificateArt />}
-      listTitle={t.teacher.sections.contents}
-      items={(["review", "tests", "mock"] as const).map((key) => ({ key, ...c[key], icon: icons[key], tone: tone[key] }))}
     />
   );
 }

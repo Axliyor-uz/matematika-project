@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
@@ -8,11 +9,48 @@ import { ThemeToggle } from "@/components/layout/theme";
 import { ProfileMenu } from "@/components/layout/nav/profile-menu";
 import type { NavAccount } from "@/components/layout/nav/types";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
-import { isActive, SidebarNav, useSidebarBoot, type SidebarGroup, type SidebarLabels } from "./sidebar";
+import { cn } from "@/lib/cn";
+import {
+  isActive,
+  SidebarNav,
+  useSidebarBoot,
+  type SchoolNav,
+  type SidebarGroup,
+  type SidebarLabels,
+} from "./sidebar";
+
+/** What the top bar needs to name every step of the current path. */
+export type TrailLabels = {
+  /** The teacher area's root path, e.g. "/uz/teacher". */
+  base: string;
+  /** Names by path under the root: "school/1" → "1-sinf", "school/1/object-properties" → topic. */
+  labels: Record<string, string>;
+  /** Names of a topic's own pages by last segment: "book" → "Darslik". */
+  pages: Record<string, string>;
+};
+
+type Crumb = { label: string; href: string };
+
+/** Where you are: the sidebar section, then each named step below it. */
+function trailOf(pathname: string, trail: TrailLabels, section?: { title: string; href: string }): Crumb[] {
+  if (!section) return [];
+  const crumbs: Crumb[] = [{ label: section.title, href: section.href }];
+  if (!pathname.startsWith(`${trail.base}/`)) return crumbs;
+  const parts = pathname.slice(trail.base.length + 1).split("/").filter(Boolean);
+  for (let i = 2; i <= parts.length; i++) {
+    const key = parts.slice(0, i).join("/");
+    const label = trail.labels[key] ?? trail.pages[parts[i - 1]];
+    if (!label) break;
+    crumbs.push({ label, href: `${trail.base}/${key}` });
+  }
+  return crumbs;
+}
 
 type ShellProps = {
   groups: SidebarGroup[];
-  labels: SidebarLabels & { title: string; menu: string; closeMenu: string; account: string };
+  school: SchoolNav;
+  trail: TrailLabels;
+  labels: SidebarLabels & { title: string; menu: string; closeMenu: string; account: string; breadcrumb: string };
   theme: Dictionary["nav"]["theme"];
   institute: string[];
   homeHref: string;
@@ -27,7 +65,7 @@ const FOCUSABLE = "a[href], button:not([disabled])";
  * beside it a slim top bar (where you are · theme · profile) above the page.
  * Below lg the sidebar becomes a drawer opened from the top bar.
  */
-export function TeacherShell({ groups, labels, theme, institute, homeHref, account, children }: ShellProps) {
+export function TeacherShell({ groups, school, trail, labels, theme, institute, homeHref, account, children }: ShellProps) {
   useSidebarBoot();
   const pathname = usePathname() ?? "";
   const [drawer, setDrawer] = useState(false);
@@ -39,6 +77,7 @@ export function TeacherShell({ groups, labels, theme, institute, homeHref, accou
   const uid = useId();
 
   const current = groups.flatMap((g) => g.items).find((item) => isActive(pathname, item));
+  const crumbs = trailOf(pathname, trail, current);
   const closeDrawer = useCallback(() => setDrawer(false), []);
 
   // Profile popover: outside click and Escape close it.
@@ -83,7 +122,7 @@ export function TeacherShell({ groups, labels, theme, institute, homeHref, accou
     items[Math.max(0, Math.min(items.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)))]?.focus();
   };
 
-  const navProps = { groups, labels, institute, homeHref };
+  const navProps = { groups, school, labels, institute, homeHref };
 
   return (
     <>
@@ -146,17 +185,36 @@ export function TeacherShell({ groups, labels, theme, institute, homeHref, accou
               <ListIcon size={22} />
             </button>
 
-            <p className="flex min-w-0 flex-1 items-center gap-2.5 text-[15px]">
-              <span className="truncate font-medium text-ink-3 max-sm:hidden">{labels.title}</span>
-              {current && (
-                <>
-                  <span aria-hidden="true" className="text-ink-4 max-sm:hidden">
-                    /
-                  </span>
-                  <span className="truncate font-semibold text-ink">{current.title}</span>
-                </>
-              )}
-            </p>
+            <nav aria-label={labels.breadcrumb} className="min-w-0 flex-1">
+              <ol className="flex min-w-0 items-center gap-2.5 text-[15px]">
+                <li className="shrink-0 font-medium text-ink-3 max-sm:hidden">{labels.title}</li>
+                {crumbs.map((crumb, i) => {
+                  const last = i === crumbs.length - 1;
+                  return (
+                    <li
+                      key={crumb.href}
+                      className={cn("flex min-w-0 items-center gap-2.5", !last && "max-md:hidden", last ? "shrink" : "shrink-[2]")}
+                    >
+                      <span aria-hidden="true" className={cn("text-ink-4", i === 0 && "max-sm:hidden")}>
+                        /
+                      </span>
+                      {last ? (
+                        <span aria-current="page" className="truncate font-semibold text-ink">
+                          {crumb.label}
+                        </span>
+                      ) : (
+                        <Link
+                          href={crumb.href}
+                          className="truncate font-medium text-ink-3 transition-colors hover:text-ink"
+                        >
+                          {crumb.label}
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
 
             <ThemeToggle labels={theme} />
             <span aria-hidden="true" className="mx-1 h-6 w-px bg-line max-sm:hidden" />

@@ -3,6 +3,8 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { findTopic } from "@/content/topics";
 import { getDictionary, getLocale } from "@/i18n/server";
+import { EmbeddedLesson } from "@/components/lesson/lesson-player";
+import { TeacherSkeleton } from "@/components/teacher/skeleton";
 import { lessonFor, topicsWithContent } from "@/lessons";
 import { routes } from "@/lib/routes";
 
@@ -28,16 +30,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: (topic.subtitle ?? topic.title)[locale] };
 }
 
-/** Params are URL data: read them inside Suspense so navigation stays instant. */
+/** The interactive lesson inside the teacher frame; its own button expands it to full screen. */
 export default function TeacherLessonPage({ params }: Props) {
   return (
-    <Suspense fallback={<div aria-hidden="true" className="min-h-dvh bg-paper" />}>
-      <TeacherLessonPageContent params={params} />
+    <Suspense fallback={<TeacherSkeleton />}>
+      <Content params={params} />
     </Suspense>
   );
 }
 
-async function TeacherLessonPageContent({ params }: { params: Props["params"] }) {
+async function Content({ params }: { params: Props["params"] }) {
   const [t, locale, { grade, slug, Lesson }] = await Promise.all([getDictionary(), getLocale(), readTopic(params)]);
-  return <Lesson locale={locale} backHref={routes.teacherSchool(locale, grade, slug)} labels={t.lesson} />;
+  return (
+    <EmbeddedLesson>
+      <Lesson locale={locale} backHref={routes.teacherSchool(locale, grade, slug)} labels={t.lesson} />
+    </EmbeddedLesson>
+  );
 }

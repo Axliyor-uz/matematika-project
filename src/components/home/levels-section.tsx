@@ -71,8 +71,8 @@ function LevelCard({ title, text, art, href, soon }: LevelCardProps) {
   );
 }
 
-/** Kindergarten → school → university: the whole journey, one card each. */
-export function LevelsSection({ t, locale }: { t: Dictionary; locale: Locale }) {
+/** The three level cards (kindergarten, school, university): the home page and the materials page share them. */
+export function LevelCards({ t, locale, className }: { t: Dictionary; locale: Locale; className?: string }) {
   const l = t.home.levels;
   const levels: { key: LevelKey; art: React.ReactNode; href?: string }[] = [
     { key: "kindergarten", art: <KindergartenArt /> },
@@ -81,23 +81,32 @@ export function LevelsSection({ t, locale }: { t: Dictionary; locale: Locale }) 
   ];
 
   return (
+    <ol className={cn("grid gap-5 lg:grid-cols-3 lg:gap-6", className)}>
+      {levels.map((level) => (
+        <li key={level.key}>
+          <LevelCard
+            title={l.items[level.key].title}
+            text={l.items[level.key].text}
+            art={level.art}
+            href={level.href}
+            soon={t.nav.soon}
+          />
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** Kindergarten → school → university: the whole journey, one card each. */
+export function LevelsSection({ t, locale }: { t: Dictionary; locale: Locale }) {
+  const l = t.home.levels;
+
+  return (
     // id="paths": footer links to stages without a page land here.
     <section id="paths" aria-labelledby="levels-title" className="py-20 lg:py-28">
       <Container>
         <SectionHeader id="levels-title" eyebrow={l.eyebrow} title={l.title} text={l.text} />
-        <ol className="mt-12 grid gap-5 lg:mt-14 lg:grid-cols-3 lg:gap-6">
-          {levels.map((level) => (
-            <li key={level.key}>
-              <LevelCard
-                title={l.items[level.key].title}
-                text={l.items[level.key].text}
-                art={level.art}
-                href={level.href}
-                soon={t.nav.soon}
-              />
-            </li>
-          ))}
-        </ol>
+        <LevelCards t={t} locale={locale} className="mt-12 lg:mt-14" />
       </Container>
     </section>
   );

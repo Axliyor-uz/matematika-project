@@ -1,6 +1,8 @@
 import { moduleGlyphs, type ModuleKey } from "@/components/art/module-glyphs";
 import { ToneCard } from "@/components/catalog/tone-card";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/uz";
+import { routes } from "@/lib/routes";
 import { Container, Eyebrow } from "./primitives";
 
 /** One tile colour per module (tokens in globals.css). Ordered so that cards
@@ -18,9 +20,17 @@ const tones: Record<ModuleKey, string> = {
   monitoring: "var(--color-mod-blue)",
 };
 
+/** Modules that already have a page; the rest are plain cards. */
+const links: Partial<Record<ModuleKey, (locale: Locale) => string>> = {
+  materials: routes.materials,
+  proofs: (locale) => routes.area(locale, "student", "practice"),
+  diagnostics: (locale) => routes.certificate(locale),
+  gamification: (locale) => routes.games(locale),
+};
+
 /** The platform's ten modules as a wall of cards: two rows of five on desktop,
  *  4 + 4 + 2 (centred) on laptops and tablets, a compact list on phones. */
-export function ModulesSection({ t }: { t: Dictionary }) {
+export function ModulesSection({ t, locale }: { t: Dictionary; locale: Locale }) {
   const m = t.home.modules;
 
   return (
@@ -54,6 +64,7 @@ export function ModulesSection({ t }: { t: Dictionary }) {
                 glyph={moduleGlyphs[key]}
                 title={item.title}
                 text={item.text}
+                href={links[key]?.(locale)}
                 delay={(i % 5) * 70}
                 className="w-full sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-3.75rem)/4)] xl:w-[calc((100%-5rem)/5)]"
               />

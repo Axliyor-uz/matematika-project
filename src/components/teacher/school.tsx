@@ -30,6 +30,7 @@ import { gradeGroups } from "@/components/layout/nav/grade-groups";
 import { gameName, gamesFor } from "@/games";
 import { hasTopic, topicMaterials, workbookPlayerFor } from "@/lessons";
 import { cn } from "@/lib/cn";
+import type { AreaRole } from "@/lib/roles";
 import { routes } from "@/lib/routes";
 import { BandHero, MaterialCard } from "./band-hero";
 import {
@@ -109,6 +110,7 @@ const iconBadge = (Icon: typeof BackpackIcon, tone: string) => (
 
 /** Crumbs from the teacher's School page down to a topic page. */
 function schoolCrumbs(
+  role: AreaRole,
   t: Dictionary,
   locale: Locale,
   grade?: number,
@@ -116,17 +118,17 @@ function schoolCrumbs(
   leaf?: string,
 ) {
   const crumbs: Crumb[] = [
-    { label: t.teacher.nav.school, href: routes.teacherSchool(locale) },
+    { label: t.teacher.nav.school, href: routes.areaSchool(locale, role) },
   ];
   if (grade)
     crumbs.push({
       label: gradeLabel(t.school.grade, grade),
-      href: routes.teacherSchool(locale, grade),
+      href: routes.areaSchool(locale, role, grade),
     });
   if (grade && topic)
     crumbs.push({
       label: topic.title,
-      href: routes.teacherSchool(locale, grade, topic.slug),
+      href: routes.areaSchool(locale, role, grade, topic.slug),
     });
   if (leaf) crumbs.push({ label: leaf });
   delete crumbs[crumbs.length - 1].href;
@@ -139,9 +141,12 @@ function schoolCrumbs(
 export function TeacherSchool({
   t,
   locale,
+  role = "teacher",
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
 }) {
   const groups = gradeGroups(t, locale);
   const topicCount = (n: number) =>
@@ -197,7 +202,7 @@ export function TeacherSchool({
                 }
                 href={
                   grade.available
-                    ? routes.teacherSchool(locale, grade.n)
+                    ? routes.areaSchool(locale, role, grade.n)
                     : undefined
                 }
                 delay={gi * 80 + i * 40}
@@ -214,10 +219,13 @@ export function TeacherSchool({
 export function TeacherGrade({
   t,
   locale,
+  role = "teacher",
   grade,
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
   grade: number;
 }) {
   const band = bandOf(grade);
@@ -235,7 +243,7 @@ export function TeacherGrade({
           ? topicMaterials(grade, lesson.slug)
           : { book: false, video: false, workbook: false, games: false };
         const base = lesson.slug
-          ? routes.teacherSchool(locale, grade, lesson.slug)
+          ? routes.areaSchool(locale, role, grade, lesson.slug)
           : "";
         return {
           slug: lesson.slug ?? `${ci}-${li}`,
@@ -268,7 +276,7 @@ export function TeacherGrade({
       <div className="space-y-8">
         <BandHero
           band={band}
-          crumbs={schoolCrumbs(t, locale, grade)}
+          crumbs={schoolCrumbs(role, t, locale, grade)}
           crumbsLabel={t.nav.breadcrumb}
           eyebrow={t.menu.school.groups[band].title}
           title={gradeLabel(t.school.grade, grade)}
@@ -309,11 +317,14 @@ export function TeacherGrade({
 export function TeacherTopic({
   t,
   locale,
+  role = "teacher",
   grade,
   slug,
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
   grade: number;
   slug: string;
 }) {
@@ -324,7 +335,7 @@ export function TeacherTopic({
   const has = topicMaterials(grade, slug);
   const exercises = workbookFor(grade, slug)?.length ?? 0;
   const games = has.games ? gamesFor(grade, slug).length : 0;
-  const base = routes.teacherSchool(locale, grade, slug);
+  const base = routes.areaSchool(locale, role, grade, slug);
 
   const steps = [
     {
@@ -373,7 +384,7 @@ export function TeacherTopic({
     <div className="space-y-10">
       <BandHero
         band={band}
-        crumbs={schoolCrumbs(t, locale, grade, { slug, title })}
+        crumbs={schoolCrumbs(role, t, locale, grade, { slug, title })}
         crumbsLabel={t.nav.breadcrumb}
         eyebrow={[gradeLabel(t.school.grade, grade), chapter?.title[locale]]
           .filter(Boolean)
@@ -417,11 +428,14 @@ export function TeacherTopic({
 export function TeacherTopicWorkbook({
   t,
   locale,
+  role = "teacher",
   grade,
   slug,
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
   grade: number;
   slug: string;
 }) {
@@ -429,12 +443,13 @@ export function TeacherTopicWorkbook({
   const title = (topic.subtitle ?? topic.title)[locale];
   const exercises = workbookFor(grade, slug) ?? [];
   const playable = !!workbookPlayerFor(grade, slug);
-  const base = routes.teacherSchool(locale, grade, slug);
+  const base = routes.areaSchool(locale, role, grade, slug);
 
   return (
     <div className="space-y-8">
       <TeacherHeading
         crumbs={schoolCrumbs(
+          role,
           t,
           locale,
           grade,
@@ -510,23 +525,26 @@ export function TeacherTopicWorkbook({
 export function TeacherTopicGames({
   t,
   locale,
+  role = "teacher",
   grade,
   slug,
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
   grade: number;
   slug: string;
 }) {
   const topic = findTopic(grade, slug)!;
   const title = (topic.subtitle ?? topic.title)[locale];
   const games = gamesFor(grade, slug);
-  const base = routes.teacherSchool(locale, grade, slug);
+  const base = routes.areaSchool(locale, role, grade, slug);
 
   return (
     <div className="space-y-8">
       <TeacherHeading
-        crumbs={schoolCrumbs(t, locale, grade, { slug, title }, t.play.title)}
+        crumbs={schoolCrumbs(role, t, locale, grade, { slug, title }, t.play.title)}
         crumbsLabel={t.nav.breadcrumb}
         badge={iconBadge(PuzzlePieceIcon, "bg-art-coral-soft text-warm-ink")}
         title={t.play.title}
@@ -555,11 +573,14 @@ export function TeacherTopicGames({
 export function TeacherTopicVideo({
   t,
   locale,
+  role = "teacher",
   grade,
   slug,
 }: {
   t: Dictionary;
   locale: Locale;
+  /** Which area the links stay in. */
+  role?: AreaRole;
   grade: number;
   slug: string;
 }) {
@@ -570,7 +591,7 @@ export function TeacherTopicVideo({
   return (
     <div className="space-y-8">
       <TeacherHeading
-        crumbs={schoolCrumbs(t, locale, grade, { slug, title }, t.school.video)}
+        crumbs={schoolCrumbs(role, t, locale, grade, { slug, title }, t.school.video)}
         crumbsLabel={t.nav.breadcrumb}
         badge={iconBadge(PlayCircleIcon, "bg-art-coral-soft text-warm-ink")}
         title={t.school.video}

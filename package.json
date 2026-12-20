@@ -10,6 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
     "@iconify-icons/fluent-emoji": "^2.0.0",
     "@iconify-json/fluent-color": "^1.2.21",
     "@iconify/react": "^6.0.4",

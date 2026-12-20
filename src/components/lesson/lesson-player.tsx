@@ -1,7 +1,16 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import {
+  createContext,
+  use,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
 import { AnimatePresence, motion } from "motion/react";
 import NumberFlow from "@number-flow/react";
 import {
@@ -81,6 +90,18 @@ export function useFullscreen() {
 }
 
 /* ---------------------------------------------------------------------------
+ * Embedded mode: the lesson sits inside a page (teacher area) instead of
+ * covering the window, with a button that expands it to full screen.
+ * ------------------------------------------------------------------------ */
+
+const LessonEmbedContext = createContext(false);
+
+/** Wrap a lesson to show it inside the page rather than as a full-window overlay. */
+export function EmbeddedLesson({ children }: { children: ReactNode }) {
+  return <LessonEmbedContext value={true}>{children}</LessonEmbedContext>;
+}
+
+/* ---------------------------------------------------------------------------
  * Player
  * ------------------------------------------------------------------------ */
 
@@ -114,6 +135,11 @@ export function LessonPlayer({
   const router = useRouter();
   const labels = bookDeep(rawLabels);
   const fs = useFullscreen();
+  const embedded = use(LessonEmbedContext);
+  const [expanded, setExpanded] = useState(false);
+  // Embedded: covers the window only while expanded (and, where the browser
+  // allows it, in fullscreen: leaving it with Esc shrinks the lesson back).
+  const overlay = !embedded || (fs.supported ? expanded && fs.on : expanded);
   const [started, setStarted] = useState(false);
   const [index, setIndex] = useState(0);
   const [dir, setDir] = useState(1);
@@ -167,7 +193,7 @@ export function LessonPlayer({
   };
 
   const start = () => {
-    if (fs.supported) fs.enter();
+    if (fs.supported && !embedded) fs.enter();
     setStarted(true);
   };
 
@@ -179,15 +205,35 @@ export function LessonPlayer({
     setFeedback(null);
   };
 
+  const toggleExpanded = () => {
+    if (overlay) {
+      setExpanded(false);
+      fs.exit();
+    } else {
+      setExpanded(true);
+      if (fs.supported) fs.enter();
+    }
+  };
+  const isFull = embedded ? overlay : fs.on;
+
   const leave = () => {
     fs.exit();
     router.push(backHref);
   };
 
   const cheerEmoji: EmojiName = cheers[index % cheers.length];
+  const Stage = embedded ? "div" : "main";
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col bg-book font-book text-ink">
+    <div
+      data-light-island={embedded ? "" : undefined}
+      className={cn(
+        "flex flex-col bg-book font-book text-ink",
+        overlay
+          ? "fixed inset-0 z-40"
+          : "relative h-[calc(100dvh-9rem)] min-h-[34rem] overflow-hidden rounded-[1.75rem] shadow-card ring-1 ring-book-line lg:h-[calc(100dvh-10rem)]",
+      )}
+    >
       {/* Top bar */}
       <header className="shrink-0 px-3 pt-3 sm:px-6 sm:pt-4">
         <div className="mx-auto flex max-w-4xl items-center gap-2.5 sm:gap-4">
@@ -224,22 +270,22 @@ export function LessonPlayer({
             <NumberFlow value={Math.min(index + 1, steps.length)} />/{steps.length}
           </span>
 
-          {fs.supported && (
+          {(embedded || fs.supported) && (
             <Button
               variant="game-soft"
               size="game-icon"
-              onClick={fs.toggle}
-              aria-label={fs.on ? labels.exitFullscreen : labels.fullscreen}
-              title={fs.on ? labels.exitFullscreen : labels.fullscreen}
+              onClick={embedded ? toggleExpanded : fs.toggle}
+              aria-label={isFull ? labels.exitFullscreen : labels.fullscreen}
+              title={isFull ? labels.exitFullscreen : labels.fullscreen}
             >
-              {fs.on ? <ArrowsInSimpleIcon weight="bold" /> : <ArrowsOutSimpleIcon weight="bold" />}
+              {isFull ? <ArrowsInSimpleIcon weight="bold" /> : <ArrowsOutSimpleIcon weight="bold" />}
             </Button>
           )}
         </div>
       </header>
 
       {/* Stage */}
-      <main id="main" ref={scroller} className="flex-1 overflow-y-auto overscroll-contain">
+      <Stage id={embedded ? undefined : "main"} ref={scroller} className="flex-1 overflow-y-auto overscroll-contain">
         <div className="mx-auto max-w-4xl px-4 pt-5 pb-10 sm:px-6 sm:pt-8">
           <AnimatePresence mode="wait" custom={dir} initial={false}>
             <motion.div
@@ -297,7 +343,7 @@ export function LessonPlayer({
             </motion.div>
           </AnimatePresence>
         </div>
-      </main>
+      </Stage>
 
       {/* Feedback bar */}
       {started && !finished && (
