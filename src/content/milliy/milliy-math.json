@@ -1,0 +1,1430 @@
+{
+  "_readme": [
+    "Milliy sertifikat maths paper, DTM format. Edit this file to change the content; nothing else needs to move.",
+    "Text fields (skill, prompt, explanation, item prompts, titles) are {uz, ru, en}. Math goes between $...$ (KaTeX).",
+    "type 'choice' (Y-1): four choices, answer 'A'-'D'. type 'match' (Y-2): one stem, shared options 'A'-'F', one slot per item.",
+    "type 'open' (O): a typed number; answer may be a fraction like '2/15', 'accepted' lists other forms.",
+    "ball is the printed mark of a slot. A full paper must add up to 100 (checked by engine.test.ts).",
+    "grades: highest first; a score below the last 'min' earns no certificate.",
+    "figure (optional): right-triangle | altitude | circle-chord | inscribed-angle | cylinder | cone | trapezoid."
+  ],
+  "grades": [
+    {
+      "grade": "A+",
+      "min": 70
+    },
+    {
+      "grade": "A",
+      "min": 65
+    },
+    {
+      "grade": "B+",
+      "min": 60
+    },
+    {
+      "grade": "B",
+      "min": 55
+    },
+    {
+      "grade": "C+",
+      "min": 50
+    },
+    {
+      "grade": "C",
+      "min": 46
+    }
+  ],
+  "topics": [
+    {
+      "key": "numbers",
+      "name": {
+        "uz": "Sonlar va amallar",
+        "ru": "Числа и действия",
+        "en": "Numbers and operations"
+      }
+    },
+    {
+      "key": "algebraic",
+      "name": {
+        "uz": "Algebraik shakl almashtirishlar",
+        "ru": "Алгебраические преобразования",
+        "en": "Algebraic transformations"
+      }
+    },
+    {
+      "key": "equations",
+      "name": {
+        "uz": "Tenglama va tengsizliklar",
+        "ru": "Уравнения и неравенства",
+        "en": "Equations and inequalities"
+      }
+    },
+    {
+      "key": "functions",
+      "name": {
+        "uz": "Funksiyalar",
+        "ru": "Функции",
+        "en": "Functions"
+      }
+    },
+    {
+      "key": "geometry",
+      "name": {
+        "uz": "Geometriya",
+        "ru": "Геометрия",
+        "en": "Geometry"
+      }
+    },
+    {
+      "key": "analysis",
+      "name": {
+        "uz": "Matematik analiz asoslari",
+        "ru": "Основы математического анализа",
+        "en": "Foundations of calculus"
+      }
+    },
+    {
+      "key": "probability",
+      "name": {
+        "uz": "Kombinatorika va ehtimollar",
+        "ru": "Комбинаторика и вероятность",
+        "en": "Combinatorics and probability"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "key": "Y-1",
+      "name": {
+        "uz": "Yopiq testlar",
+        "ru": "Закрытые задания",
+        "en": "Closed questions"
+      }
+    },
+    {
+      "key": "Y-2",
+      "name": {
+        "uz": "Moslashtirish bloki",
+        "ru": "Блок на соответствие",
+        "en": "Matching block"
+      }
+    },
+    {
+      "key": "O",
+      "name": {
+        "uz": "Ochiq testlar",
+        "ru": "Открытые задания",
+        "en": "Open questions"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "numbers",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Oddiy kasrlar",
+        "ru": "Обыкновенные дроби",
+        "en": "Common fractions"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\dfrac{3}{4} + \\dfrac{5}{6}$",
+        "ru": "Вычислите: $\\dfrac{3}{4} + \\dfrac{5}{6}$",
+        "en": "Calculate: $\\dfrac{3}{4} + \\dfrac{5}{6}$"
+      },
+      "choices": [
+        "$\\dfrac{19}{12}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{8}{10}$",
+        "$\\dfrac{15}{24}$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "Umumiy maxraj 12: $\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{19}{12}$.",
+        "ru": "Общий знаменатель 12: $\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{19}{12}$.",
+        "en": "The common denominator is 12: $\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{19}{12}$."
+      }
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "numbers",
+      "ball": 2.2,
+      "skill": {
+        "uz": "EKUK va EKUB",
+        "ru": "НОК и НОД",
+        "en": "LCM and GCD"
+      },
+      "prompt": {
+        "uz": "18 va 24 sonlarining EKUK va EKUBi yigʻindisini toping.",
+        "ru": "Найдите сумму НОК и НОД чисел 18 и 24.",
+        "en": "Find the sum of the LCM and the GCD of 18 and 24."
+      },
+      "choices": [
+        "$72$",
+        "$78$",
+        "$84$",
+        "$66$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$18 = 2 \\cdot 3^2$, $24 = 2^3 \\cdot 3$. EKUK $= 2^3 \\cdot 3^2 = 72$, EKUB $= 2 \\cdot 3 = 6$. Yigʻindi: $72 + 6 = 78$.",
+        "ru": "$18 = 2 \\cdot 3^2$, $24 = 2^3 \\cdot 3$. НОК $= 2^3 \\cdot 3^2 = 72$, НОД $= 2 \\cdot 3 = 6$. Сумма: $72 + 6 = 78$.",
+        "en": "$18 = 2 \\cdot 3^2$, $24 = 2^3 \\cdot 3$. LCM $= 2^3 \\cdot 3^2 = 72$, GCD $= 2 \\cdot 3 = 6$. Sum: $72 + 6 = 78$."
+      }
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Kasrlarni qisqartirish",
+        "ru": "Сокращение дробей",
+        "en": "Simplifying fractions"
+      },
+      "prompt": {
+        "uz": "Kasrni qisqartiring: $\\dfrac{a^2 - 9}{a^2 + 3a}$",
+        "ru": "Сократите дробь: $\\dfrac{a^2 - 9}{a^2 + 3a}$",
+        "en": "Simplify: $\\dfrac{a^2 - 9}{a^2 + 3a}$"
+      },
+      "choices": [
+        "$\\dfrac{a-3}{a}$",
+        "$\\dfrac{a+3}{a}$",
+        "$a-3$",
+        "$\\dfrac{a-3}{3}$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "$a^2 - 9 = (a-3)(a+3)$, $a^2 + 3a = a(a+3)$. $(a+3)$ ga qisqartiramiz: $\\dfrac{a-3}{a}$.",
+        "ru": "$a^2 - 9 = (a-3)(a+3)$, $a^2 + 3a = a(a+3)$. Сокращаем на $(a+3)$: $\\dfrac{a-3}{a}$.",
+        "en": "$a^2 - 9 = (a-3)(a+3)$ and $a^2 + 3a = a(a+3)$. Cancel $(a+3)$: $\\dfrac{a-3}{a}$."
+      }
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Qisqa koʻpaytirish formulalari",
+        "ru": "Формулы сокращённого умножения",
+        "en": "Special products"
+      },
+      "prompt": {
+        "uz": "Agar $a + \\dfrac{1}{a} = 5$ boʻlsa, $a^2 + \\dfrac{1}{a^2}$ ni toping.",
+        "ru": "Если $a + \\dfrac{1}{a} = 5$, найдите $a^2 + \\dfrac{1}{a^2}$.",
+        "en": "If $a + \\dfrac{1}{a} = 5$, find $a^2 + \\dfrac{1}{a^2}$."
+      },
+      "choices": [
+        "$25$",
+        "$27$",
+        "$23$",
+        "$21$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "Tenglikni kvadratga oshiramiz: $a^2 + 2 + \\dfrac{1}{a^2} = 25$, demak $a^2 + \\dfrac{1}{a^2} = 23$.",
+        "ru": "Возведём в квадрат: $a^2 + 2 + \\dfrac{1}{a^2} = 25$, значит $a^2 + \\dfrac{1}{a^2} = 23$.",
+        "en": "Square both sides: $a^2 + 2 + \\dfrac{1}{a^2} = 25$, so $a^2 + \\dfrac{1}{a^2} = 23$."
+      }
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Daraja xossalari",
+        "ru": "Свойства степеней",
+        "en": "Laws of exponents"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $(2^3)^2 \\cdot 2^{-4}$",
+        "ru": "Вычислите: $(2^3)^2 \\cdot 2^{-4}$",
+        "en": "Calculate: $(2^3)^2 \\cdot 2^{-4}$"
+      },
+      "choices": [
+        "$2$",
+        "$4$",
+        "$8$",
+        "$16$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$(2^3)^2 = 2^6$, $2^6 \\cdot 2^{-4} = 2^2 = 4$.",
+        "ru": "$(2^3)^2 = 2^6$, $2^6 \\cdot 2^{-4} = 2^2 = 4$.",
+        "en": "$(2^3)^2 = 2^6$, $2^6 \\cdot 2^{-4} = 2^2 = 4$."
+      }
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Kvadrat ildizlar",
+        "ru": "Квадратные корни",
+        "en": "Square roots"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\sqrt{50} - \\sqrt{18}$",
+        "ru": "Вычислите: $\\sqrt{50} - \\sqrt{18}$",
+        "en": "Calculate: $\\sqrt{50} - \\sqrt{18}$"
+      },
+      "choices": [
+        "$2\\sqrt{2}$",
+        "$4\\sqrt{2}$",
+        "$2$",
+        "$8\\sqrt{2}$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, ayirma $2\\sqrt{2}$.",
+        "ru": "$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, разность $2\\sqrt{2}$.",
+        "en": "$\\sqrt{50} = 5\\sqrt{2}$ and $\\sqrt{18} = 3\\sqrt{2}$, so the difference is $2\\sqrt{2}$."
+      }
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Logarifmlar",
+        "ru": "Логарифмы",
+        "en": "Logarithms"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\log_2 48 - \\log_2 3$",
+        "ru": "Вычислите: $\\log_2 48 - \\log_2 3$",
+        "en": "Calculate: $\\log_2 48 - \\log_2 3$"
+      },
+      "choices": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$16$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$\\log_2 48 - \\log_2 3 = \\log_2 \\dfrac{48}{3} = \\log_2 16 = 4$.",
+        "ru": "$\\log_2 48 - \\log_2 3 = \\log_2 \\dfrac{48}{3} = \\log_2 16 = 4$.",
+        "en": "$\\log_2 48 - \\log_2 3 = \\log_2 \\dfrac{48}{3} = \\log_2 16 = 4$."
+      }
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Logarifmlar",
+        "ru": "Логарифмы",
+        "en": "Logarithms"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\log_3 81 \\cdot \\log_2 \\sqrt{8}$",
+        "ru": "Вычислите: $\\log_3 81 \\cdot \\log_2 \\sqrt{8}$",
+        "en": "Calculate: $\\log_3 81 \\cdot \\log_2 \\sqrt{8}$"
+      },
+      "choices": [
+        "$6$",
+        "$4$",
+        "$8$",
+        "$12$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "$\\log_3 81 = 4$, $\\log_2 \\sqrt{8} = \\log_2 2^{3/2} = \\dfrac{3}{2}$. Koʻpaytma: $4 \\cdot \\dfrac{3}{2} = 6$.",
+        "ru": "$\\log_3 81 = 4$, $\\log_2 \\sqrt{8} = \\log_2 2^{3/2} = \\dfrac{3}{2}$. Произведение: $4 \\cdot \\dfrac{3}{2} = 6$.",
+        "en": "$\\log_3 81 = 4$ and $\\log_2 \\sqrt{8} = \\log_2 2^{3/2} = \\dfrac{3}{2}$. The product is $4 \\cdot \\dfrac{3}{2} = 6$."
+      }
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Qoʻshish formulalari",
+        "ru": "Формулы сложения",
+        "en": "Sum formulas"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\sin 75^\\circ \\cos 15^\\circ + \\cos 75^\\circ \\sin 15^\\circ$",
+        "ru": "Вычислите: $\\sin 75^\\circ \\cos 15^\\circ + \\cos 75^\\circ \\sin 15^\\circ$",
+        "en": "Calculate: $\\sin 75^\\circ \\cos 15^\\circ + \\cos 75^\\circ \\sin 15^\\circ$"
+      },
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "Bu $\\sin(\\alpha + \\beta)$ formulasi: $\\sin(75^\\circ + 15^\\circ) = \\sin 90^\\circ = 1$.",
+        "ru": "Это формула синуса суммы: $\\sin(75^\\circ + 15^\\circ) = \\sin 90^\\circ = 1$.",
+        "en": "This is the sine of a sum: $\\sin(75^\\circ + 15^\\circ) = \\sin 90^\\circ = 1$."
+      }
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Modul",
+        "ru": "Модуль",
+        "en": "Absolute value"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $|3 - \\pi| + |\\pi - 4|$",
+        "ru": "Вычислите: $|3 - \\pi| + |\\pi - 4|$",
+        "en": "Calculate: $|3 - \\pi| + |\\pi - 4|$"
+      },
+      "choices": [
+        "$2\\pi - 7$",
+        "$7 - 2\\pi$",
+        "$\\pi$",
+        "$1$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "$\\pi \\approx 3{,}14$, shuning uchun $|3 - \\pi| = \\pi - 3$ va $|\\pi - 4| = 4 - \\pi$. Yigʻindi: $1$.",
+        "ru": "$\\pi \\approx 3{,}14$, поэтому $|3 - \\pi| = \\pi - 3$ и $|\\pi - 4| = 4 - \\pi$. Сумма: $1$.",
+        "en": "$\\pi \\approx 3.14$, so $|3 - \\pi| = \\pi - 3$ and $|\\pi - 4| = 4 - \\pi$. The sum is $1$."
+      }
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Ikkilangan burchak",
+        "ru": "Двойной угол",
+        "en": "Double angle"
+      },
+      "prompt": {
+        "uz": "Soddalashtiring: $\\dfrac{\\sin 2\\alpha}{2\\sin\\alpha}$",
+        "ru": "Упростите: $\\dfrac{\\sin 2\\alpha}{2\\sin\\alpha}$",
+        "en": "Simplify: $\\dfrac{\\sin 2\\alpha}{2\\sin\\alpha}$"
+      },
+      "choices": [
+        "$\\sin\\alpha$",
+        "$\\cos\\alpha$",
+        "$2\\cos\\alpha$",
+        "$\\dfrac{1}{2}\\cos\\alpha$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, demak kasr $\\cos\\alpha$ ga teng.",
+        "ru": "$\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, значит дробь равна $\\cos\\alpha$.",
+        "en": "$\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, so the fraction equals $\\cos\\alpha$."
+      }
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Ratsional koʻrsatkichli daraja",
+        "ru": "Степень с рациональным показателем",
+        "en": "Rational exponents"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $8^{\\frac{2}{3}} + 16^{0{,}25}$",
+        "ru": "Вычислите: $8^{\\frac{2}{3}} + 16^{0{,}25}$",
+        "en": "Calculate: $8^{\\frac{2}{3}} + 16^{0.25}$"
+      },
+      "choices": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 4$, $16^{1/4} = 2$; $4 + 2 = 6$.",
+        "ru": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 4$, $16^{1/4} = 2$; $4 + 2 = 6$.",
+        "en": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 4$, $16^{1/4} = 2$; $4 + 2 = 6$."
+      }
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "algebraic",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Trigonometrik ifodalar",
+        "ru": "Тригонометрические выражения",
+        "en": "Trigonometric expressions"
+      },
+      "prompt": {
+        "uz": "Agar $\\operatorname{tg}\\alpha = 2$ boʻlsa, $\\dfrac{\\sin\\alpha + \\cos\\alpha}{\\sin\\alpha - \\cos\\alpha}$ ni toping.",
+        "ru": "Если $\\operatorname{tg}\\alpha = 2$, найдите $\\dfrac{\\sin\\alpha + \\cos\\alpha}{\\sin\\alpha - \\cos\\alpha}$.",
+        "en": "If $\\tan\\alpha = 2$, find $\\dfrac{\\sin\\alpha + \\cos\\alpha}{\\sin\\alpha - \\cos\\alpha}$."
+      },
+      "choices": [
+        "$3$",
+        "$2$",
+        "$\\dfrac{1}{3}$",
+        "$-3$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "Surat va maxrajni $\\cos\\alpha$ ga boʻlamiz: $\\dfrac{\\operatorname{tg}\\alpha + 1}{\\operatorname{tg}\\alpha - 1} = \\dfrac{3}{1} = 3$.",
+        "ru": "Разделим числитель и знаменатель на $\\cos\\alpha$: $\\dfrac{\\operatorname{tg}\\alpha + 1}{\\operatorname{tg}\\alpha - 1} = \\dfrac{3}{1} = 3$.",
+        "en": "Divide the top and bottom by $\\cos\\alpha$: $\\dfrac{\\tan\\alpha + 1}{\\tan\\alpha - 1} = \\dfrac{3}{1} = 3$."
+      }
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Chiziqli tenglama",
+        "ru": "Линейное уравнение",
+        "en": "Linear equation"
+      },
+      "prompt": {
+        "uz": "Tenglamani yeching: $\\dfrac{x+2}{3} - \\dfrac{x-1}{2} = 1$",
+        "ru": "Решите уравнение: $\\dfrac{x+2}{3} - \\dfrac{x-1}{2} = 1$",
+        "en": "Solve: $\\dfrac{x+2}{3} - \\dfrac{x-1}{2} = 1$"
+      },
+      "choices": [
+        "$-1$",
+        "$1$",
+        "$5$",
+        "$7$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "Ikkala tomonni 6 ga koʻpaytiramiz: $2(x+2) - 3(x-1) = 6$, $-x + 7 = 6$, $x = 1$.",
+        "ru": "Умножим обе части на 6: $2(x+2) - 3(x-1) = 6$, $-x + 7 = 6$, $x = 1$.",
+        "en": "Multiply both sides by 6: $2(x+2) - 3(x-1) = 6$, $-x + 7 = 6$, $x = 1$."
+      }
+    },
+    {
+      "id": "q15",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Viyet teoremasi",
+        "ru": "Теорема Виета",
+        "en": "Vieta's formulas"
+      },
+      "prompt": {
+        "uz": "$2x^2 - 5x - 3 = 0$ tenglama ildizlarining koʻpaytmasini toping.",
+        "ru": "Найдите произведение корней уравнения $2x^2 - 5x - 3 = 0$.",
+        "en": "Find the product of the roots of $2x^2 - 5x - 3 = 0$."
+      },
+      "choices": [
+        "$\\dfrac{5}{2}$",
+        "$\\dfrac{3}{2}$",
+        "$-\\dfrac{5}{2}$",
+        "$-\\dfrac{3}{2}$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "Viyet teoremasi: $x_1 x_2 = \\dfrac{c}{a} = -\\dfrac{3}{2}$.",
+        "ru": "По теореме Виета: $x_1 x_2 = \\dfrac{c}{a} = -\\dfrac{3}{2}$.",
+        "en": "By Vieta's formulas: $x_1 x_2 = \\dfrac{c}{a} = -\\dfrac{3}{2}$."
+      }
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Tenglamalar sistemasi",
+        "ru": "Система уравнений",
+        "en": "System of equations"
+      },
+      "prompt": {
+        "uz": "$\\begin{cases} x + y = 7 \\\\ x - y = 1 \\end{cases}$ sistemadan $xy$ ni toping.",
+        "ru": "Из системы $\\begin{cases} x + y = 7 \\\\ x - y = 1 \\end{cases}$ найдите $xy$.",
+        "en": "From the system $\\begin{cases} x + y = 7 \\\\ x - y = 1 \\end{cases}$ find $xy$."
+      },
+      "choices": [
+        "$10$",
+        "$6$",
+        "$12$",
+        "$14$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "Tenglamalarni qoʻshamiz: $2x = 8$, $x = 4$, $y = 3$. $xy = 12$.",
+        "ru": "Сложим уравнения: $2x = 8$, $x = 4$, $y = 3$. $xy = 12$.",
+        "en": "Add the equations: $2x = 8$, so $x = 4$, $y = 3$ and $xy = 12$."
+      }
+    },
+    {
+      "id": "q17",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Koʻrsatkichli tenglama",
+        "ru": "Показательное уравнение",
+        "en": "Exponential equation"
+      },
+      "prompt": {
+        "uz": "Tenglamani yeching: $2^{x+1} + 2^x = 24$",
+        "ru": "Решите уравнение: $2^{x+1} + 2^x = 24$",
+        "en": "Solve: $2^{x+1} + 2^x = 24$"
+      },
+      "choices": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$8$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$2^{x+1} = 2 \\cdot 2^x$, demak $3 \\cdot 2^x = 24$, $2^x = 8$, $x = 3$.",
+        "ru": "$2^{x+1} = 2 \\cdot 2^x$, значит $3 \\cdot 2^x = 24$, $2^x = 8$, $x = 3$.",
+        "en": "$2^{x+1} = 2 \\cdot 2^x$, so $3 \\cdot 2^x = 24$, $2^x = 8$ and $x = 3$."
+      }
+    },
+    {
+      "id": "q18",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Chiziqli tengsizlik",
+        "ru": "Линейное неравенство",
+        "en": "Linear inequality"
+      },
+      "prompt": {
+        "uz": "$3x - 5 < 2x + 1$ tengsizlikning nechta natural yechimi bor?",
+        "ru": "Сколько натуральных решений имеет неравенство $3x - 5 < 2x + 1$?",
+        "en": "How many natural-number solutions does $3x - 5 < 2x + 1$ have?"
+      },
+      "choices": [
+        "$5$",
+        "$6$",
+        "$4$",
+        "$7$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "$x < 6$. Natural yechimlar: $1, 2, 3, 4, 5$ — jami 5 ta.",
+        "ru": "$x < 6$. Натуральные решения: $1, 2, 3, 4, 5$ — всего 5.",
+        "en": "$x < 6$. The natural solutions are $1, 2, 3, 4, 5$ — 5 in total."
+      }
+    },
+    {
+      "id": "q19",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "equations",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Matnli masala",
+        "ru": "Текстовая задача",
+        "en": "Word problem"
+      },
+      "prompt": {
+        "uz": "Poyezd 240 km yoʻlni bosib oʻtdi. Agar uning tezligi 20 km/soat koʻproq boʻlganida, manzilga 1 soat oldin yetib kelardi. Poyezdning tezligini toping (km/soat).",
+        "ru": "Поезд прошёл 240 км. Если бы его скорость была на 20 км/ч больше, он прибыл бы на 1 час раньше. Найдите скорость поезда (км/ч).",
+        "en": "A train covered 240 km. Had it been 20 km/h faster, it would have arrived 1 hour earlier. Find the train's speed (km/h)."
+      },
+      "choices": [
+        "$40$",
+        "$50$",
+        "$60$",
+        "$80$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "$\\dfrac{240}{v} - \\dfrac{240}{v+20} = 1$ dan $v^2 + 20v - 4800 = 0$, musbat ildiz $v = 60$.",
+        "ru": "Из $\\dfrac{240}{v} - \\dfrac{240}{v+20} = 1$ получаем $v^2 + 20v - 4800 = 0$, положительный корень $v = 60$.",
+        "en": "From $\\dfrac{240}{v} - \\dfrac{240}{v+20} = 1$ we get $v^2 + 20v - 4800 = 0$, whose positive root is $v = 60$."
+      }
+    },
+    {
+      "id": "q20",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "functions",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Aniqlanish sohasi",
+        "ru": "Область определения",
+        "en": "Domain"
+      },
+      "prompt": {
+        "uz": "$y = \\sqrt{6 - 2x}$ funksiyaning aniqlanish sohasini toping.",
+        "ru": "Найдите область определения функции $y = \\sqrt{6 - 2x}$.",
+        "en": "Find the domain of $y = \\sqrt{6 - 2x}$."
+      },
+      "choices": [
+        "$[3; +\\infty)$",
+        "$(-\\infty; 3)$",
+        "$(-\\infty; -3]$",
+        "$(-\\infty; 3]$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "$6 - 2x \\ge 0$, yaʼni $x \\le 3$.",
+        "ru": "$6 - 2x \\ge 0$, то есть $x \\le 3$.",
+        "en": "$6 - 2x \\ge 0$, that is $x \\le 3$."
+      }
+    },
+    {
+      "id": "q21",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "functions",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Kvadrat funksiya",
+        "ru": "Квадратичная функция",
+        "en": "Quadratic function"
+      },
+      "prompt": {
+        "uz": "$y = x^2 - 6x + 5$ parabola uchining koordinatalarini toping.",
+        "ru": "Найдите координаты вершины параболы $y = x^2 - 6x + 5$.",
+        "en": "Find the vertex of the parabola $y = x^2 - 6x + 5$."
+      },
+      "choices": [
+        "$(3; -4)$",
+        "$(-3; -4)$",
+        "$(3; 4)$",
+        "$(-3; 32)$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "$x_0 = -\\dfrac{b}{2a} = 3$, $y_0 = 9 - 18 + 5 = -4$.",
+        "ru": "$x_0 = -\\dfrac{b}{2a} = 3$, $y_0 = 9 - 18 + 5 = -4$.",
+        "en": "$x_0 = -\\dfrac{b}{2a} = 3$, $y_0 = 9 - 18 + 5 = -4$."
+      }
+    },
+    {
+      "id": "q22",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Uchburchak burchaklari",
+        "ru": "Углы треугольника",
+        "en": "Angles of a triangle"
+      },
+      "prompt": {
+        "uz": "Uchburchakning ikki burchagi $48^\\circ$ va $67^\\circ$. Uchinchi burchagini toping.",
+        "ru": "Два угла треугольника равны $48^\\circ$ и $67^\\circ$. Найдите третий угол.",
+        "en": "Two angles of a triangle are $48^\\circ$ and $67^\\circ$. Find the third angle."
+      },
+      "choices": [
+        "$55^\\circ$",
+        "$65^\\circ$",
+        "$75^\\circ$",
+        "$115^\\circ$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$180^\\circ - 48^\\circ - 67^\\circ = 65^\\circ$.",
+        "ru": "$180^\\circ - 48^\\circ - 67^\\circ = 65^\\circ$.",
+        "en": "$180^\\circ - 48^\\circ - 67^\\circ = 65^\\circ$."
+      }
+    },
+    {
+      "id": "q23",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 1.3,
+      "skill": {
+        "uz": "Pifagor teoremasi",
+        "ru": "Теорема Пифагора",
+        "en": "Pythagorean theorem"
+      },
+      "prompt": {
+        "uz": "Toʻgʻri burchakli uchburchakning katetlari 6 va 8 ga teng. Gipotenuzani toping.",
+        "ru": "Катеты прямоугольного треугольника равны 6 и 8. Найдите гипотенузу.",
+        "en": "The legs of a right triangle are 6 and 8. Find the hypotenuse."
+      },
+      "choices": [
+        "$9$",
+        "$12$",
+        "$10$",
+        "$14$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "Pifagor teoremasi: $c = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$.",
+        "ru": "Теорема Пифагора: $c = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$.",
+        "en": "By the Pythagorean theorem: $c = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$."
+      },
+      "figure": "right-triangle"
+    },
+    {
+      "id": "q24",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Romb",
+        "ru": "Ромб",
+        "en": "Rhombus"
+      },
+      "prompt": {
+        "uz": "Rombning diagonallari 10 va 24 ga teng. Uning perimetrini toping.",
+        "ru": "Диагонали ромба равны 10 и 24. Найдите его периметр.",
+        "en": "The diagonals of a rhombus are 10 and 24. Find its perimeter."
+      },
+      "choices": [
+        "$48$",
+        "$60$",
+        "$68$",
+        "$52$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "Diagonallar kesishish nuqtasida teng ikkiga boʻlinadi va perpendikulyar: tomon $= \\sqrt{5^2 + 12^2} = 13$, perimetr $= 4 \\cdot 13 = 52$.",
+        "ru": "Диагонали делятся точкой пересечения пополам и перпендикулярны: сторона $= \\sqrt{5^2 + 12^2} = 13$, периметр $= 4 \\cdot 13 = 52$.",
+        "en": "The diagonals bisect each other at right angles: side $= \\sqrt{5^2 + 12^2} = 13$, perimeter $= 4 \\cdot 13 = 52$."
+      }
+    },
+    {
+      "id": "q25",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Aylana vatari",
+        "ru": "Хорда окружности",
+        "en": "Chord of a circle"
+      },
+      "prompt": {
+        "uz": "Radiusi 5 ga teng aylanada markazdan 3 masofada vatar oʻtkazilgan. Vatar uzunligini toping.",
+        "ru": "В окружности радиуса 5 проведена хорда на расстоянии 3 от центра. Найдите длину хорды.",
+        "en": "In a circle of radius 5, a chord lies at distance 3 from the centre. Find the length of the chord."
+      },
+      "choices": [
+        "$4$",
+        "$6$",
+        "$8$",
+        "$10$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "Vatarning yarmi: $\\sqrt{5^2 - 3^2} = 4$, vatar $= 8$.",
+        "ru": "Половина хорды: $\\sqrt{5^2 - 3^2} = 4$, хорда $= 8$.",
+        "en": "Half the chord is $\\sqrt{5^2 - 3^2} = 4$, so the chord is $8$."
+      },
+      "figure": "circle-chord"
+    },
+    {
+      "id": "q26",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Ichki chizilgan burchak",
+        "ru": "Вписанный угол",
+        "en": "Inscribed angle"
+      },
+      "prompt": {
+        "uz": "Ichki chizilgan burchak $140^\\circ$ li yoyga tiralgan. Shu burchakni toping.",
+        "ru": "Вписанный угол опирается на дугу $140^\\circ$. Найдите этот угол.",
+        "en": "An inscribed angle subtends an arc of $140^\\circ$. Find the angle."
+      },
+      "choices": [
+        "$70^\\circ$",
+        "$140^\\circ$",
+        "$35^\\circ$",
+        "$110^\\circ$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "Ichki chizilgan burchak tiralgan yoyining yarmiga teng: $70^\\circ$.",
+        "ru": "Вписанный угол равен половине дуги, на которую опирается: $70^\\circ$.",
+        "en": "An inscribed angle is half the arc it subtends: $70^\\circ$."
+      },
+      "figure": "inscribed-angle"
+    },
+    {
+      "id": "q27",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Koordinatalar",
+        "ru": "Координаты",
+        "en": "Coordinates"
+      },
+      "prompt": {
+        "uz": "$A(1; 2)$ va $B(4; 6)$ nuqtalar orasidagi masofani toping.",
+        "ru": "Найдите расстояние между точками $A(1; 2)$ и $B(4; 6)$.",
+        "en": "Find the distance between the points $A(1; 2)$ and $B(4; 6)$."
+      },
+      "choices": [
+        "$7$",
+        "$5$",
+        "$\\sqrt{7}$",
+        "$25$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$AB = \\sqrt{(4-1)^2 + (6-2)^2} = \\sqrt{9 + 16} = 5$.",
+        "ru": "$AB = \\sqrt{(4-1)^2 + (6-2)^2} = \\sqrt{9 + 16} = 5$.",
+        "en": "$AB = \\sqrt{(4-1)^2 + (6-2)^2} = \\sqrt{9 + 16} = 5$."
+      }
+    },
+    {
+      "id": "q28",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "geometry",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Silindr",
+        "ru": "Цилиндр",
+        "en": "Cylinder"
+      },
+      "prompt": {
+        "uz": "Silindrning asos radiusi 3, balandligi 4 ga teng. Uning hajmini toping.",
+        "ru": "Радиус основания цилиндра равен 3, высота 4. Найдите его объём.",
+        "en": "A cylinder has base radius 3 and height 4. Find its volume."
+      },
+      "choices": [
+        "$12\\pi$",
+        "$24\\pi$",
+        "$48\\pi$",
+        "$36\\pi$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "$V = \\pi r^2 h = \\pi \\cdot 9 \\cdot 4 = 36\\pi$.",
+        "ru": "$V = \\pi r^2 h = \\pi \\cdot 9 \\cdot 4 = 36\\pi$.",
+        "en": "$V = \\pi r^2 h = \\pi \\cdot 9 \\cdot 4 = 36\\pi$."
+      },
+      "figure": "cylinder"
+    },
+    {
+      "id": "q29",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "analysis",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Hosila",
+        "ru": "Производная",
+        "en": "Derivative"
+      },
+      "prompt": {
+        "uz": "$f(x) = x^3 - 3x^2 + 2$ boʻlsa, $f'(2)$ ni toping.",
+        "ru": "Если $f(x) = x^3 - 3x^2 + 2$, найдите $f'(2)$.",
+        "en": "If $f(x) = x^3 - 3x^2 + 2$, find $f'(2)$."
+      },
+      "choices": [
+        "$-4$",
+        "$0$",
+        "$4$",
+        "$2$"
+      ],
+      "answer": "B",
+      "explanation": {
+        "uz": "$f'(x) = 3x^2 - 6x$, $f'(2) = 12 - 12 = 0$.",
+        "ru": "$f'(x) = 3x^2 - 6x$, $f'(2) = 12 - 12 = 0$.",
+        "en": "$f'(x) = 3x^2 - 6x$, $f'(2) = 12 - 12 = 0$."
+      }
+    },
+    {
+      "id": "q30",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "analysis",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Aniq integral",
+        "ru": "Определённый интеграл",
+        "en": "Definite integral"
+      },
+      "prompt": {
+        "uz": "Hisoblang: $\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx$",
+        "ru": "Вычислите: $\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx$",
+        "en": "Calculate: $\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx$"
+      },
+      "choices": [
+        "$8$",
+        "$12$",
+        "$10$",
+        "$14$"
+      ],
+      "answer": "C",
+      "explanation": {
+        "uz": "$\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx = \\left(x^3 + x\\right)\\Big|_0^2 = 8 + 2 = 10$.",
+        "ru": "$\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx = \\left(x^3 + x\\right)\\Big|_0^2 = 8 + 2 = 10$.",
+        "en": "$\\displaystyle\\int_0^2 (3x^2 + 1)\\,dx = \\left(x^3 + x\\right)\\Big|_0^2 = 8 + 2 = 10$."
+      }
+    },
+    {
+      "id": "q31",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "probability",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Ehtimollik",
+        "ru": "Вероятность",
+        "en": "Probability"
+      },
+      "prompt": {
+        "uz": "Oʻyin soqqasi bir marta tashlandi. Tub son tushish ehtimolini toping.",
+        "ru": "Игральный кубик бросили один раз. Найдите вероятность выпадения простого числа.",
+        "en": "A die is rolled once. Find the probability of rolling a prime number."
+      },
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{1}{6}$"
+      ],
+      "answer": "A",
+      "explanation": {
+        "uz": "Tub sonlar: 2, 3, 5 — 6 tadan 3 tasi. $P = \\dfrac{3}{6} = \\dfrac{1}{2}$.",
+        "ru": "Простые числа: 2, 3, 5 — 3 из 6. $P = \\dfrac{3}{6} = \\dfrac{1}{2}$.",
+        "en": "The primes are 2, 3, 5 — 3 of 6. $P = \\dfrac{3}{6} = \\dfrac{1}{2}$."
+      }
+    },
+    {
+      "id": "q32",
+      "type": "choice",
+      "section": "Y-1",
+      "topic": "probability",
+      "ball": 2.2,
+      "skill": {
+        "uz": "Kombinatsiyalar",
+        "ru": "Сочетания",
+        "en": "Combinations"
+      },
+      "prompt": {
+        "uz": "6 nafar oʻquvchidan navbatchilikka 2 kishini necha xil usulda tanlash mumkin?",
+        "ru": "Сколькими способами можно выбрать 2 дежурных из 6 учеников?",
+        "en": "In how many ways can 2 students on duty be chosen from 6?"
+      },
+      "choices": [
+        "$12$",
+        "$30$",
+        "$36$",
+        "$15$"
+      ],
+      "answer": "D",
+      "explanation": {
+        "uz": "$C_6^2 = \\dfrac{6 \\cdot 5}{2} = 15$.",
+        "ru": "$C_6^2 = \\dfrac{6 \\cdot 5}{2} = 15$.",
+        "en": "$C_6^2 = \\dfrac{6 \\cdot 5}{2} = 15$."
+      }
+    },
+    {
+      "id": "q33",
+      "type": "match",
+      "section": "Y-2",
+      "topic": "geometry",
+      "figure": "altitude",
+      "skill": {
+        "uz": "Toʻgʻri burchakli uchburchakda balandlik",
+        "ru": "Высота прямоугольного треугольника",
+        "en": "Altitude in a right triangle"
+      },
+      "prompt": {
+        "uz": "$ABC$ toʻgʻri burchakli uchburchakda $\\angle C = 90^\\circ$, $AC = 6$, $BC = 8$. $CH$ — gipotenuzaga tushirilgan balandlik. Har bir savolga mos javobni tanlang.",
+        "ru": "В прямоугольном треугольнике $ABC$ $\\angle C = 90^\\circ$, $AC = 6$, $BC = 8$. $CH$ — высота, проведённая к гипотенузе. Для каждого вопроса выберите подходящий ответ.",
+        "en": "In right triangle $ABC$, $\\angle C = 90^\\circ$, $AC = 6$ and $BC = 8$. $CH$ is the altitude to the hypotenuse. Match each question with its answer."
+      },
+      "options": [
+        "$\\dfrac{32}{5}$",
+        "$\\dfrac{24}{5}$",
+        "$24$",
+        "$\\dfrac{18}{5}$",
+        "$\\dfrac{216}{25}$",
+        "$10$"
+      ],
+      "items": [
+        {
+          "prompt": {
+            "uz": "$CH$ balandlik uzunligi",
+            "ru": "Длина высоты $CH$",
+            "en": "The length of the altitude $CH$"
+          },
+          "answer": "B",
+          "ball": 2.2
+        },
+        {
+          "prompt": {
+            "uz": "$AH$ kesma uzunligi",
+            "ru": "Длина отрезка $AH$",
+            "en": "The length of segment $AH$"
+          },
+          "answer": "D",
+          "ball": 2.2
+        },
+        {
+          "prompt": {
+            "uz": "$ACH$ uchburchakning yuzi",
+            "ru": "Площадь треугольника $ACH$",
+            "en": "The area of triangle $ACH$"
+          },
+          "answer": "E",
+          "ball": 2.2
+        }
+      ],
+      "explanation": {
+        "uz": "$AB = \\sqrt{6^2 + 8^2} = 10$. $CH = \\dfrac{AC \\cdot BC}{AB} = \\dfrac{48}{10} = \\dfrac{24}{5}$. $AH = \\dfrac{AC^2}{AB} = \\dfrac{36}{10} = \\dfrac{18}{5}$. Yuza: $S_{ACH} = \\dfrac{1}{2} \\cdot AH \\cdot CH = \\dfrac{1}{2} \\cdot \\dfrac{18}{5} \\cdot \\dfrac{24}{5} = \\dfrac{216}{25}$.",
+        "ru": "$AB = \\sqrt{6^2 + 8^2} = 10$. $CH = \\dfrac{AC \\cdot BC}{AB} = \\dfrac{48}{10} = \\dfrac{24}{5}$. $AH = \\dfrac{AC^2}{AB} = \\dfrac{36}{10} = \\dfrac{18}{5}$. Площадь: $S_{ACH} = \\dfrac{1}{2} \\cdot AH \\cdot CH = \\dfrac{1}{2} \\cdot \\dfrac{18}{5} \\cdot \\dfrac{24}{5} = \\dfrac{216}{25}$.",
+        "en": "$AB = \\sqrt{6^2 + 8^2} = 10$. $CH = \\dfrac{AC \\cdot BC}{AB} = \\dfrac{48}{10} = \\dfrac{24}{5}$. $AH = \\dfrac{AC^2}{AB} = \\dfrac{36}{10} = \\dfrac{18}{5}$. Area: $S_{ACH} = \\dfrac{1}{2} \\cdot AH \\cdot CH = \\dfrac{1}{2} \\cdot \\dfrac{18}{5} \\cdot \\dfrac{24}{5} = \\dfrac{216}{25}$."
+      }
+    },
+    {
+      "id": "q36",
+      "type": "open",
+      "section": "O",
+      "topic": "equations",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Irratsional tenglama",
+        "ru": "Иррациональное уравнение",
+        "en": "Radical equation"
+      },
+      "prompt": {
+        "uz": "Tenglamani yeching: $\\sqrt{x + 7} = x - 5$",
+        "ru": "Решите уравнение: $\\sqrt{x + 7} = x - 5$",
+        "en": "Solve: $\\sqrt{x + 7} = x - 5$"
+      },
+      "answer": "9",
+      "explanation": {
+        "uz": "Kvadratga oshiramiz: $x + 7 = x^2 - 10x + 25$, $x^2 - 11x + 18 = 0$, $x = 9$ yoki $x = 2$. $x - 5 \\ge 0$ shartiga faqat $x = 9$ mos keladi.",
+        "ru": "Возведём в квадрат: $x + 7 = x^2 - 10x + 25$, $x^2 - 11x + 18 = 0$, $x = 9$ или $x = 2$. Условию $x - 5 \\ge 0$ удовлетворяет только $x = 9$.",
+        "en": "Square both sides: $x + 7 = x^2 - 10x + 25$, $x^2 - 11x + 18 = 0$, so $x = 9$ or $x = 2$. Only $x = 9$ satisfies $x - 5 \\ge 0$."
+      }
+    },
+    {
+      "id": "q37",
+      "type": "open",
+      "section": "O",
+      "topic": "equations",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Kasr-ratsional tengsizlik",
+        "ru": "Дробно-рациональное неравенство",
+        "en": "Rational inequality"
+      },
+      "prompt": {
+        "uz": "$\\dfrac{x - 5}{x + 2} \\le 0$ tengsizlikning butun yechimlari yigʻindisini toping.",
+        "ru": "Найдите сумму целых решений неравенства $\\dfrac{x - 5}{x + 2} \\le 0$.",
+        "en": "Find the sum of the integer solutions of $\\dfrac{x - 5}{x + 2} \\le 0$."
+      },
+      "answer": "14",
+      "explanation": {
+        "uz": "Oraliqlar usuli: $-2 < x \\le 5$. Butun yechimlar: $-1, 0, 1, 2, 3, 4, 5$, yigʻindisi $14$.",
+        "ru": "Метод интервалов: $-2 < x \\le 5$. Целые решения: $-1, 0, 1, 2, 3, 4, 5$, их сумма $14$.",
+        "en": "By the interval method: $-2 < x \\le 5$. The integers $-1, 0, 1, 2, 3, 4, 5$ sum to $14$."
+      }
+    },
+    {
+      "id": "q38",
+      "type": "open",
+      "section": "O",
+      "topic": "functions",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Murakkab funksiya",
+        "ru": "Сложная функция",
+        "en": "Composite function"
+      },
+      "prompt": {
+        "uz": "$f(x) = 2x + 3$. $f(f(x)) = 25$ tenglamani yeching.",
+        "ru": "$f(x) = 2x + 3$. Решите уравнение $f(f(x)) = 25$.",
+        "en": "Let $f(x) = 2x + 3$. Solve $f(f(x)) = 25$."
+      },
+      "answer": "4",
+      "explanation": {
+        "uz": "$f(f(x)) = 2(2x + 3) + 3 = 4x + 9 = 25$, $x = 4$.",
+        "ru": "$f(f(x)) = 2(2x + 3) + 3 = 4x + 9 = 25$, $x = 4$.",
+        "en": "$f(f(x)) = 2(2x + 3) + 3 = 4x + 9 = 25$, $x = 4$."
+      }
+    },
+    {
+      "id": "q39",
+      "type": "open",
+      "section": "O",
+      "topic": "analysis",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Arifmetik progressiya",
+        "ru": "Арифметическая прогрессия",
+        "en": "Arithmetic sequence"
+      },
+      "prompt": {
+        "uz": "Arifmetik progressiyada $a_1 = 3$, $d = 4$. Uning dastlabki 10 ta hadi yigʻindisini toping.",
+        "ru": "В арифметической прогрессии $a_1 = 3$, $d = 4$. Найдите сумму её первых 10 членов.",
+        "en": "An arithmetic sequence has $a_1 = 3$ and $d = 4$. Find the sum of its first 10 terms."
+      },
+      "answer": "210",
+      "explanation": {
+        "uz": "$S_{10} = \\dfrac{2a_1 + 9d}{2} \\cdot 10 = \\dfrac{6 + 36}{2} \\cdot 10 = 210$.",
+        "ru": "$S_{10} = \\dfrac{2a_1 + 9d}{2} \\cdot 10 = \\dfrac{6 + 36}{2} \\cdot 10 = 210$.",
+        "en": "$S_{10} = \\dfrac{2a_1 + 9d}{2} \\cdot 10 = \\dfrac{6 + 36}{2} \\cdot 10 = 210$."
+      }
+    },
+    {
+      "id": "q40",
+      "type": "open",
+      "section": "O",
+      "topic": "analysis",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Eng katta qiymat",
+        "ru": "Наибольшее значение",
+        "en": "Maximum on an interval"
+      },
+      "prompt": {
+        "uz": "$f(x) = -x^3 + 3x$ funksiyaning $[0; 2]$ kesmadagi eng katta qiymatini toping.",
+        "ru": "Найдите наибольшее значение функции $f(x) = -x^3 + 3x$ на отрезке $[0; 2]$.",
+        "en": "Find the greatest value of $f(x) = -x^3 + 3x$ on $[0; 2]$."
+      },
+      "answer": "2",
+      "explanation": {
+        "uz": "$f'(x) = -3x^2 + 3 = 0$ dan $x = 1$. $f(0) = 0$, $f(1) = 2$, $f(2) = -2$. Eng kattasi $2$.",
+        "ru": "Из $f'(x) = -3x^2 + 3 = 0$ получаем $x = 1$. $f(0) = 0$, $f(1) = 2$, $f(2) = -2$. Наибольшее: $2$.",
+        "en": "$f'(x) = -3x^2 + 3 = 0$ gives $x = 1$. $f(0) = 0$, $f(1) = 2$, $f(2) = -2$. The greatest is $2$."
+      }
+    },
+    {
+      "id": "q41",
+      "type": "open",
+      "section": "O",
+      "topic": "geometry",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Trapetsiya yuzi",
+        "ru": "Площадь трапеции",
+        "en": "Area of a trapezoid"
+      },
+      "prompt": {
+        "uz": "Trapetsiyaning asoslari 7 va 13, balandligi 6 ga teng. Uning yuzini toping.",
+        "ru": "Основания трапеции равны 7 и 13, высота 6. Найдите её площадь.",
+        "en": "A trapezoid has bases 7 and 13 and height 6. Find its area."
+      },
+      "answer": "60",
+      "explanation": {
+        "uz": "$S = \\dfrac{7 + 13}{2} \\cdot 6 = 60$.",
+        "ru": "$S = \\dfrac{7 + 13}{2} \\cdot 6 = 60$.",
+        "en": "$S = \\dfrac{7 + 13}{2} \\cdot 6 = 60$."
+      },
+      "figure": "trapezoid"
+    },
+    {
+      "id": "q42",
+      "type": "open",
+      "section": "O",
+      "topic": "geometry",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Vektorlar",
+        "ru": "Векторы",
+        "en": "Vectors"
+      },
+      "prompt": {
+        "uz": "$\\vec{a}(2; m)$ va $\\vec{b}(3; -6)$ vektorlar perpendikulyar. $m$ ni toping.",
+        "ru": "Векторы $\\vec{a}(2; m)$ и $\\vec{b}(3; -6)$ перпендикулярны. Найдите $m$.",
+        "en": "The vectors $\\vec{a}(2; m)$ and $\\vec{b}(3; -6)$ are perpendicular. Find $m$."
+      },
+      "answer": "1",
+      "explanation": {
+        "uz": "Skalyar koʻpaytma nolga teng: $2 \\cdot 3 + m \\cdot (-6) = 0$, $m = 1$.",
+        "ru": "Скалярное произведение равно нулю: $2 \\cdot 3 + m \\cdot (-6) = 0$, $m = 1$.",
+        "en": "Their dot product is zero: $2 \\cdot 3 + m \\cdot (-6) = 0$, so $m = 1$."
+      }
+    },
+    {
+      "id": "q43",
+      "type": "open",
+      "section": "O",
+      "topic": "geometry",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Kub",
+        "ru": "Куб",
+        "en": "Cube"
+      },
+      "prompt": {
+        "uz": "Kubning diagonali $5\\sqrt{3}$ ga teng. Kubning hajmini toping.",
+        "ru": "Диагональ куба равна $5\\sqrt{3}$. Найдите объём куба.",
+        "en": "The diagonal of a cube is $5\\sqrt{3}$. Find its volume."
+      },
+      "answer": "125",
+      "explanation": {
+        "uz": "Kub diagonali $a\\sqrt{3}$ ga teng, demak $a = 5$ va $V = a^3 = 125$.",
+        "ru": "Диагональ куба равна $a\\sqrt{3}$, значит $a = 5$ и $V = a^3 = 125$.",
+        "en": "A cube's diagonal is $a\\sqrt{3}$, so $a = 5$ and $V = a^3 = 125$."
+      }
+    },
+    {
+      "id": "q44",
+      "type": "open",
+      "section": "O",
+      "topic": "geometry",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Konus",
+        "ru": "Конус",
+        "en": "Cone"
+      },
+      "prompt": {
+        "uz": "Konusning asos radiusi 3, yasovchisi 5 ga teng. $\\dfrac{V}{\\pi}$ ni toping, bu yerda $V$ — konus hajmi.",
+        "ru": "Радиус основания конуса равен 3, образующая 5. Найдите $\\dfrac{V}{\\pi}$, где $V$ — объём конуса.",
+        "en": "A cone has base radius 3 and slant height 5. Find $\\dfrac{V}{\\pi}$, where $V$ is its volume."
+      },
+      "answer": "12",
+      "explanation": {
+        "uz": "Balandlik $h = \\sqrt{5^2 - 3^2} = 4$. $V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi$.",
+        "ru": "Высота $h = \\sqrt{5^2 - 3^2} = 4$. $V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi$.",
+        "en": "The height is $h = \\sqrt{5^2 - 3^2} = 4$. $V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi$."
+      },
+      "figure": "cone"
+    },
+    {
+      "id": "q45",
+      "type": "open",
+      "section": "O",
+      "topic": "probability",
+      "ball": 3.2,
+      "skill": {
+        "uz": "Ehtimollik",
+        "ru": "Вероятность",
+        "en": "Probability"
+      },
+      "prompt": {
+        "uz": "Qutida 4 ta qizil va 6 ta koʻk shar bor. Tavakkaliga 2 ta shar olindi. Ikkalasi ham qizil boʻlish ehtimolini toping.",
+        "ru": "В коробке 4 красных и 6 синих шаров. Наугад вынули 2 шара. Найдите вероятность того, что оба красные.",
+        "en": "A box holds 4 red and 6 blue balls. Two are drawn at random. Find the probability that both are red."
+      },
+      "answer": "2/15",
+      "explanation": {
+        "uz": "$P = \\dfrac{4}{10} \\cdot \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}$.",
+        "ru": "$P = \\dfrac{4}{10} \\cdot \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}$.",
+        "en": "$P = \\dfrac{4}{10} \\cdot \\dfrac{3}{9} = \\dfrac{12}{90} = \\dfrac{2}{15}$."
+      }
+    }
+  ],
+  "papers": [
+    {
+      "id": "variant-1",
+      "kind": "full",
+      "title": {
+        "uz": "1-variant",
+        "ru": "Вариант 1",
+        "en": "Variant 1"
+      },
+      "minutes": 150,
+      "questions": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17",
+        "q18",
+        "q19",
+        "q20",
+        "q21",
+        "q22",
+        "q23",
+        "q24",
+        "q25",
+        "q26",
+        "q27",
+        "q28",
+        "q29",
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q36",
+        "q37",
+        "q38",
+        "q39",
+        "q40",
+        "q41",
+        "q42",
+        "q43",
+        "q44",
+        "q45"
+      ]
+    },
+    {
+      "id": "quick-1",
+      "kind": "mini",
+      "title": {
+        "uz": "Tezkor diagnostika",
+        "ru": "Экспресс-диагностика",
+        "en": "Quick check"
+      },
+      "minutes": 45,
+      "questions": [
+        "q01",
+        "q04",
+        "q07",
+        "q09",
+        "q11",
+        "q14",
+        "q17",
+        "q21",
+        "q25",
+        "q27",
+        "q29",
+        "q31",
+        "q36",
+        "q40",
+        "q44"
+      ]
+    }
+  ]
+}

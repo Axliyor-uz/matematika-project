@@ -3,8 +3,9 @@
 @import "shadcn/tailwind.css";
 
 /* Dark theme: `dark` class on <html>. Lesson screens opt out with
-   [data-force-light] (they keep the textbook's printed palette). */
-@custom-variant dark (&:where(html.dark:not(:has([data-force-light])) *));
+   [data-force-light] (they keep the textbook's printed palette); a lesson
+   embedded in a dark page opts out alone with [data-light-island]. */
+@custom-variant dark (&:where(html.dark:not(:has([data-force-light])) *:not([data-light-island], [data-light-island] *)));
 /* The teacher sidebar folded to icons (set on <html> before paint); desktop only,
    so the phone drawer always shows full labels. */
 @custom-variant collapsed {
@@ -563,5 +564,79 @@ html.dark:not(:has([data-force-light])) {
   --border: #243029;
   --input: #33413a;
   --ring: #4fc49c;
+}
+
+/* A light island inside the dark theme: a lesson embedded in a dark page
+   (teacher area) keeps the textbook palette without flipping the whole page.
+   Generated from the light tokens above: keep in step when they change. */
+html.dark [data-light-island] {
+  color-scheme: light;
+
+  --color-paper: #faf9f6;
+  --color-surface: #ffffff;
+  --color-sunken: #f3f1ec;
+  --color-ink: #1f2723;
+  --color-ink-2: #47534d;
+  --color-ink-3: #65736b;
+  --color-ink-4: #9aa59f;
+  --color-line: #e6e3db;
+  --color-line-strong: #d3cfc4;
+  --color-brand: #176b55;
+  --color-brand-hover: #125a47;
+  --color-brand-active: #0d4a3a;
+  --color-brand-soft: #d8f0e5;
+  --color-brand-tint: #eef7f2;
+  --color-brand-ink: #0b3b2e;
+  --color-on-brand: #ffffff;
+  --color-gold-deep: #d9952a;
+  --color-gold-soft: #fdf1d6;
+  --color-gold-ink: #6b4700;
+  --color-night: #0f2b23;
+  --color-night-2: #163a2f;
+  --color-night-line: #2a4d42;
+  --color-warm-soft: #fff2d3;
+  --color-warm-ink: #5f3b00;
+  --color-school-soft: #e4f3e9;
+  --color-school-ink: #0c4a25;
+  --color-school-grid: #c6e4cf;
+  --color-uni-soft: #e5edf8;
+  --color-uni-ink: #10294d;
+  --color-art-plate: #eaf5ec;
+  --color-art-plate-2: #d6ebdd;
+  --color-art-paper: #ffffff;
+  --color-art-line: #1d4a36;
+  --color-art-mint-1: #d6ebdd;
+  --color-art-mint-2: #a8d5b5;
+  --color-art-mint-3: #70b587;
+  --color-art-mint-4: #328653;
+  --color-art-sun-soft: #fde9b8;
+  --color-art-sun: #f2b53a;
+  --color-art-coral-soft: #fbdccf;
+  --color-art-coral: #e57d5c;
+  --color-art-sky-soft: #d8e9f8;
+  --color-art-sky: #4f93d2;
+  --color-art-shadow: rgb(29 74 54 / 0.12);
+  --color-grid: rgb(23 107 85 / 0.07);
+  --color-dot: rgb(31 39 35 / 0.13);
+  --shadow-card: 0 1px 2px rgb(31 39 35 / 0.04), 0 4px 16px -4px rgb(31 39 35 / 0.06);
+  --shadow-card-hover: 0 2px 4px rgb(31 39 35 / 0.04), 0 24px 48px -16px rgb(31 39 35 / 0.18);
+  --shadow-pop: 0 1px 2px rgb(31 39 35 / 0.06), 0 18px 48px -12px rgb(31 39 35 / 0.22);
+  --background: #faf9f6;
+  --foreground: #1f2723;
+  --card: #ffffff;
+  --card-foreground: #1f2723;
+  --popover: #ffffff;
+  --popover-foreground: #1f2723;
+  --primary: #1f2723;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f1ec;
+  --secondary-foreground: #1f2723;
+  --muted: #f3f1ec;
+  --muted-foreground: #65736b;
+  --accent: #f3f1ec;
+  --accent-foreground: #1f2723;
+  --border: #e6e3db;
+  --input: #e6e3db;
+  --ring: #176b55;
 }
 

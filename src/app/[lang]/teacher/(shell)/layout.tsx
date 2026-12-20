@@ -1,4 +1,6 @@
 import { previewAccount } from "@/components/account/preview-account";
+import { gradeLabel } from "@/content/education";
+import { gradeTopics } from "@/content/topics";
 import { TeacherShell } from "@/components/teacher/shell";
 import { SoonToaster } from "@/components/teacher/soon-toast";
 import type { SidebarGroup } from "@/components/teacher/sidebar";
@@ -99,6 +101,17 @@ function sidebarGroups(t: Dictionary, locale: Locale): SidebarGroup[] {
   ];
 }
 
+/** Names for the top bar's trail, keyed by the path under /teacher: "school/1" → "1-sinf". */
+function trailLabels(t: Dictionary, locale: Locale): Record<string, string> {
+  const labels: Record<string, string> = {};
+  for (const [g, chapters] of Object.entries(gradeTopics)) {
+    labels[`school/${g}`] = gradeLabel(t.school.grade, Number(g));
+    for (const lesson of (chapters ?? []).flatMap((c) => c.lessons))
+      if (lesson.slug) labels[`school/${g}/${lesson.slug}`] = (lesson.subtitle ?? lesson.title)[locale];
+  }
+  return labels;
+}
+
 /** Teacher area: its own frame (fixed sidebar + mini top bar), not the site header. */
 export default async function TeacherLayout({
   children,
@@ -107,6 +120,16 @@ export default async function TeacherLayout({
   return (
     <TeacherShell
       groups={sidebarGroups(t, locale)}
+      trail={{
+        base: routes.role(locale, "teacher"),
+        labels: trailLabels(t, locale),
+        pages: {
+          book: t.school.book,
+          video: t.school.video,
+          workbook: t.school.workbook,
+          games: t.play.title,
+        },
+      }}
       labels={{
         title: t.teacher.eyebrow,
         label: t.teacher.sidebar.label,
@@ -115,6 +138,7 @@ export default async function TeacherLayout({
         menu: t.nav.menu,
         closeMenu: t.nav.closeMenu,
         account: t.nav.account,
+        breadcrumb: t.nav.breadcrumb,
       }}
       theme={t.nav.theme}
       institute={t.site.institute}
