@@ -1,0 +1,418 @@
+{
+ "id": "st-17",
+ "part": "sat-words",
+ "set": 17,
+ "title": "The Many Ways Things Change",
+ "words": [
+  {
+   "id": "st-17-01",
+   "word": "Modified",
+   "meaning": "Changed a little without altering the whole.",
+   "example": "The engine was modified so subtly only a clock could tell.",
+   "form": "modified",
+   "antonyms": [],
+   "synonyms": [
+    "adjusted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-02",
+   "word": "Altered",
+   "meaning": "Changed in some way; made different.",
+   "example": "A single altered gene made the microbe dangerous.",
+   "form": "altered",
+   "antonyms": [],
+   "synonyms": [
+    "changed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-03",
+   "word": "Volatile",
+   "meaning": "Liable to change suddenly and without warning.",
+   "example": "The market was volatile throughout the election.",
+   "form": "volatile",
+   "antonyms": [],
+   "synonyms": [
+    "unstable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-17-04",
+   "word": "Vary",
+   "meaning": "To be different across cases; to change.",
+   "example": "Recovery times vary from patient to patient.",
+   "form": "vary",
+   "antonyms": [],
+   "synonyms": [
+    "differ"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-05",
+   "word": "Variability",
+   "meaning": "The tendency to change or differ.",
+   "example": "The crop’s variability is its insurance against disease.",
+   "form": "variability",
+   "antonyms": [],
+   "synonyms": [
+    "inconsistency"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-06",
+   "word": "Transformed",
+   "meaning": "Completely changed in form or nature.",
+   "example": "Cold storage transformed the whole map of farming.",
+   "form": "transformed",
+   "antonyms": [],
+   "synonyms": [
+    "converted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-07",
+   "word": "Switches",
+   "meaning": "Changes suddenly from one thing to another.",
+   "example": "The hospital switches to generators the moment power fails.",
+   "form": "switches",
+   "antonyms": [],
+   "synonyms": [
+    "shifts"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-08",
+   "word": "Immutable",
+   "meaning": "Unable to be changed.",
+   "example": "The speed of light is treated as immutable.",
+   "form": "immutable",
+   "antonyms": [],
+   "synonyms": [
+    "fixed"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-17-09",
+   "word": "Converted (by)",
+   "meaning": "Changed in belief or form; won over.",
+   "example": "Several doubters were converted by the trial results.",
+   "form": "converted",
+   "antonyms": [],
+   "synonyms": [
+    "persuaded"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-10",
+   "word": "Variable",
+   "meaning": "Likely to change; not fixed.",
+   "example": "Wind is a variable source of power.",
+   "form": "variable",
+   "antonyms": [],
+   "synonyms": [
+    "changeable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-11",
+   "word": "Unvarying",
+   "meaning": "Staying exactly the same; never changing.",
+   "example": "The cave’s unvarying cool made it a perfect cellar.",
+   "form": "unvarying",
+   "antonyms": [],
+   "synonyms": [
+    "constant"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-12",
+   "word": "Stubborn",
+   "meaning": "Refusing to change or move under pressure.",
+   "example": "The stain proved stubborn against every cleaner.",
+   "form": "stubborn",
+   "antonyms": [],
+   "synonyms": [
+    "obstinate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-13",
+   "word": "Sanitized",
+   "meaning": "Cleaned up to remove anything awkward.",
+   "example": "The official history had been thoroughly sanitized.",
+   "form": "sanitized",
+   "antonyms": [],
+   "synonyms": [
+    "cleaned up"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-14",
+   "word": "Obstinacy",
+   "meaning": "A stubborn refusal to change one’s mind.",
+   "example": "His obstinacy helped when it meant holding firm.",
+   "form": "obstinacy",
+   "antonyms": [],
+   "synonyms": [
+    "stubbornness"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-17-15",
+   "word": "Mutable",
+   "meaning": "Able or likely to change.",
+   "example": "Memory is more mutable than we like to believe.",
+   "form": "mutable",
+   "antonyms": [],
+   "synonyms": [
+    "changeable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-16",
+   "word": "Monetize",
+   "meaning": "To find a way to make money from something.",
+   "example": "The platform struggled to monetize its huge audience.",
+   "form": "monetize",
+   "antonyms": [],
+   "synonyms": [
+    "profit from"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-17",
+   "word": "Inertia",
+   "meaning": "A tendency to stay the same and resist change.",
+   "example": "Office inertia kept the failed plan running for years.",
+   "form": "inertia",
+   "antonyms": [],
+   "synonyms": [
+    "stagnation"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-17-18",
+   "word": "Embraced",
+   "meaning": "Willingly accepted something new.",
+   "example": "The industry that fought the rule later embraced it.",
+   "form": "embraced",
+   "antonyms": [],
+   "synonyms": [
+    "adopted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-19",
+   "word": "Amend",
+   "meaning": "To change or improve a law or document.",
+   "example": "It is easier to amend a law than to undo its habits.",
+   "form": "amend",
+   "antonyms": [],
+   "synonyms": [
+    "revise"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-20",
+   "word": "Alternatives to",
+   "meaning": "Other options that can be chosen instead.",
+   "example": "Researchers seek alternatives to the rare metals in batteries.",
+   "form": "alternatives to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-17-21",
+   "word": "Affecting",
+   "meaning": "Having an effect on or changing something.",
+   "example": "Warmer seas are already affecting which fish appear.",
+   "form": "affecting",
+   "antonyms": [],
+   "synonyms": [
+    "influencing"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-22",
+   "word": "Capitalizing",
+   "meaning": "Taking advantage of a chance for gain.",
+   "example": "Capitalizing on the confusion, the small firm signed deals.",
+   "form": "Capitalizing",
+   "antonyms": [],
+   "synonyms": [
+    "benefiting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-23",
+   "word": "Eliciting",
+   "meaning": "Drawing out a response or answer.",
+   "example": "Eliciting honest feedback is hard when people fear the boss.",
+   "form": "Eliciting",
+   "antonyms": [],
+   "synonyms": [
+    "prompting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-24",
+   "word": "Genuine",
+   "meaning": "Truly what it claims to be; sincere.",
+   "example": "A genuine antique shows details no copy thinks to fake.",
+   "form": "genuine",
+   "antonyms": [],
+   "synonyms": [
+    "real"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-17-25",
+   "word": "Possess",
+   "meaning": "To have or own something.",
+   "example": "Few materials possess both strength and lightness.",
+   "form": "possess",
+   "antonyms": [],
+   "synonyms": [
+    "hold"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Many Ways Things Change",
+  "subtitle": "Variation, transformation, and what resists it",
+  "paragraphs": [
+   "Everything changes, but not at the same rate or in the same way, and the words we use for change mark important differences. To say a thing was *modified* is to say it changed a little; to say it was *transformed* is to say it became something else entirely. Between those poles lies most of what happens in the world, and a careful thinker learns to tell a small change from a large one. Some things change constantly. A *volatile* situation is liable to shift rapidly and without warning, and anything described as *variable* or *mutable* carries within it the capacity to become different. The degree of this is its *variability*: how much, and how readily, it tends to *vary*. At the other extreme are things that do not change at all. Something *immutable* cannot be altered whatever happens to it, and an *unvarying* pattern holds its shape across time. Much confusion comes from treating the changeable as fixed, or the fixed as changeable.",
+   "Change rarely comes without resistance. Even where it is needed, a force holds things as they are, a kind of *inertia* that keeps a person, an institution, or a habit on its existing track simply because changing course takes effort. In people this often hardens into *obstinacy*, a stubborn refusal to change one’s mind, and the *stubborn* resistance of those invested in the old way is one of the main reasons good changes are slow.",
+   "The opposite disposition, embracing change too readily, has its own dangers. Not every change is improvement; to *amend* something assumes the new version is better, and sometimes it is not. A person who has *embraced* every new idea that came along may end with no settled position at all, a string of *switches* from one enthusiasm to the next that leave nothing built.",
+   "The wise stance lies between these. Some things should be *altered* the moment a better way appears; others should be defended precisely because they have lasted. The skill is to know which is which, to see clearly what a proposed change would actually be *affecting*, and to neither cling to the old out of mere inertia nor chase the new out of mere restlessness. Change is neither good nor bad in itself; it is the direction of the change, and what it costs to make it, that decide."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The exchange rate was ___, swinging on every piece of news.",
+   "options": [
+    "stubborn",
+    "unvarying",
+    "immutable",
+    "volatile"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Keeping the failed plan alive was a perfect example of ___.",
+   "options": [
+    "inertia",
+    "variability",
+    "monetize",
+    "obstinacy"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The official account was so ___ that survivors hardly knew it.",
+   "options": [
+    "monetized",
+    "sanitized",
+    "embraced",
+    "transformed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The speed of light is treated as ___, a fixed point for all physics.",
+   "options": [
+    "variable",
+    "mutable",
+    "immutable",
+    "stubborn"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Language proves ___, reshaped constantly by the people using it.",
+   "options": [
+    "genuine",
+    "unvarying",
+    "immutable",
+    "mutable"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "A quick test confirmed the piece was ___, not faked.",
+   "options": [
+    "volatile",
+    "sanitized",
+    "genuine",
+    "immutable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The rule the industry once fought was later ___ by all.",
+   "options": [
+    "monetized",
+    "embraced",
+    "altered",
+    "modified"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Containers ___ global trade, cutting loading from days to hours.",
+   "options": [
+    "transformed",
+    "switched",
+    "varied",
+    "monetized"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "It would be faster to ___ the policy than to repeal it entirely.",
+   "options": [
+    "monetize",
+    "amend",
+    "vary",
+    "possess"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Solar power is inherently ___, dependent on light and cloud.",
+   "options": [
+    "variable",
+    "unvarying",
+    "stubborn",
+    "immutable"
+   ],
+   "answer": 0
+  }
+ ]
+}

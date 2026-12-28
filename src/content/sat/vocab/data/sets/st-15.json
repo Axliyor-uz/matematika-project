@@ -1,0 +1,417 @@
+{
+ "id": "st-15",
+ "part": "sat-words",
+ "set": 15,
+ "title": "Maqom: Keeping Old Music Alive",
+ "words": [
+  {
+   "id": "st-15-01",
+   "word": "Refined",
+   "meaning": "Improved to be more exact or polished.",
+   "example": "Her later, more refined work gained precision.",
+   "form": "refined",
+   "antonyms": [],
+   "synonyms": [
+    "polished"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-02",
+   "word": "Recant",
+   "meaning": "To publicly take back a belief you held.",
+   "example": "Under pressure, the scholar agreed to recant his findings.",
+   "form": "recant",
+   "antonyms": [],
+   "synonyms": [
+    "retract"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-15-03",
+   "word": "Interrupting",
+   "meaning": "Breaking into something and stopping it for a time.",
+   "example": "A power cut, interrupting the test, set the work back weeks.",
+   "form": "interrupting",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-15-04",
+   "word": "Dogmatic",
+   "meaning": "Stating opinions as fact and refusing other views.",
+   "example": "A dogmatic approach insists on one answer too soon.",
+   "form": "dogmatic",
+   "antonyms": [],
+   "synonyms": [
+    "rigid"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-15-05",
+   "word": "Craftsmanship",
+   "meaning": "The skill and care shown in making something.",
+   "example": "The bridge was admired for its fine craftsmanship.",
+   "form": "craftsmanship",
+   "antonyms": [],
+   "synonyms": [
+    "skill"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-06",
+   "word": "Ceremoniously",
+   "meaning": "With great formality and ritual.",
+   "example": "The deal was signed ceremoniously before the cameras.",
+   "form": "ceremoniously",
+   "antonyms": [],
+   "synonyms": [
+    "formally"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-07",
+   "word": "Captivate",
+   "meaning": "To hold someone’s full attention; to charm.",
+   "example": "The opening scene captivated the whole audience.",
+   "form": "captivated",
+   "antonyms": [],
+   "synonyms": [
+    "fascinate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-08",
+   "word": "Behold",
+   "meaning": "To see or look at something, often something grand.",
+   "example": "They climbed for days to behold the great valley.",
+   "form": "behold",
+   "antonyms": [],
+   "synonyms": [
+    "observe"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-09",
+   "word": "Circumspection",
+   "meaning": "Careful thought about results before acting.",
+   "example": "Her circumspection saved the project more than once.",
+   "form": "circumspection",
+   "antonyms": [],
+   "synonyms": [
+    "caution"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-15-10",
+   "word": "Correct",
+   "meaning": "To make something right or free of error.",
+   "example": "One skilled worker corrected the fault in an hour.",
+   "form": "corrected",
+   "antonyms": [],
+   "synonyms": [
+    "fix"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-11",
+   "word": "Concentrate",
+   "meaning": "To give all your attention to one thing.",
+   "example": "She found it hard to concentrate in the noisy room.",
+   "form": "concentrate",
+   "antonyms": [],
+   "synonyms": [
+    "focus"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-12",
+   "word": "Terminate",
+   "meaning": "To bring something to an end.",
+   "example": "Either side could terminate the deal on short notice.",
+   "form": "terminate",
+   "antonyms": [],
+   "synonyms": [
+    "end"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-13",
+   "word": "Summarized",
+   "meaning": "Gave the main points briefly.",
+   "example": "The judge summarized a month of evidence in ten minutes.",
+   "form": "summarized",
+   "antonyms": [],
+   "synonyms": [
+    "outlined"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-14",
+   "word": "Expediency",
+   "meaning": "Choosing what is easy over what is right.",
+   "example": "The shortcut was pure expediency and failed within a year.",
+   "form": "expediency",
+   "antonyms": [],
+   "synonyms": [
+    "convenience"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-15-15",
+   "word": "Distract",
+   "meaning": "To draw attention away from something.",
+   "example": "Magicians distract the eye with big gestures.",
+   "form": "distract",
+   "antonyms": [],
+   "synonyms": [
+    "divert"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-16",
+   "word": "Well-behaved",
+   "meaning": "Acting properly within expected rules.",
+   "example": "The model assumes well-behaved markets that rarely exist.",
+   "form": "well-behaved",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-15-17",
+   "word": "Considerable",
+   "meaning": "Notably large in size or importance.",
+   "example": "Closing the gap would need considerable investment.",
+   "form": "considerable",
+   "antonyms": [],
+   "synonyms": [
+    "significant"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-18",
+   "word": "Capable",
+   "meaning": "Having the skill or power needed to do something.",
+   "example": "The small probe proved capable of far more than expected.",
+   "form": "capable",
+   "antonyms": [],
+   "synonyms": [
+    "able"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-19",
+   "word": "Solitary",
+   "meaning": "Done alone; without others.",
+   "example": "Writing is a solitary craft.",
+   "form": "solitary",
+   "antonyms": [],
+   "synonyms": [
+    "lone"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-20",
+   "word": "Considerate",
+   "meaning": "Thoughtful about the needs of others.",
+   "example": "A considerate manager thinks about the timing of bad news.",
+   "form": "considerate",
+   "antonyms": [],
+   "synonyms": [
+    "thoughtful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-21",
+   "word": "Coincidental",
+   "meaning": "Happening together by chance, with no link.",
+   "example": "The two discoveries were coincidental, made days apart.",
+   "form": "coincidental",
+   "antonyms": [],
+   "synonyms": [
+    "accidental"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-22",
+   "word": "Installing",
+   "meaning": "Setting up equipment so it is ready to use.",
+   "example": "Installing the software took an afternoon.",
+   "form": "Installing",
+   "antonyms": [],
+   "synonyms": [
+    "fitting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-23",
+   "word": "Acquire",
+   "meaning": "To come to have something through effort.",
+   "example": "Languages are easiest to acquire early in life.",
+   "form": "acquire",
+   "antonyms": [],
+   "synonyms": [
+    "gain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-15-24",
+   "word": "Facetious",
+   "meaning": "Treating a serious subject with silly humour.",
+   "example": "His facetious remark landed badly in the quiet room.",
+   "form": "facetious",
+   "antonyms": [],
+   "synonyms": [
+    "flippant"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-15-25",
+   "word": "Steward",
+   "meaning": "A person who looks after something for others.",
+   "example": "A good steward protects what others will need later.",
+   "form": "steward",
+   "antonyms": [],
+   "synonyms": [
+    "caretaker"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Maqom: Keeping Old Music Alive",
+  "subtitle": "Care, craft, and what it takes to preserve a tradition",
+  "paragraphs": [
+   "Some kinds of knowledge cannot be written down. A recipe can be put on paper, but the feel of the dough in the hand cannot; a melody can be notated, but the exact way a master bends a note, the weight and timing that make it alive, escapes the page. Shashmaqom, the classical music of Bukhara, is knowledge of this second kind, and the way it has survived says something about how the most *refined* traditions are kept alive.",
+   "Shashmaqom is old and intricate, a cycle of six large suites built from melody and poetry, developed over centuries in the courts and cities of the region. To perform it well demands enormous *craftsmanship*: years of training in voice, in instrument, and in the subtle rules that hold each suite together. It is music made to *captivate* a listener slowly, unfolding across a long performance rather than in a quick song, and at its height it was played *ceremoniously* for audiences who knew it well enough to follow every turn.",
+   "Because so much of the art lives in detail that cannot be written, it has always passed directly from master to student. A young musician would attend a master for years, not only to learn the notes but to *behold* how they were truly played, absorbing through long exposure what no notation could hold. The tradition survived because each generation produced people *capable* of carrying it and willing to act as its *steward*, keeping it whole long enough to hand it on.",
+   "That chain came close to breaking. In the upheavals of the twentieth century, court patronage vanished and ways of life changed, and for a time it seemed the music might be lost, kept alive by only a handful of aging masters. Saving it took *considerable* effort: recording the old performers while they lived, training new students, and finding the art a place in concert halls and conservatories where the young could still *acquire* it.",
+   "Today Shashmaqom is recognised as a treasure not only of Uzbekistan but of the world, and it is performed and taught again. Yet its survival is not guaranteed by that recognition alone. A living tradition is not a thing kept in a museum; it stays alive only as long as people learn to perform it and choose to. The music of Bukhara has lasted because, in every generation, someone took on the slow work of mastering it and passing it forward, and it will last only as long as someone still does."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The opening scene was built to ___ the audience from the first second.",
+   "options": [
+    "distract",
+    "captivate",
+    "concentrate",
+    "summarize"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Her ___ — thinking through results before acting — saved the project.",
+   "options": [
+    "circumspection",
+    "craftsmanship",
+    "steward",
+    "expediency"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Under pressure, the scientist agreed to ___ his findings.",
+   "options": [
+    "correct",
+    "recant",
+    "acquire",
+    "terminate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A ___ approach insists on one answer before the evidence is in.",
+   "options": [
+    "capable",
+    "solitary",
+    "refined",
+    "dogmatic"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The choice was made for ___ — faster and cheaper — and soon failed.",
+   "options": [
+    "steward",
+    "circumspection",
+    "expediency",
+    "craftsmanship"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The gap between what was promised and delivered was ___.",
+   "options": [
+    "considerable",
+    "capable",
+    "coincidental",
+    "solitary"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A false alarm was timed to ___ staff while the back room was entered.",
+   "options": [
+    "concentrate",
+    "distract",
+    "terminate",
+    "acquire"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The bridge was admired for its fine ___, every surface finished with care.",
+   "options": [
+    "expediency",
+    "circumspection",
+    "steward",
+    "craftsmanship"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His ___ remark showed he was not taking the meeting seriously.",
+   "options": [
+    "refined",
+    "capable",
+    "facetious",
+    "solitary"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Either party could ___ the deal on thirty days’ notice.",
+   "options": [
+    "terminate",
+    "correct",
+    "acquire",
+    "concentrate"
+   ],
+   "answer": 0
+  }
+ ]
+}

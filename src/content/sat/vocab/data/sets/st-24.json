@@ -1,0 +1,411 @@
+{
+ "id": "st-24",
+ "part": "sat-words",
+ "set": 24,
+ "title": "Cities in the Sand",
+ "words": [
+  {
+   "id": "st-24-01",
+   "word": "Persists",
+   "meaning": "Keeps existing or happening.",
+   "example": "The custom persists in a few villages.",
+   "form": "persists",
+   "antonyms": [],
+   "synonyms": [
+    "endures"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-02",
+   "word": "Sustainable",
+   "meaning": "Able to keep going over a long time.",
+   "example": "They found a sustainable way to farm the dry land.",
+   "form": "sustainable",
+   "antonyms": [],
+   "synonyms": [
+    "lasting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-03",
+   "word": "Scarcely",
+   "meaning": "Hardly; almost not at all.",
+   "example": "There was scarcely enough water to drink.",
+   "form": "scarcely",
+   "antonyms": [],
+   "synonyms": [
+    "barely"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-04",
+   "word": "Resilient",
+   "meaning": "Able to recover quickly from hardship.",
+   "example": "The resilient town was rebuilt after every flood.",
+   "form": "resilient",
+   "antonyms": [],
+   "synonyms": [
+    "tough"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-24-05",
+   "word": "Persistent",
+   "meaning": "Keeping on firmly despite difficulty.",
+   "example": "Her persistent effort finally paid off.",
+   "form": "persistent",
+   "antonyms": [],
+   "synonyms": [
+    "determined"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-06",
+   "word": "Fragile",
+   "meaning": "Easily broken or harmed.",
+   "example": "Life at the desert’s edge is always fragile.",
+   "form": "fragile",
+   "antonyms": [],
+   "synonyms": [
+    "delicate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-07",
+   "word": "Delicate",
+   "meaning": "Easily damaged; needing care.",
+   "example": "The balance of water here is delicate.",
+   "form": "delicate",
+   "antonyms": [],
+   "synonyms": [
+    "fragile"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-08",
+   "word": "Coarse",
+   "meaning": "Rough in texture; not fine.",
+   "example": "The desert sand was dry and coarse.",
+   "form": "coarse",
+   "antonyms": [],
+   "synonyms": [
+    "rough"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-09",
+   "word": "Attrition",
+   "meaning": "A slow wearing down over time.",
+   "example": "The town fell to the slow attrition of the sand.",
+   "form": "attrition",
+   "antonyms": [],
+   "synonyms": [
+    "wearing down"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-24-10",
+   "word": "Adaptability",
+   "meaning": "The ability to change to fit new conditions.",
+   "example": "Their adaptability let them survive a hard place.",
+   "form": "adaptability",
+   "antonyms": [],
+   "synonyms": [
+    "flexibility"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-11",
+   "word": "Complementary",
+   "meaning": "Fitting together so each completes the other.",
+   "example": "The two skills were complementary, not in conflict.",
+   "form": "complementary",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-24-12",
+   "word": "Continuum",
+   "meaning": "A smooth range with no sharp dividing lines.",
+   "example": "Warm and cold sit on a single continuum.",
+   "form": "continuum",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-24-13",
+   "word": "Detect",
+   "meaning": "To notice or find something hidden.",
+   "example": "The test can detect the disease very early.",
+   "form": "detect",
+   "antonyms": [],
+   "synonyms": [
+    "spot"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-14",
+   "word": "Disingenuous",
+   "meaning": "Not sincere; pretending to know less than one does.",
+   "example": "His disingenuous question was meant to trap her.",
+   "form": "disingenuous",
+   "antonyms": [],
+   "synonyms": [
+    "insincere"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-24-15",
+   "word": "Disruption",
+   "meaning": "A break that stops the normal flow.",
+   "example": "Any disruption to the river threatened the town.",
+   "form": "disruption",
+   "antonyms": [],
+   "synonyms": [
+    "interruption"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-16",
+   "word": "Diversion",
+   "meaning": "The act of turning something aside; or a thing that takes your attention away.",
+   "example": "The diversion of the river dried the fields below.",
+   "form": "diversion",
+   "antonyms": [],
+   "synonyms": [
+    "rerouting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-17",
+   "word": "Extend",
+   "meaning": "To stretch out over distance or time.",
+   "example": "The rivers extend far across the desert.",
+   "form": "extend",
+   "antonyms": [],
+   "synonyms": [
+    "stretch"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-18",
+   "word": "Interplay",
+   "meaning": "The way two things act on each other.",
+   "example": "The interplay of heat and wind shapes the dunes.",
+   "form": "interplay",
+   "antonyms": [],
+   "synonyms": [
+    "interaction"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-19",
+   "word": "Laugh",
+   "meaning": "To show amusement with the voice.",
+   "example": "The joke made the whole class laugh.",
+   "form": "laugh",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-24-20",
+   "word": "Preliminary",
+   "meaning": "Coming before the main part.",
+   "example": "The preliminary tests looked promising.",
+   "form": "preliminary",
+   "antonyms": [],
+   "synonyms": [
+    "introductory"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-21",
+   "word": "Preoccupied",
+   "meaning": "Deep in thought; absorbed by something.",
+   "example": "She was too preoccupied to hear the question.",
+   "form": "preoccupied",
+   "antonyms": [],
+   "synonyms": [
+    "absorbed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-22",
+   "word": "Promote",
+   "meaning": "To help something grow or move forward.",
+   "example": "The plan was meant to promote local trade.",
+   "form": "promote",
+   "antonyms": [],
+   "synonyms": [
+    "advance"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-24-23",
+   "word": "Subsume",
+   "meaning": "To take in as part of something larger.",
+   "example": "The small firm was subsumed into the big one.",
+   "form": "subsumed",
+   "antonyms": [],
+   "synonyms": [
+    "absorb"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-24-24",
+   "word": "Unavailable",
+   "meaning": "Not able to be obtained or used.",
+   "example": "The records were unavailable for years.",
+   "form": "unavailable",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-24-25",
+   "word": "Unknown",
+   "meaning": "Not known or discovered.",
+   "example": "The cause of the fire is still unknown.",
+   "form": "unknown",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Cities in the Sand",
+  "subtitle": "Why deserts form, and how oasis cities lived at their edge",
+  "paragraphs": [
+   "Roughly half of Uzbekistan is desert. The Kyzylkum stretches across the centre of the country, dry and *coarse*, with *scarcely* enough rain to keep anything alive. And yet some of the oldest and greatest cities on earth grew up at its edge. To see how, you have to understand what a desert is, and what it takes to live in one.",
+   "A desert is not simply a hot place. It is a dry one, and dryness has several causes: air that sinks instead of rising, land too far inland for ocean moisture to reach, mountains that catch the rain on their near side. Central Asia sits deep inside the largest landmass on earth, ringed by mountains, so very little wet air ever arrives. The result is a vast dry interior where life *persists* only where there is water.",
+   "That water comes from the mountains, stored as snow and released slowly into rivers that *extend* across the desert. Where a river runs, a narrow ribbon of life follows. The great cities of the region, Bukhara, Samarkand, and Khiva, all grew at these watered points. They were not lucky accidents. They survived through a remarkable *adaptability*, guiding every channel and counting every drop, building a way of life that stayed *sustainable* across centuries in a place that should not have supported a single town.",
+   "But life at the desert’s edge is always *fragile*. The margin between enough water and too little is thin and *delicate*, and any *disruption* to the flow, whether a drought, a *diversion* of the river, or a season of war, could threaten everything. The history of the region is partly a history of *attrition*, of oases slowly worn down when their water failed and their canals filled with sand until the town was gone.",
+   "What is striking is how *resilient* these cities proved in spite of that fragility. The same places were ruined and rebuilt many times, and the will to live here stayed *persistent* through every disaster. Samarkand still stands today where the Zarafshan river made it possible long ago, and the desert that begins not far beyond its edge is a quiet reminder of how much skill it took, and still takes, to build something lasting on so little water."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The old custom ___ in a few remote villages even now.",
+   "options": [
+    "extends",
+    "detects",
+    "promotes",
+    "persists"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "They built a ___ way of farming that the dry land could support.",
+   "options": [
+    "coarse",
+    "fragile",
+    "sustainable",
+    "preliminary"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "There was ___ enough water to drink, let alone to farm.",
+   "options": [
+    "scarcely",
+    "persistently",
+    "complementary",
+    "disingenuous"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ town was rebuilt after each flood without complaint.",
+   "options": [
+    "preliminary",
+    "fragile",
+    "coarse",
+    "resilient"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Life at the desert’s edge is ___, easily lost to one dry year.",
+   "options": [
+    "complementary",
+    "resilient",
+    "fragile",
+    "sustainable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The slow ___ of the sand wore the oasis down over centuries.",
+   "options": [
+    "adaptability",
+    "attrition",
+    "interplay",
+    "diversion"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His ___ question was meant to trap her, not to learn.",
+   "options": [
+    "disingenuous",
+    "preliminary",
+    "complementary",
+    "resilient"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Any ___ to the river’s flow threatened the whole town.",
+   "options": [
+    "interplay",
+    "disruption",
+    "continuum",
+    "adaptability"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She was too ___ with her own worries to hear him.",
+   "options": [
+    "preoccupied",
+    "complementary",
+    "sustainable",
+    "coarse"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The cause of the failure is still ___ after all these years.",
+   "options": [
+    "resilient",
+    "unknown",
+    "sustainable",
+    "preliminary"
+   ],
+   "answer": 1
+  }
+ ]
+}

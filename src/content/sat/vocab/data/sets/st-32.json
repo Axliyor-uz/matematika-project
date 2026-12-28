@@ -1,0 +1,410 @@
+{
+ "id": "st-32",
+ "part": "sat-words",
+ "set": 32,
+ "title": "Falling Out and Making Up",
+ "words": [
+  {
+   "id": "st-32-01",
+   "word": "Resolved",
+   "meaning": "Settled or found an answer to.",
+   "example": "The two sides finally resolved their dispute.",
+   "form": "resolved",
+   "antonyms": [],
+   "synonyms": [
+    "settled"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-02",
+   "word": "Appeasement",
+   "meaning": "Giving a hostile side what it wants to keep peace.",
+   "example": "The policy of appeasement only invited more demands.",
+   "form": "appeasement",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-32-03",
+   "word": "Antagonist",
+   "meaning": "A person who opposes another.",
+   "example": "He became the hero’s main antagonist.",
+   "form": "antagonist",
+   "antonyms": [],
+   "synonyms": [
+    "opponent"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-32-04",
+   "word": "Resisted",
+   "meaning": "Opposed or refused to accept.",
+   "example": "The town resisted the new rule for years.",
+   "form": "resisted",
+   "antonyms": [],
+   "synonyms": [
+    "opposed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-05",
+   "word": "Rectify",
+   "meaning": "To put right or correct.",
+   "example": "They worked to rectify the mistake at once.",
+   "form": "rectify",
+   "antonyms": [],
+   "synonyms": [
+    "correct"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-32-06",
+   "word": "Neutral",
+   "meaning": "Not taking sides.",
+   "example": "A neutral judge heard both sides.",
+   "form": "neutral",
+   "antonyms": [],
+   "synonyms": [
+    "impartial"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-07",
+   "word": "Entanglement",
+   "meaning": "A complicated, hard-to-escape situation.",
+   "example": "The feud grew into a bitter entanglement.",
+   "form": "entanglement",
+   "antonyms": [],
+   "synonyms": [
+    "tangle"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-08",
+   "word": "Discrepant",
+   "meaning": "Not matching; in conflict.",
+   "example": "Their discrepant accounts confused the court.",
+   "form": "discrepant",
+   "antonyms": [],
+   "synonyms": [
+    "conflicting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-09",
+   "word": "Counteract",
+   "meaning": "To act against and cancel an effect.",
+   "example": "New rules were brought in to counteract the harm.",
+   "form": "counteract",
+   "antonyms": [],
+   "synonyms": [
+    "offset"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-10",
+   "word": "Justifiable",
+   "meaning": "Able to be shown as right or fair.",
+   "example": "His anger was justifiable given the insult.",
+   "form": "justifiable",
+   "antonyms": [],
+   "synonyms": [
+    "defensible"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-11",
+   "word": "Mistook",
+   "meaning": "Wrongly understood or identified.",
+   "example": "She mistook his silence for anger.",
+   "form": "mistook",
+   "antonyms": [],
+   "synonyms": [
+    "misread"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-12",
+   "word": "Overheard",
+   "meaning": "Heard by chance a talk not meant for you.",
+   "example": "He overheard them planning the surprise.",
+   "form": "overheard",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-32-13",
+   "word": "Relaxes",
+   "meaning": "Becomes less tense or strict.",
+   "example": "The rule relaxes a little in summer.",
+   "form": "relaxes",
+   "antonyms": [],
+   "synonyms": [
+    "eases"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-14",
+   "word": "Suspects",
+   "meaning": "Believes something is likely, often bad.",
+   "example": "The doctor suspects a mild infection.",
+   "form": "suspects",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-32-15",
+   "word": "Abiding",
+   "meaning": "Lasting a long time.",
+   "example": "She had an abiding love of music.",
+   "form": "abiding",
+   "antonyms": [],
+   "synonyms": [
+    "lasting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-16",
+   "word": "Aesthetic",
+   "meaning": "Concerned with beauty.",
+   "example": "The design had a clean aesthetic appeal.",
+   "form": "aesthetic",
+   "antonyms": [],
+   "synonyms": [
+    "artistic"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-17",
+   "word": "Arrives",
+   "meaning": "Reaches a place.",
+   "example": "The train arrives at noon.",
+   "form": "arrives",
+   "antonyms": [],
+   "synonyms": [
+    "reaches"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-18",
+   "word": "Assurances",
+   "meaning": "Promises meant to give confidence.",
+   "example": "He gave firm assurances that it would be fixed.",
+   "form": "assurances",
+   "antonyms": [],
+   "synonyms": [
+    "promises"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-19",
+   "word": "Complicate",
+   "meaning": "To make more difficult.",
+   "example": "Extra rules only complicate the task.",
+   "form": "complicate",
+   "antonyms": [],
+   "synonyms": [
+    "muddle"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-20",
+   "word": "Concentrated among",
+   "meaning": "Gathered within a particular group.",
+   "example": "Wealth was concentrated among a few families.",
+   "form": "concentrated among",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-32-21",
+   "word": "Conclusive",
+   "meaning": "Settling a question for certain.",
+   "example": "The test gave a conclusive result.",
+   "form": "conclusive",
+   "antonyms": [],
+   "synonyms": [
+    "decisive"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-22",
+   "word": "Delete",
+   "meaning": "To remove or wipe out.",
+   "example": "Please delete the old file.",
+   "form": "delete",
+   "antonyms": [],
+   "synonyms": [
+    "erase"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-23",
+   "word": "Desired",
+   "meaning": "Wanted or wished for.",
+   "example": "The plan brought the desired result.",
+   "form": "desired",
+   "antonyms": [],
+   "synonyms": [
+    "wanted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-24",
+   "word": "Distinguished",
+   "meaning": "Notably excellent; standing out.",
+   "example": "A distinguished scholar gave the talk.",
+   "form": "distinguished",
+   "antonyms": [],
+   "synonyms": [
+    "eminent"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-32-25",
+   "word": "Excising",
+   "meaning": "Cutting out or removing.",
+   "example": "Excising the weak chapter made the book stronger.",
+   "form": "Excising",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Falling Out and Making Up",
+  "subtitle": "How disputes begin from little, and what it takes to repair them",
+  "paragraphs": [
+   "Conflict between people is as natural as cooperation, and just as important to understand. Friends fall out, allies turn into rivals, and nations that traded yesterday fight today. What matters is less that conflicts arise, which they always will, than how they begin and how, sometimes, they are repaired. Many conflicts start from less than they seem. Two people whose accounts are *discrepant*, who remember the same event differently, can build a lasting quarrel on what was at first a simple misunderstanding. One *mistook* the other’s meaning, took offence, and the offence hardened before anyone thought to check it. A great many feuds rest on a foundation that, examined early, would have dissolved, but by the time anyone looks the *entanglement* has grown too complex to unpick easily.",
+   "Once a conflict is established, each side becomes the other’s *antagonist*, and the natural response is to *resisted*, to push back against whatever the other does, and to *counteract* their moves with one’s own. This can go on for a long time, each action provoking a reaction, neither side able to stop without seeming to lose. Sometimes a third party who stays *neutral*, taking no side, is the only one who can see a way out.",
+   "Repair is harder than rupture, and it takes real skill. To *resolved* a conflict is to settle it in a way both sides can accept, which usually means each giving something up. To *rectify* a wrong is to put right what caused the break, and where trust has been damaged, *assurances* are needed, credible promises that the harm will not be repeated. None of this works if one side simply demands surrender; lasting peace is made between parties, not imposed on one by the other.",
+   "There is a difficult balance here. *Appeasement*, giving a hostile party what it wants in the hope it will be satisfied, sometimes buys peace and sometimes only invites more demands, and telling the two cases apart is one of the hardest judgements in politics and in life. The art of making up is not the art of always yielding, nor of never yielding, but of knowing which conflicts are worth ending at a cost and which are not. A quarrel resolved wisely leaves both sides able to live together; one ended badly only plants the next."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "After years of quarrel, the two sides finally ___ their dispute.",
+   "options": [
+    "resolved",
+    "resisted",
+    "mistook",
+    "complicated"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The policy of ___ only invited the bully to demand more.",
+   "options": [
+    "assurance",
+    "appeasement",
+    "entanglement",
+    "aesthetic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "They moved quickly to ___ the mistake before it spread.",
+   "options": [
+    "rectify",
+    "resist",
+    "mistake",
+    "complicate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A ___ judge, taking no side, heard both stories.",
+   "options": [
+    "abiding",
+    "distinguished",
+    "discrepant",
+    "neutral"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Their ___ accounts of the night confused the whole court.",
+   "options": [
+    "neutral",
+    "discrepant",
+    "abiding",
+    "conclusive"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His anger was ___ given how rudely he had been treated.",
+   "options": [
+    "discrepant",
+    "abiding",
+    "justifiable",
+    "neutral"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "She ___ his quiet mood for anger, when he was only tired.",
+   "options": [
+    "resolved",
+    "resisted",
+    "rectified",
+    "mistook"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "He gave firm ___ that the fault would soon be fixed.",
+   "options": [
+    "antagonists",
+    "aesthetics",
+    "assurances",
+    "entanglements"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The test gave a ___ result that settled the question.",
+   "options": [
+    "neutral",
+    "conclusive",
+    "abiding",
+    "discrepant"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Cutting out the weak chapter, or ___ it, made the book stronger.",
+   "options": [
+    "excising",
+    "complicating",
+    "resolving",
+    "resisting"
+   ],
+   "answer": 0
+  }
+ ]
+}

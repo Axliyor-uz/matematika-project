@@ -1,0 +1,412 @@
+{
+ "id": "st-10",
+ "part": "sat-words",
+ "set": 10,
+ "title": "Respect and Ridicule",
+ "words": [
+  {
+   "id": "st-10-01",
+   "word": "Venerate",
+   "meaning": "To feel and show deep respect for someone.",
+   "example": "The village venerated its oldest and most respected members.",
+   "form": "venerated",
+   "antonyms": [],
+   "synonyms": [
+    "revere"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-10-02",
+   "word": "Sarcastic",
+   "meaning": "Saying the opposite of what you mean, to mock.",
+   "example": "Her sarcastic praise made clear she did not mean it.",
+   "form": "sarcastic",
+   "antonyms": [],
+   "synonyms": [
+    "mocking"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-03",
+   "word": "Mock",
+   "meaning": "To make fun of someone in a mean way.",
+   "example": "His classmates used to mock his accent.",
+   "form": "mock",
+   "antonyms": [],
+   "synonyms": [
+    "ridicule"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-04",
+   "word": "Venerable",
+   "meaning": "Deserving great respect through age or long service.",
+   "example": "The venerable teacher had shaped the whole field.",
+   "form": "venerable",
+   "antonyms": [],
+   "synonyms": [
+    "respected"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-05",
+   "word": "Honor",
+   "meaning": "To show great respect for someone or something.",
+   "example": "The city built a memorial to honor the lost.",
+   "form": "honor",
+   "antonyms": [],
+   "synonyms": [
+    "respect"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-06",
+   "word": "Haughty",
+   "meaning": "Acting as though you are better than others.",
+   "example": "Her haughty manner put off even her supporters.",
+   "form": "haughty",
+   "antonyms": [],
+   "synonyms": [
+    "arrogant"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-10-07",
+   "word": "Esteem",
+   "meaning": "Respect and admiration for someone.",
+   "example": "She was held in high esteem by her colleagues.",
+   "form": "esteem",
+   "antonyms": [],
+   "synonyms": [
+    "admiration"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-08",
+   "word": "Respectable",
+   "meaning": "Seen as decent and proper by others.",
+   "example": "He built a respectable business over thirty years.",
+   "form": "respectable",
+   "antonyms": [],
+   "synonyms": [
+    "decent"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-09",
+   "word": "Irrespective of",
+   "meaning": "Without being affected by; regardless of.",
+   "example": "The prize is given on merit irrespective of age.",
+   "form": "irrespective of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-10-10",
+   "word": "Dignify",
+   "meaning": "To treat something as worthy of serious attention.",
+   "example": "She refused to dignify the rumour with a reply.",
+   "form": "dignify",
+   "antonyms": [],
+   "synonyms": [
+    "honour"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-11",
+   "word": "Bestowed on",
+   "meaning": "Given to someone as an honour or gift.",
+   "example": "The medal was bestowed on the quiet, long-serving nurse.",
+   "form": "bestowed on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-10-12",
+   "word": "Relocation",
+   "meaning": "The act of moving to a new place.",
+   "example": "The factory’s relocation cost the town many jobs.",
+   "form": "relocation",
+   "antonyms": [],
+   "synonyms": [
+    "move"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-13",
+   "word": "Unwarranted",
+   "meaning": "Not justified; without good reason.",
+   "example": "His anger was unwarranted given how small the error was.",
+   "form": "unwarranted",
+   "antonyms": [],
+   "synonyms": [
+    "unjustified"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-14",
+   "word": "Feasible",
+   "meaning": "Possible and likely to work.",
+   "example": "The plan was feasible but far too costly.",
+   "form": "feasible",
+   "antonyms": [],
+   "synonyms": [
+    "workable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-15",
+   "word": "Accumulate",
+   "meaning": "To gather more and more over time.",
+   "example": "Small errors can accumulate into a big problem.",
+   "form": "accumulate",
+   "antonyms": [],
+   "synonyms": [
+    "build up"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-16",
+   "word": "Ambidextrous",
+   "meaning": "Able to use both hands equally well.",
+   "example": "An ambidextrous player can shoot with either hand.",
+   "form": "ambidextrous",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-10-17",
+   "word": "Colloquialism",
+   "meaning": "An informal word used in everyday speech.",
+   "example": "The translation could not find a local colloquialism to match.",
+   "form": "colloquialism",
+   "antonyms": [],
+   "synonyms": [
+    "slang"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-18",
+   "word": "Ambivalent",
+   "meaning": "Having mixed feelings about something.",
+   "example": "She was ambivalent about the promotion.",
+   "form": "ambivalent",
+   "antonyms": [],
+   "synonyms": [
+    "torn"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-10-19",
+   "word": "Exaggerate",
+   "meaning": "To make something seem bigger or worse than it is.",
+   "example": "He tends to exaggerate his part in the project.",
+   "form": "exaggerate",
+   "antonyms": [],
+   "synonyms": [
+    "overstate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-20",
+   "word": "Evident",
+   "meaning": "Clear and easy to see.",
+   "example": "It was evident that neither side would give way.",
+   "form": "evident",
+   "antonyms": [],
+   "synonyms": [
+    "obvious"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-21",
+   "word": "Consequences",
+   "meaning": "The results that follow from an action.",
+   "example": "The policy had consequences no one had expected.",
+   "form": "consequences",
+   "antonyms": [],
+   "synonyms": [
+    "results"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-22",
+   "word": "Heretofore",
+   "meaning": "Until now; up to this point.",
+   "example": "The method was heretofore known only to a few experts.",
+   "form": "heretofore",
+   "antonyms": [],
+   "synonyms": [
+    "previously"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-10-23",
+   "word": "Applicable to",
+   "meaning": "Relevant and right for a particular case.",
+   "example": "The same rule is applicable to any small charity.",
+   "form": "applicable to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-10-24",
+   "word": "Breadth of",
+   "meaning": "The wide range of something.",
+   "example": "They were struck by the breadth of her experience.",
+   "form": "breadth of",
+   "antonyms": [],
+   "synonyms": [
+    "range"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-10-25",
+   "word": "Capitalize (on)",
+   "meaning": "To take advantage of a situation for gain.",
+   "example": "The smaller firm was quick to capitalize on the chance.",
+   "form": "capitalize",
+   "antonyms": [],
+   "synonyms": [
+    "exploit"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Respect and Ridicule",
+  "subtitle": "How esteem is given, withheld, and mocked",
+  "paragraphs": [
+   "Between people there is always a current of respect or its opposite, and much of social life is the management of that current. We *honor* some people and *mock* others, and where a person sits on that scale shapes how their words are heard before they have even spoken. Respect, once given, is a kind of power; ridicule, once attached, is hard to shake.",
+   "Respect has degrees. To hold someone in *esteem* is to admire them; to *venerate* them is to regard them with something close to reverence, usually reserved for the old, the wise, or the holy. A person who has earned this over a lifetime becomes *venerable*, worthy of respect by age and character alike. We *dignify* people by treating them as worthy, and a society marks its values by whom it chooses to *honor*, the respect it formally *bestowed on* some and withholds from others. Ridicule is the reverse, and it runs from the mild to the cruel. To *mock* someone is to make them an object of laughter; to be *sarcastic* is to mock by saying the opposite of what one means, contempt wrapped in false praise. The person who looks down on others is *haughty*, carrying an arrogance that treats most people as beneath them. There is a cruelty in ridicule that praise never has, because it works by making someone small in the eyes of others.",
+   "What makes this worth studying is how often the judgement is *unwarranted*. Respect and ridicule are supposed to track real worth, but they frequently do not. People *exaggerate* the merits of those they already admire and the faults of those they have decided to despise, and a reputation, once set, gathers evidence for itself. A respected person is given the benefit of every doubt; a ridiculed one is denied it.",
+   "The mark of a fair mind is to hold these reactions loosely, to notice when our respect is mere fashion and our scorn mere habit. The genuinely *respectable* are not always those a society chooses to honour, and the mocked are not always deserving of it. To see a person clearly, beneath the respect or ridicule that has gathered around them, is rare and difficult, and it is most of what fairness in judgement means."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Her ___ manner put off even those who came to congratulate her.",
+   "options": [
+    "venerable",
+    "haughty",
+    "ambivalent",
+    "respectable"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ceremony was held to ___ the founders, whose portraits hung everywhere.",
+   "options": [
+    "accumulate",
+    "mock",
+    "venerate",
+    "exaggerate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The criticism was completely ___, given how small the delay had been.",
+   "options": [
+    "feasible",
+    "unwarranted",
+    "ambivalent",
+    "evident"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He refused to ___ the rumour with any public response.",
+   "options": [
+    "exaggerate",
+    "accumulate",
+    "dignify",
+    "venerate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Linking the two towns by rail was ___ but far too expensive.",
+   "options": [
+    "respectable",
+    "evident",
+    "venerable",
+    "feasible"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Voters were ___ about the reform, drawn to it yet unsure of the cost.",
+   "options": [
+    "ambivalent",
+    "respectable",
+    "haughty",
+    "unwarranted"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The retired engineer was held in such ___ that his view was always sought.",
+   "options": [
+    "relocation",
+    "esteem",
+    "consequences",
+    "colloquialism"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "As the meeting went on, it became ___ that they were discussing different papers.",
+   "options": [
+    "evident",
+    "ambivalent",
+    "venerable",
+    "feasible"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The firm was quick to ___ the collapse of its main rival.",
+   "options": [
+    "exaggerate",
+    "venerate",
+    "accumulate",
+    "capitalize on"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The link between the two peoples was ___ unknown until the discovery.",
+   "options": [
+    "heretofore",
+    "ambivalent",
+    "venerable",
+    "respectable"
+   ],
+   "answer": 0
+  }
+ ]
+}

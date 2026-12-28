@@ -1,0 +1,415 @@
+{
+ "id": "st-13",
+ "part": "sat-words",
+ "set": 13,
+ "title": "Pressure, Threats, and Giving In",
+ "words": [
+  {
+   "id": "st-13-01",
+   "word": "Extort",
+   "meaning": "To force someone to give money by threats.",
+   "example": "The gang extorted money from local shops.",
+   "form": "extorted",
+   "antonyms": [],
+   "synonyms": [
+    "squeeze"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-13-02",
+   "word": "Compelled by",
+   "meaning": "Forced into action by strong pressure.",
+   "example": "Compelled by fear, they sold at a loss.",
+   "form": "Compelled by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-13-03",
+   "word": "Unyielding",
+   "meaning": "Refusing to give way under pressure.",
+   "example": "Her unyielding stand prevented a serious mistake.",
+   "form": "unyielding",
+   "antonyms": [],
+   "synonyms": [
+    "firm"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-04",
+   "word": "Enforce",
+   "meaning": "To make sure a rule is followed.",
+   "example": "A rule that no one will enforce teaches nothing.",
+   "form": "enforce",
+   "antonyms": [],
+   "synonyms": [
+    "uphold"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-05",
+   "word": "Deferred to",
+   "meaning": "Gave way to someone else’s judgement.",
+   "example": "The junior doctor deferred to the senior surgeon.",
+   "form": "deferred to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-13-06",
+   "word": "Compressed",
+   "meaning": "Squeezed into less time or space.",
+   "example": "The film compressed ten years into two hours.",
+   "form": "compressed",
+   "antonyms": [],
+   "synonyms": [
+    "condensed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-07",
+   "word": "Yield",
+   "meaning": "To produce something; or to give way.",
+   "example": "With water, the dry field can yield a good crop.",
+   "form": "yield",
+   "antonyms": [],
+   "synonyms": [
+    "give way"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-08",
+   "word": "Tension",
+   "meaning": "A strain between opposing forces or people.",
+   "example": "There is always tension between speed and care.",
+   "form": "tension",
+   "antonyms": [],
+   "synonyms": [
+    "strain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-09",
+   "word": "Subdued",
+   "meaning": "Quiet and calm; less lively than usual.",
+   "example": "Trading was subdued before the big announcement.",
+   "form": "subdued",
+   "antonyms": [],
+   "synonyms": [
+    "muted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-10",
+   "word": "Optional",
+   "meaning": "Available as a choice, not required.",
+   "example": "The extra class was optional, so few attended.",
+   "form": "optional",
+   "antonyms": [],
+   "synonyms": [
+    "voluntary"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-11",
+   "word": "Obliged",
+   "meaning": "Required to do something by duty or law.",
+   "example": "Witnesses are obliged to answer in court.",
+   "form": "obliged",
+   "antonyms": [],
+   "synonyms": [
+    "bound"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-12",
+   "word": "Jumped",
+   "meaning": "Rose sharply and suddenly.",
+   "example": "The temperature jumped ten degrees in an hour.",
+   "form": "jumped",
+   "antonyms": [],
+   "synonyms": [
+    "leapt"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-13",
+   "word": "Hitting",
+   "meaning": "Striking hard; affecting badly.",
+   "example": "The new tax was hitting small firms hardest.",
+   "form": "hitting",
+   "antonyms": [],
+   "synonyms": [
+    "striking"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-14",
+   "word": "Displaced",
+   "meaning": "Forced to leave one’s home or place.",
+   "example": "The new dam displaced thousands of families.",
+   "form": "displaced",
+   "antonyms": [],
+   "synonyms": [
+    "uprooted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-15",
+   "word": "Displace",
+   "meaning": "To force something out of its usual place.",
+   "example": "Each dam can displace the people living above it.",
+   "form": "displace",
+   "antonyms": [],
+   "synonyms": [
+    "remove"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-16",
+   "word": "Conceded",
+   "meaning": "Admitted that something was true.",
+   "example": "He conceded the race only after the final count.",
+   "form": "conceded",
+   "antonyms": [],
+   "synonyms": [
+    "acknowledged"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-13-17",
+   "word": "Attenuate",
+   "meaning": "To reduce the strength or effect of something.",
+   "example": "Thick rock can attenuate the signal.",
+   "form": "attenuate",
+   "antonyms": [],
+   "synonyms": [
+    "weaken"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-13-18",
+   "word": "Aggressive",
+   "meaning": "Ready to attack or push hard.",
+   "example": "An aggressive opening can shake a careful rival.",
+   "form": "aggressive",
+   "antonyms": [],
+   "synonyms": [
+    "forceful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-19",
+   "word": "Sanction",
+   "meaning": "Official approval; or a penalty for breaking a rule.",
+   "example": "The word sanction can mean both approval and penalty.",
+   "form": "sanction",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-13-20",
+   "word": "Secluded",
+   "meaning": "Far away from other people; private.",
+   "example": "The retreat was deliberately secluded.",
+   "form": "secluded",
+   "antonyms": [],
+   "synonyms": [
+    "isolated"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-21",
+   "word": "Viable",
+   "meaning": "Able to work in practice; realistic.",
+   "example": "A base on the Moon is not yet viable.",
+   "form": "viable",
+   "antonyms": [],
+   "synonyms": [
+    "workable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-13-22",
+   "word": "Justifications",
+   "meaning": "Reasons given to show an action was right.",
+   "example": "The report stripped away the official justifications.",
+   "form": "justifications",
+   "antonyms": [],
+   "synonyms": [
+    "reasons"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-23",
+   "word": "Promulgated",
+   "meaning": "Made officially known or put into effect.",
+   "example": "The rules were promulgated overnight.",
+   "form": "promulgated",
+   "antonyms": [],
+   "synonyms": [
+    "announced"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-13-24",
+   "word": "Forgotten",
+   "meaning": "No longer remembered.",
+   "example": "The skill was forgotten for a hundred years.",
+   "form": "forgotten",
+   "antonyms": [],
+   "synonyms": [
+    "overlooked"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-13-25",
+   "word": "Pretentious",
+   "meaning": "Claiming more importance or skill than is real.",
+   "example": "The review called the novel pretentious.",
+   "form": "pretentious",
+   "antonyms": [],
+   "synonyms": [
+    "pompous"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Pressure, Threats, and Giving In",
+  "subtitle": "Force, resistance, and the point where people yield",
+  "paragraphs": [
+   "A great deal of human behaviour is not chosen freely but produced by pressure. People act because they are pushed, threatened, or obliged, and understanding power means understanding the many ways one person or group can *compelled by* another to do what it wants. The forms of pressure run from the crude to the almost invisible.",
+   "The crudest is the open threat. To *extort* something is to obtain it by menace, leaving the victim a choice that is no real choice at all. More respectable but related is the power to *enforce*, to compel obedience through recognised authority, backed by the *sanctions*, the penalties, that a law or institution can impose. Between them lies a whole spectrum of pressure, some legitimate and some not, but all of it working by raising the cost of refusal.",
+   "Faced with pressure, people respond differently. Many *yield*, giving way because the cost of resistance is too high; they feel *obliged* to comply, or quietly *deferred to* the stronger party and let the matter drop. Others *conceded* a point while resisting elsewhere, trading a small defeat to avoid a larger one. And some remain *unyielding*, refusing to bend whatever the pressure, a stance that can be heroic or merely stubborn depending on what is at stake.",
+   "Pressure creates *tension*, a strained state between the force applied and the resistance to it, and that tension has to resolve somehow. Sometimes it builds until something breaks; sometimes it is gradually *attenuated*, reduced by compromise until both sides can live with the result. An *aggressive* party that pushes too hard may provoke the very resistance it hoped to crush, while a subtler one achieves more by leaving its opponent a way to give in without humiliation. What is easy to miss is how much pressure is dressed up as something else. Those who apply it rarely call it coercion; they offer *justifications*, reasons that make the pressure seem fair or necessary, and a rule *promulgated* as being for everyone’s good may in fact serve only the powerful. The person forced to comply is often told that they are doing so freely.",
+   "The lesson is to notice the pressure behind behaviour, both others’ and our own. Much of what looks like free agreement is quiet submission, and seeing clearly means asking, of any action, whether it was truly chosen or merely forced by a pressure that preferred not to show its face."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The negotiators found the other side completely ___; no offer moved them.",
+   "options": [
+    "subdued",
+    "unyielding",
+    "optional",
+    "aggressive"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The operation needed the formal ___ of the highest authority.",
+   "options": [
+    "sanction",
+    "yield",
+    "justification",
+    "tension"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The venture looked good on paper but was not yet ___.",
+   "options": [
+    "subdued",
+    "secluded",
+    "viable",
+    "optional"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Under pressure from the evidence, the lead researcher finally ___.",
+   "options": [
+    "extorted",
+    "displaced",
+    "attenuated",
+    "conceded"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The artist’s statement was so ___ that even fans found it empty.",
+   "options": [
+    "viable",
+    "pretentious",
+    "aggressive",
+    "subdued"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The new dam ___ over four thousand families.",
+   "options": [
+    "displaced",
+    "compelled",
+    "obliged",
+    "subdued"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Dense rock helps ___ the signal that would spoil the readings.",
+   "options": [
+    "displace",
+    "yield",
+    "attenuate",
+    "enforce"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "All tenants are legally ___ to give four weeks’ notice.",
+   "options": [
+    "viable",
+    "obliged",
+    "secluded",
+    "optional"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The decree was ___ at night, giving no time to challenge it.",
+   "options": [
+    "promulgated",
+    "attenuated",
+    "forgotten",
+    "conceded"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "There is always a ___ between telling people what they want and what they need.",
+   "options": [
+    "yield",
+    "justification",
+    "sanction",
+    "tension"
+   ],
+   "answer": 3
+  }
+ ]
+}

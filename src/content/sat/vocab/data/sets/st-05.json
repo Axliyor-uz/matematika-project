@@ -1,0 +1,417 @@
+{
+ "id": "st-05",
+ "part": "sat-words",
+ "set": 5,
+ "title": "Clear Words and Cloudy Ones",
+ "words": [
+  {
+   "id": "st-05-01",
+   "word": "Obscure",
+   "meaning": "To make something hard to see or understand.",
+   "example": "The long report obscured a very simple point.",
+   "form": "obscured",
+   "antonyms": [],
+   "synonyms": [
+    "hide",
+    "cloud"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-02",
+   "word": "Oversimplify",
+   "meaning": "To explain in a way that is too simple.",
+   "example": "It is wrong to oversimplify a complex problem.",
+   "form": "oversimplify",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-05-03",
+   "word": "Obscurity",
+   "meaning": "The state of being unknown or unclear.",
+   "example": "The artist lived in obscurity for years.",
+   "form": "obscurity",
+   "antonyms": [],
+   "synonyms": [
+    "vagueness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-04",
+   "word": "Obscuring",
+   "meaning": "Making something hard to see or understand.",
+   "example": "Clouds were obscuring the top of the hill.",
+   "form": "obscuring",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-05-05",
+   "word": "Obfuscate",
+   "meaning": "To make something confusing on purpose.",
+   "example": "The long answer seemed meant to obfuscate.",
+   "form": "obfuscate",
+   "antonyms": [],
+   "synonyms": [
+    "confuse"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-06",
+   "word": "Articulate",
+   "meaning": "To say an idea clearly in words.",
+   "example": "She struggled to articulate what was wrong.",
+   "form": "articulate",
+   "antonyms": [],
+   "synonyms": [
+    "express"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-07",
+   "word": "Succinct",
+   "meaning": "Short and clear, with no wasted words.",
+   "example": "His instructions were succinct and easy to follow.",
+   "form": "succinct",
+   "antonyms": [],
+   "synonyms": [
+    "brief",
+    "concise"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-08",
+   "word": "Simplify",
+   "meaning": "To make something easier to understand.",
+   "example": "Can you simplify your explanation a little?",
+   "form": "simplify",
+   "antonyms": [],
+   "synonyms": [
+    "clarify"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-09",
+   "word": "Rationalize",
+   "meaning": "To invent reasons for something you know is wrong.",
+   "example": "It is easy to rationalize a small lie.",
+   "form": "rationalize",
+   "antonyms": [],
+   "synonyms": [
+    "justify",
+    "excuse"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-10",
+   "word": "Misinterpreted",
+   "meaning": "Understood in the wrong way.",
+   "example": "The message was misinterpreted by the team.",
+   "form": "misinterpreted",
+   "antonyms": [],
+   "synonyms": [
+    "misread"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-11",
+   "word": "Manifestations",
+   "meaning": "Clear outward signs of something hidden.",
+   "example": "Stress and poor sleep can be manifestations of worry.",
+   "form": "manifestations",
+   "antonyms": [],
+   "synonyms": [
+    "signs"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-12",
+   "word": "Interpretation",
+   "meaning": "The way someone understands a meaning.",
+   "example": "There are many interpretations of the poem.",
+   "form": "interpretations",
+   "antonyms": [],
+   "synonyms": [
+    "reading"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-13",
+   "word": "Inexplicable",
+   "meaning": "Impossible to explain.",
+   "example": "She felt an inexplicable sadness that day.",
+   "form": "inexplicable",
+   "antonyms": [],
+   "synonyms": [
+    "unexplainable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-14",
+   "word": "Illuminate",
+   "meaning": "To make something clear by explaining it.",
+   "example": "A good example can illuminate a hard idea.",
+   "form": "illuminate",
+   "antonyms": [],
+   "synonyms": [
+    "clarify",
+    "explain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-15",
+   "word": "Expound",
+   "meaning": "To explain an idea in detail.",
+   "example": "He was happy to expound his theory for hours.",
+   "form": "expound",
+   "antonyms": [],
+   "synonyms": [
+    "explain"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-16",
+   "word": "Explicable",
+   "meaning": "Able to be explained.",
+   "example": "His odd choice became explicable once we knew the facts.",
+   "form": "explicable",
+   "antonyms": [],
+   "synonyms": [
+    "understandable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-17",
+   "word": "Define",
+   "meaning": "To explain the exact meaning of a word.",
+   "example": "Countries define poverty in different ways.",
+   "form": "define",
+   "antonyms": [],
+   "synonyms": [
+    "explain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-18",
+   "word": "Confusion about",
+   "meaning": "A lack of clear understanding about something.",
+   "example": "There was confusion about the new rules.",
+   "form": "confusion about",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-05-19",
+   "word": "Confusing to",
+   "meaning": "Hard to understand for a person.",
+   "example": "The layout was confusing to older users.",
+   "form": "confusing to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-05-20",
+   "word": "Confusing",
+   "meaning": "Hard to understand; making you unsure.",
+   "example": "The directions were so confusing that people got lost.",
+   "form": "confusing",
+   "antonyms": [],
+   "synonyms": [
+    "unclear",
+    "puzzling"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-21",
+   "word": "Complain",
+   "meaning": "To say you are unhappy about something.",
+   "example": "Several customers complained about the product.",
+   "form": "complained",
+   "antonyms": [],
+   "synonyms": [
+    "grumble"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-22",
+   "word": "Austere",
+   "meaning": "Very plain, with nothing extra.",
+   "example": "The office had an austere style, bare and clean.",
+   "form": "austere",
+   "antonyms": [],
+   "synonyms": [
+    "plain",
+    "bare"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-05-23",
+   "word": "Analogy",
+   "meaning": "A comparison used to explain something.",
+   "example": "He used the analogy of a pump to explain the heart.",
+   "form": "analogy",
+   "antonyms": [],
+   "synonyms": [
+    "comparison"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-24",
+   "word": "Accessible",
+   "meaning": "Easy to understand or use.",
+   "example": "The book was praised for being accessible to all.",
+   "form": "accessible",
+   "antonyms": [],
+   "synonyms": [
+    "clear"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-05-25",
+   "word": "Unsympathetic to",
+   "meaning": "Showing no care or support for.",
+   "example": "The manager was unsympathetic to their concerns.",
+   "form": "unsympathetic to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Clear Words and Cloudy Ones",
+  "subtitle": "Language that reveals, and language that hides",
+  "paragraphs": [
+   "The same idea can be written in a way that lights it up or in a way that buries it. Some prose makes a hard thought feel *accessible*; other prose takes a simple thought and leaves the reader more confused than before. The difference is not intelligence but craft, and it can be learned. Clear writing begins with the will to be understood. A writer who is *articulate* is not one who uses big words but one who arranges thoughts so that each follows the last, and who can be *succinct*, saying in ten words what a weaker writer needs forty to muddle. The aim is always to *illuminate* the idea, to make the reader see what you see.",
+   "Against this stands a whole family of habits that *obscure* rather than reveal. Some writing is simply unclear, sinking an idea into *obscurity* through tangled sentences and loose words. Worse is writing that does this on purpose. To *obfuscate* is to make something confusing deliberately, often to hide that there is little real content underneath, and a reader is right to distrust prose that seems built to be hard.",
+   "Clarity is not the same as crudeness. There is an honest way to *simplify* a difficult idea, stripping away detail to show the core, and a dishonest way to *oversimplify* it, flattening something complex until what remains is no longer true. The skill lies in knowing how much can be cut before the idea breaks. A good explanation often leans on an *analogy*, a comparison to something familiar, to carry a strange idea across on the back of one the reader already holds.",
+   "Much confusion is really a failure to *define*. Two people argue for an hour before realising they meant different things by a single word, the whole dispute a product of a term left unclear. To *expound* an idea well is partly to fix its terms first, so that what is said cannot easily be *misinterpreted*.",
+   "Behind all this is a quiet ethic. A writer who values clarity chooses to make the reader’s work easier at the cost of their own, since clear prose is far harder to produce than murky prose. The murk is often a kind of *rationalized* laziness dressed up as depth. Real depth, more often than not, can be made *explicable*: if you understand a thing well, you can usually find a way to say it plainly."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A good teacher can ___ a difficult concept, making it suddenly clear.",
+   "options": [
+    "obscure",
+    "obfuscate",
+    "illuminate",
+    "complain"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Her answer was ___: one clear sentence with nothing wasted.",
+   "options": [
+    "austere",
+    "confusing",
+    "inexplicable",
+    "succinct"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Politicians sometimes ___ on purpose, using vague language to hide their plans.",
+   "options": [
+    "illuminate",
+    "obfuscate",
+    "articulate",
+    "define"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "To call all of history ’just economics’ is to ___ a complex subject.",
+   "options": [
+    "expound",
+    "articulate",
+    "define",
+    "oversimplify"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "He was remarkably ___, able to explain his reasoning so anyone could follow.",
+   "options": [
+    "austere",
+    "confusing",
+    "articulate",
+    "obscure"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The instructions were so badly written that users repeatedly ___ them.",
+   "options": [
+    "misinterpreted",
+    "expounded",
+    "illuminated",
+    "defined"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A helpful ___ compares the unfamiliar to something the reader knows.",
+   "options": [
+    "obscurity",
+    "analogy",
+    "interpretation",
+    "manifestation"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Before arguing about freedom, we should ___ what each of us means.",
+   "options": [
+    "define",
+    "obscure",
+    "rationalize",
+    "complain"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The professor took an hour to ___ the theory in full, tracing every step.",
+   "options": [
+    "obfuscate",
+    "expound",
+    "complain",
+    "oversimplify"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Once the cause was found, what had seemed ___ became perfectly clear.",
+   "options": [
+    "inexplicable",
+    "succinct",
+    "articulate",
+    "accessible"
+   ],
+   "answer": 0
+  }
+ ]
+}

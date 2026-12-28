@@ -1,0 +1,414 @@
+{
+ "id": "st-25",
+ "part": "sat-words",
+ "set": 25,
+ "title": "Getting Past What’s in the Way",
+ "words": [
+  {
+   "id": "st-25-01",
+   "word": "Stymie",
+   "meaning": "To stop the progress of something.",
+   "example": "A lack of funds stymied the whole project.",
+   "form": "stymied",
+   "antonyms": [],
+   "synonyms": [
+    "block"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-02",
+   "word": "Prohibitive",
+   "meaning": "Acting as a barrier that prevents something.",
+   "example": "The cost was prohibitive, so the plan was dropped.",
+   "form": "prohibitive",
+   "antonyms": [],
+   "synonyms": [
+    "forbidding"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-03",
+   "word": "Impeded",
+   "meaning": "Slowed or blocked from making progress.",
+   "example": "Heavy snow impeded the rescue team.",
+   "form": "impeded",
+   "antonyms": [],
+   "synonyms": [
+    "hindered"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-04",
+   "word": "Impede",
+   "meaning": "To slow or block progress.",
+   "example": "Red tape can impede even a simple plan.",
+   "form": "impede",
+   "antonyms": [],
+   "synonyms": [
+    "hinder"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-05",
+   "word": "Circumvent",
+   "meaning": "To find a way around an obstacle.",
+   "example": "They circumvented the blocked road by a side track.",
+   "form": "circumvented",
+   "antonyms": [],
+   "synonyms": [
+    "bypass"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-06",
+   "word": "Thwart",
+   "meaning": "To stop something from succeeding.",
+   "example": "Quick action thwarted the attack.",
+   "form": "thwarted",
+   "antonyms": [],
+   "synonyms": [
+    "foil"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-07",
+   "word": "Surmounted",
+   "meaning": "Overcame a difficulty through effort.",
+   "example": "She surmounted every obstacle in her path.",
+   "form": "surmounted",
+   "antonyms": [],
+   "synonyms": [
+    "overcame"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-08",
+   "word": "Occluded by",
+   "meaning": "Blocked or shut off by.",
+   "example": "The view was occluded by a tall wall.",
+   "form": "occluded by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-25-09",
+   "word": "Obstruct",
+   "meaning": "To block a path or get in the way.",
+   "example": "Fallen trees obstructed the road.",
+   "form": "obstructed",
+   "antonyms": [],
+   "synonyms": [
+    "block"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-10",
+   "word": "Insurmountable",
+   "meaning": "Too great to be overcome.",
+   "example": "The lead seemed insurmountable with minutes left.",
+   "form": "insurmountable",
+   "antonyms": [],
+   "synonyms": [
+    "unbeatable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-11",
+   "word": "Insuperable",
+   "meaning": "Impossible to overcome.",
+   "example": "They faced an insuperable barrier of cost.",
+   "form": "insuperable",
+   "antonyms": [],
+   "synonyms": [
+    "insurmountable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-12",
+   "word": "Barricade",
+   "meaning": "A barrier put up to block or defend.",
+   "example": "Protesters built a barricade across the street.",
+   "form": "barricade",
+   "antonyms": [],
+   "synonyms": [
+    "barrier"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-13",
+   "word": "Prevent",
+   "meaning": "To stop something from happening.",
+   "example": "Good locks help prevent theft.",
+   "form": "prevent",
+   "antonyms": [],
+   "synonyms": [
+    "stop"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-14",
+   "word": "Preempt",
+   "meaning": "To act first so something cannot happen.",
+   "example": "The firm preempted its rival by signing the deal early.",
+   "form": "preempted",
+   "antonyms": [],
+   "synonyms": [
+    "forestall"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-15",
+   "word": "Preclude",
+   "meaning": "To make something impossible in advance.",
+   "example": "The injury precluded any chance of playing.",
+   "form": "precluded",
+   "antonyms": [],
+   "synonyms": [
+    "rule out"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-16",
+   "word": "Overcome by",
+   "meaning": "Overwhelmed or defeated by.",
+   "example": "She was overcome by emotion at the news.",
+   "form": "overcome by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-25-17",
+   "word": "Inevitable",
+   "meaning": "Certain to happen; impossible to avoid.",
+   "example": "The collapse felt inevitable by then.",
+   "form": "inevitable",
+   "antonyms": [],
+   "synonyms": [
+    "unavoidable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-18",
+   "word": "Hampered",
+   "meaning": "Slowed or held back.",
+   "example": "The search was hampered by poor weather.",
+   "form": "hampered",
+   "antonyms": [],
+   "synonyms": [
+    "hindered"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-19",
+   "word": "Forestall",
+   "meaning": "To prevent by acting in advance.",
+   "example": "They acted early to forestall any trouble.",
+   "form": "forestall",
+   "antonyms": [],
+   "synonyms": [
+    "head off"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-25-20",
+   "word": "Deterrents to",
+   "meaning": "Things that discourage or prevent.",
+   "example": "High fines are deterrents to careless driving.",
+   "form": "deterrents to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-25-21",
+   "word": "Deter",
+   "meaning": "To discourage someone from acting.",
+   "example": "Bright lights deter most burglars.",
+   "form": "deter",
+   "antonyms": [],
+   "synonyms": [
+    "discourage"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-22",
+   "word": "Counterproductive",
+   "meaning": "Having the opposite of the wanted effect.",
+   "example": "Shouting proved counterproductive and made things worse.",
+   "form": "counterproductive",
+   "antonyms": [],
+   "synonyms": [
+    "self-defeating"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-23",
+   "word": "Warrant",
+   "meaning": "To justify or make necessary.",
+   "example": "The danger did not warrant such panic.",
+   "form": "warrant",
+   "antonyms": [],
+   "synonyms": [
+    "justify"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-24",
+   "word": "Absorbs",
+   "meaning": "Takes in or draws up a liquid.",
+   "example": "The sponge absorbs the spilled water.",
+   "form": "absorbs",
+   "antonyms": [],
+   "synonyms": [
+    "soaks up"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-25-25",
+   "word": "Apparent",
+   "meaning": "Clear and easy to see.",
+   "example": "It soon became apparent that the plan had failed.",
+   "form": "apparent",
+   "antonyms": [],
+   "synonyms": [
+    "obvious"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Getting Past What’s in the Way",
+  "subtitle": "The art of overcoming obstacles, and of knowing which to fight",
+  "paragraphs": [
+   "Nothing worth doing comes without obstacles, and a large part of any achievement is simply the work of getting past what stands in the way. The vocabulary for this is rich, because human beings spend so much of their lives either blocked by something or trying to block someone else. Obstacles come in degrees. A minor one will merely *impede* you, slowing progress without stopping it; a worse one will *hampered* your efforts badly; and a determined opponent may *thwart* them altogether, defeating the attempt outright. To *stymie* a plan is to bring it to a frustrated halt, and to *obstruct* a path is to place something across it so nothing can pass. At the extreme are obstacles that cannot be beaten at all, the *insurmountable* or *insuperable* barrier that no effort can overcome.",
+   "Against blocks there are two broad strategies. The first is to go through: to face the obstacle directly and *surmounted* it by force or persistence. The second, often wiser, is to go around: to *circumvent* the obstacle, finding a path that avoids it entirely rather than wasting strength against it. Much cleverness in life and work is the art of the second method, solving a problem by stepping around it instead of crashing into it.",
+   "There is also the matter of obstacles placed on purpose. To *prevent* something is to stop it before it happens; to *deter* is to discourage it by raising its cost; to *forestall* or *preempt* is to act in advance so the unwanted thing never starts. A well-placed *deterrents to* trouble can stop a problem that would have been far harder to fix once underway, which is why prevention is so often cheaper than cure.",
+   "The deepest lesson is about judgement. Not every obstacle should be fought; some are signals that the path is wrong. The skill is to tell a barrier that merely tests your resolve from one that is telling you something true, to know when to push through, when to go around, and when an obstacle that looks *prohibitive* is in fact the world’s way of saying this is not the way. Persistence against the right obstacles is a virtue; persistence against the wrong ones is merely stubbornness wearing the mask of courage."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A lack of funds ___ the whole project for a year.",
+   "options": [
+    "stymied",
+    "prevented",
+    "absorbed",
+    "warranted"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The cost was ___, so the plan was quietly dropped.",
+   "options": [
+    "inevitable",
+    "prohibitive",
+    "counterproductive",
+    "apparent"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "They ___ the blocked road by taking a side track.",
+   "options": [
+    "circumvented",
+    "hampered",
+    "obstructed",
+    "impeded"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "With minutes left, the lead seemed ___.",
+   "options": [
+    "prohibitive",
+    "inevitable",
+    "insurmountable",
+    "apparent"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The injury ___ any chance of him playing this season.",
+   "options": [
+    "precluded",
+    "obstructed",
+    "absorbed",
+    "warranted"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Quick action ___ the attack before it began.",
+   "options": [
+    "warranted",
+    "absorbed",
+    "impeded",
+    "thwarted"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The firm ___ its rival by signing the deal first.",
+   "options": [
+    "absorbed",
+    "preempted",
+    "hampered",
+    "obstructed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Shouting at them proved ___ and made things worse.",
+   "options": [
+    "apparent",
+    "prohibitive",
+    "inevitable",
+    "counterproductive"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Bright lights ___ most thieves from trying.",
+   "options": [
+    "warrant",
+    "deter",
+    "absorb",
+    "obstruct"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "It soon became ___ that the first plan had failed.",
+   "options": [
+    "counterproductive",
+    "prohibitive",
+    "apparent",
+    "inevitable"
+   ],
+   "answer": 2
+  }
+ ]
+}

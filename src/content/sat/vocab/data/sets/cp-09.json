@@ -1,0 +1,448 @@
+{
+ "id": "cp-09",
+ "part": "college-panda",
+ "set": 9,
+ "title": "Echoes of Change: The Legacy of Women’s Suffrage",
+ "words": [
+  {
+   "id": "cp-09-01",
+   "word": "Altercation",
+   "meaning": "A noisy argument or disagreement",
+   "example": "Their altercation over who got the last slice of pizza was so loud that even the neighbors started voting on the winner",
+   "form": "altercation",
+   "antonyms": [
+    "Agreement",
+    "Harmony"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-02",
+   "word": "Robust",
+   "meaning": "Strong and healthy, durable",
+   "example": "The robust tree withstood the storm, while everything else in the yard, including his hat, blew away",
+   "form": "robust",
+   "antonyms": [
+    "Weak",
+    "Fragile"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-03",
+   "word": "Subvert",
+   "meaning": "To damage or weaken the authority of an established system",
+   "example": "The rebellious student tried to subvert the school’s dress code by wearing a neon-green tuxedo",
+   "form": "subvert",
+   "antonyms": [
+    "Support",
+    "Strengthen"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-04",
+   "word": "Melodramatic",
+   "meaning": "Exaggerated, sensationalized, or overemotional",
+   "example": "His melodramatic reaction to losing a game of cards made it seem like he’d just lost a fortune, not just a deck of cards",
+   "form": "melodramatic",
+   "antonyms": [
+    "Calm",
+    "Subdued"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-05",
+   "word": "Glut",
+   "meaning": "An excess supply of something",
+   "example": "After the party, there was such a glut of cupcakes that even the ants got tired of them",
+   "form": "glut",
+   "antonyms": [
+    "Shortage",
+    "Scarcity"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-06",
+   "word": "Antipathy",
+   "meaning": "Hatred, dislike",
+   "example": "His antipathy towards spiders was so strong that he wouldn’t even stay in a room with a picture of one.",
+   "form": "antipathy",
+   "antonyms": [
+    "Affection",
+    "Fondness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-07",
+   "word": "Perilous",
+   "meaning": "Dangerous",
+   "example": "The perilous climb up the mountain was made worse by the fact that they forgot to pack any snacks",
+   "form": "perilous",
+   "antonyms": [
+    "Safe",
+    "Secure"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-08",
+   "word": "Conception",
+   "meaning": "1) Origin or beginning 2) An idea or concept",
+   "example": "The conception of the new app came to him while eating ice cream, proving that dessert really does inspire greatness",
+   "form": "conception",
+   "antonyms": [
+    "End",
+    "Conclusion"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-09",
+   "word": "Repose",
+   "meaning": "Rest, relaxation",
+   "example": "He found a rare moment of repose in the hammock, until the kids discovered him and turned it into a swing",
+   "form": "repose",
+   "antonyms": [
+    "Activity",
+    "Agitation"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-10",
+   "word": "Impede",
+   "meaning": "To create difficulties for someone or something, resulting in delay",
+   "example": "The giant snowstorm impeded their journey, forcing them to stay in and watch movies all day instead",
+   "form": "impeded",
+   "antonyms": [
+    "Assist",
+    "Facilitate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-11",
+   "word": "Contradiction",
+   "meaning": "A combination of statements or ideas that are opposed to one another; inconsistency",
+   "example": "His claim that he loved exercising was a contradiction to his habit of napping during workout time",
+   "form": "contradiction",
+   "antonyms": [
+    "Consistency",
+    "Agreement"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-12",
+   "word": "Judgmental",
+   "meaning": "Having an excessively critical point of view; disapproving",
+   "example": "His judgmental comments about everyone’s outfits made it clear that he thought himself the fashion police",
+   "form": "judgmental",
+   "antonyms": [
+    "Open-minded",
+    "Accepting"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-13",
+   "word": "Dismal",
+   "meaning": "Depressing, gloomy",
+   "example": "The weather was so dismal that even the usually cheerful birds stayed silent in their nests",
+   "form": "dismal",
+   "antonyms": [
+    "Cheerful",
+    "Bright"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-14",
+   "word": "Ambiguous",
+   "meaning": "Open to more than one interpretation; unclear",
+   "example": "His ambiguous answer to whether he liked pineapple on pizza left everyone confused—was it a yes or a no?",
+   "form": "ambiguous",
+   "antonyms": [
+    "Clear",
+    "Definite"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-15",
+   "word": "Wayward",
+   "meaning": "Difficult to control or predict because of unusual behavior",
+   "example": "The wayward kite zigzagged across the sky, making it impossible to predict where it would land—or if it would ever come down",
+   "form": "wayward",
+   "antonyms": [
+    "Predictable",
+    "Obedient"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-16",
+   "word": "Implication",
+   "meaning": "1) A conclusion that can be drawn from something 2) A consequence or result",
+   "example": "The implication of skipping his homework was clear: extra chores on the weekend",
+   "form": "implication",
+   "antonyms": [
+    "Explicitness",
+    "Clarification"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-17",
+   "word": "Deploy",
+   "meaning": "To bring into effective action",
+   "example": "The team deployed their secret weapon in the water balloon fight, a giant slingshot that could launch balloons over the fence",
+   "form": "deployed",
+   "antonyms": [
+    "Withdraw",
+    "Recall"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-18",
+   "word": "Credibility",
+   "meaning": "Believability, authority",
+   "example": "His credibility as a chef skyrocketed after he won the local cooking competition with his famous chocolate mousse",
+   "form": "credibility",
+   "antonyms": [
+    "Doubt",
+    "Untrustworthiness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-19",
+   "word": "Complacent",
+   "meaning": "Overly satisfied or pleased with oneself",
+   "example": "His complacent attitude after winning one game made him underestimate his next opponent, who won with ease",
+   "form": "complacent",
+   "antonyms": [
+    "Ambitious",
+    "Motivated"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-20",
+   "word": "Convoke",
+   "meaning": "To summon, to call together",
+   "example": "The principal convoked the students for an emergency assembly to discuss the mysterious disappearance of all the cafeteria cookies",
+   "form": "convoked",
+   "antonyms": [
+    "Disperse",
+    "Dismiss"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-21",
+   "word": "Mocking",
+   "meaning": "Making fun of someone or something in a cruel way",
+   "example": "His mocking imitation of the teacher’s voice got a few laughs, but it also earned him a detention",
+   "form": "mocking",
+   "antonyms": [
+    "Respectful",
+    "Kind"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-22",
+   "word": "Prospect",
+   "meaning": "The possibility or likelihood of some future event occurring",
+   "example": "The prospect of summer vacation kept him going through the final weeks of school, even with a mountain of homework",
+   "form": "prospect",
+   "antonyms": [
+    "Impossibility",
+    "Unlikelihood"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-23",
+   "word": "Amicable",
+   "meaning": "Friendly",
+   "example": "Despite the breakup, their parting was surprisingly amicable, with no hard feelings and even a few shared laughs",
+   "form": "amicable",
+   "antonyms": [
+    "Hostile",
+    "Unfriendly"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-24",
+   "word": "Predecessor",
+   "meaning": "Someone or something that came before",
+   "example": "His predecessor left big shoes to fill, but he was confident he could lead the team just as well",
+   "form": "predecessor",
+   "antonyms": [
+    "Successor",
+    "Descendant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-09-25",
+   "word": "Deter",
+   "meaning": "To discourage (someone) from doing something",
+   "example": "The sign “Beware of Dog” was enough to deter anyone from entering the yard, even though the dog was a tiny poodle",
+   "form": "deter",
+   "antonyms": [
+    "Encourage",
+    "Motivate"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Echoes of Change: The Legacy of Women’s Suffrage",
+  "subtitle": null,
+  "paragraphs": [
+   "In the early 20th century, a *robust* wave of activism swept through the societal fabrics of many nations, centered around the women’s suffrage movement. This period marked not only a *conception* of new rights but also set the stage for contemporary gender policies that continue to evolve today.",
+   "The suffrage movement, with its spirited *altercations*, often saw women taking to the streets in *perilous* protests that challenged the *dismal* norms of their times. Their actions, though sometimes *melodramatic*, highlighted a *contradiction* deep within the democratic values preached but not practiced by societies that denied half their population the right to vote.",
+   "Critics of the movement were often *judgmental* and *mocking*, viewing the demands for voting rights as *wayward* and unfounded. Yet, the suffragettes, understanding the *implication* of their fight, were neither *complacent* nor willing to *repose* until they achieved their goals. Their efforts to *subvert* the status quo were met with *antipathy* from those who sought to *deter* progress, *deploying* misinformation to *impede* the suffragettes' work and undermine their *credibility*.",
+   "Despite these challenges, the movement gradually gained momentum, its message no longer *ambiguous* but clear and compelling. The suffragettes convened meetings, or *convoked*, to strategize and rally support, turning public opinion in their favor. The *prospect* of women voting became less a matter of if and more a matter of when, as the suffragettes' perseverance began to pay off.",
+   "The eventual granting of voting rights was a pivotal moment that *deployed* a new era of gender policies. The suffragettes' *predecessor*—those women who first dared to demand more from their governments—set a precedent that would influence countless aspects of society. Today, the legacy of the suffrage movement is seen in the more *amicable* gender policies that aim to provide equal opportunities for all, regardless of gender.",
+   "However, the journey is far from over. Modern movements continue to face a *glut* of challenges, from institutional biases to social stigmas. The fight for gender equality is ongoing, drawing strength from the history of those who walked so future generations could run.",
+   "Reflecting on the women’s suffrage movement offers not just a *repose* in the shadow of these brave women but also a reminder that while the path to equality can be *perilous*, it is also filled with the hope of creating a fairer world. The *implication* of their victories are vast, reminding us that activism, even when faced with adversity, can lead to substantial changes that benefit all of society."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The two neighbors got into a heated ___ over the property line, raising their voices for everyone to hear. Their noisy disagreement disturbed the entire street.",
+   "options": [
+    "repose",
+    "altercation",
+    "antipathy",
+    "glut"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "After years of training, the athlete was in ___ shape, able to lift heavy weights and run long distances without fatigue. His strength and durability were impressive to everyone.",
+   "options": [
+    "robust",
+    "wayward",
+    "dismal",
+    "complacent"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The rebels sought to ___ the government by secretly undermining its authority. Their goal was to weaken the existing system and overthrow it.",
+   "options": [
+    "deploy",
+    "repose",
+    "deter",
+    "subvert"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Her reaction to the surprise party was so ___ that it seemed like she was performing in a drama. Her exaggerated emotions made everyone laugh.",
+   "options": [
+    "perilous",
+    "ambiguous",
+    "melodramatic",
+    "dismal"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The company had a ___ of unsold products, which led to a huge sale to reduce excess inventory. The oversupply made it difficult to maintain normal prices.",
+   "options": [
+    "glut",
+    "prospect",
+    "repose",
+    "antipathy"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The long-standing ___ between the two rival schools led to constant disputes and hostility. The deep dislike made cooperation nearly impossible.",
+   "options": [
+    "implication",
+    "antipathy",
+    "altercation",
+    "credibility"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The explorers faced ___ conditions as they navigated through the treacherous jungle. The dangerous terrain made the journey even more challenging.",
+   "options": [
+    "ambiguous",
+    "complacent",
+    "amicable",
+    "perilous"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The project's ___ was unclear, leading to confusion among the team members. The lack of a clear origin or concept made it difficult to move forward.",
+   "options": [
+    "dismal",
+    "conception",
+    "implication",
+    "repose"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The mountain provided the perfect spot for ___, allowing the hikers to relax and enjoy the view. After hours of climbing, the quiet rest was well deserved.",
+   "options": [
+    "antipathy",
+    "altercation",
+    "judgmental",
+    "repose"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The roadblock was set up to ___ the protesters from reaching the government building. The police hoped to create delays and prevent any further disruptions.",
+   "options": [
+    "deter",
+    "impede",
+    "convoke",
+    "deploy"
+   ],
+   "answer": 1
+  }
+ ]
+}

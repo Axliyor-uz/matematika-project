@@ -1,0 +1,411 @@
+{
+ "id": "st-27",
+ "part": "sat-words",
+ "set": 27,
+ "title": "The Spark That Starts It",
+ "words": [
+  {
+   "id": "st-27-01",
+   "word": "Prompted by",
+   "meaning": "Caused or set off by.",
+   "example": "The change was prompted by a single complaint.",
+   "form": "prompted by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-27-02",
+   "word": "Engender",
+   "meaning": "To cause a feeling or situation to arise.",
+   "example": "Kind acts engender trust over time.",
+   "form": "engender",
+   "antonyms": [],
+   "synonyms": [
+    "create"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-03",
+   "word": "Startle",
+   "meaning": "To cause sudden surprise or fright.",
+   "example": "The loud bang startled the whole room.",
+   "form": "startled",
+   "antonyms": [],
+   "synonyms": [
+    "shock"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-04",
+   "word": "Provoke",
+   "meaning": "To deliberately cause a reaction.",
+   "example": "His rude remark was meant to provoke a fight.",
+   "form": "provoke",
+   "antonyms": [],
+   "synonyms": [
+    "trigger"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-05",
+   "word": "Instigate",
+   "meaning": "To stir up or start something, often trouble.",
+   "example": "A few people instigated the riot.",
+   "form": "instigated",
+   "antonyms": [],
+   "synonyms": [
+    "incite"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-06",
+   "word": "Catalyzed",
+   "meaning": "Set off or sped up by a trigger.",
+   "example": "The speech catalyzed a wave of protest.",
+   "form": "catalyzed",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-27-07",
+   "word": "Catalyst",
+   "meaning": "Something that causes or speeds up a change.",
+   "example": "The new law was a catalyst for reform.",
+   "form": "catalyst",
+   "antonyms": [],
+   "synonyms": [
+    "trigger"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-08",
+   "word": "Activate",
+   "meaning": "To make something start working.",
+   "example": "Heat activates the alarm.",
+   "form": "activates",
+   "antonyms": [],
+   "synonyms": [
+    "switch on"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-09",
+   "word": "Wrought by",
+   "meaning": "Caused or brought about by.",
+   "example": "The damage wrought by the storm was huge.",
+   "form": "wrought by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-27-10",
+   "word": "Sorrows",
+   "meaning": "Feelings of deep sadness.",
+   "example": "He carried his sorrows quietly for years.",
+   "form": "sorrows",
+   "antonyms": [],
+   "synonyms": [
+    "griefs"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-11",
+   "word": "Redundant",
+   "meaning": "Not needed because it repeats something.",
+   "example": "The second check was redundant and slowed things down.",
+   "form": "redundant",
+   "antonyms": [],
+   "synonyms": [
+    "unnecessary"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-12",
+   "word": "Provocative",
+   "meaning": "Meant to cause a strong reaction.",
+   "example": "The provocative headline angered many readers.",
+   "form": "provocative",
+   "antonyms": [],
+   "synonyms": [
+    "challenging"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-13",
+   "word": "Proponent",
+   "meaning": "A person who supports an idea.",
+   "example": "She was a leading proponent of reform.",
+   "form": "proponent",
+   "antonyms": [],
+   "synonyms": [
+    "supporter"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-14",
+   "word": "Irreplaceable",
+   "meaning": "Impossible to replace.",
+   "example": "The lost records were irreplaceable.",
+   "form": "irreplaceable",
+   "antonyms": [],
+   "synonyms": [
+    "priceless"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-15",
+   "word": "Induce",
+   "meaning": "To bring about a response or action.",
+   "example": "Warm milk can induce sleep.",
+   "form": "induce",
+   "antonyms": [],
+   "synonyms": [
+    "cause"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-16",
+   "word": "Embarrass",
+   "meaning": "To make someone feel awkward or ashamed.",
+   "example": "He did not mean to embarrass her in public.",
+   "form": "embarrass",
+   "antonyms": [],
+   "synonyms": [
+    "humiliate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-17",
+   "word": "Dissipate",
+   "meaning": "To slowly scatter and disappear.",
+   "example": "The crowd began to dissipate after the show.",
+   "form": "dissipate",
+   "antonyms": [],
+   "synonyms": [
+    "fade"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-18",
+   "word": "Contributions",
+   "meaning": "Things given or done to help a result.",
+   "example": "Small contributions added up to a large fund.",
+   "form": "contributions",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-27-19",
+   "word": "Contentious",
+   "meaning": "Likely to cause an argument.",
+   "example": "The contentious plan split the town.",
+   "form": "contentious",
+   "antonyms": [],
+   "synonyms": [
+    "controversial"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-20",
+   "word": "Bewilder",
+   "meaning": "To confuse someone badly.",
+   "example": "The complex form bewildered most users.",
+   "form": "bewildered",
+   "antonyms": [],
+   "synonyms": [
+    "baffle"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-27-21",
+   "word": "Attributed",
+   "meaning": "Seen as caused by or belonging to.",
+   "example": "The win was attributed to careful planning.",
+   "form": "attributed",
+   "antonyms": [],
+   "synonyms": [
+    "credited"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-22",
+   "word": "Affect",
+   "meaning": "To have an effect on something.",
+   "example": "Warmer seas affect which fish appear.",
+   "form": "affect",
+   "antonyms": [],
+   "synonyms": [
+    "influence"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-23",
+   "word": "Essential",
+   "meaning": "Absolutely necessary.",
+   "example": "Water is essential for all life.",
+   "form": "essential",
+   "antonyms": [],
+   "synonyms": [
+    "vital"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-24",
+   "word": "Evaluate",
+   "meaning": "To judge the value or quality of something.",
+   "example": "Teachers evaluate each essay carefully.",
+   "form": "evaluate",
+   "antonyms": [],
+   "synonyms": [
+    "assess"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-27-25",
+   "word": "Expense",
+   "meaning": "The cost of something.",
+   "example": "The trip was worth the expense.",
+   "form": "expense",
+   "antonyms": [],
+   "synonyms": [
+    "cost"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Spark That Starts It",
+  "subtitle": "Why the visible trigger of an event is rarely its real cause",
+  "paragraphs": [
+   "Every event has a beginning, a moment when something that was not happening starts to happen, and understanding that moment is often the key to understanding the whole. We speak of the *catalyst* that set off a war, the spark that started a movement, and behind these phrases is a real and useful idea: that large effects often have small beginnings.",
+   "A *catalyst*, strictly, is something that triggers or speeds a change without being consumed by it. The word comes from chemistry, where a catalyst makes a reaction go faster while remaining itself unchanged, and the image carries over well. A single speech, a single death, a single decision can *catalyzed* events far larger than itself, the small cause that releases forces already waiting to move. This points to a distinction worth keeping. The thing that *provokes* an event is not always its real cause. A border incident may *instigate* a war, but the war’s true causes, the tensions the incident merely *activated*, were built up over years. To confuse the trigger with the cause is a common error: we blame the spark and ignore the fuel, when it was the accumulated fuel that made the spark dangerous. A spark in an empty field does nothing; the same spark in a dry forest *engenders* a blaze.",
+   "The forces that start things vary in kind. Some causes *induce* a result gently, drawing it out over time; others *startle* a system into sudden motion. A *provocative* act is one designed precisely to *provoke* a reaction, to force a response that would not otherwise have come. And much of what happens is *prompted by* causes no one intended at all, set in motion by accident rather than design. The practical lesson runs against our instinct to find a single cause. When something large happens, we look for the one event that *wrought by* it, the moment everything turned. Usually there was no such moment, only a long accumulation that a final small event released. Effects are real, but they are rarely *attributed* correctly, because the visible trigger draws all the attention while the slow causes that actually mattered go unremarked. To understand why something happened, look past the spark to the conditions that let it catch."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The whole change was ___ a single customer complaint.",
+   "options": [
+    "redundant for",
+    "attributed to",
+    "essential for",
+    "prompted by"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Kind acts slowly ___ trust between strangers.",
+   "options": [
+    "engender",
+    "startle",
+    "embarrass",
+    "bewilder"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "His rude remark was clearly meant to ___ a fight.",
+   "options": [
+    "dissipate",
+    "activate",
+    "evaluate",
+    "provoke"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The new law became a ___ for years of reform.",
+   "options": [
+    "catalyst",
+    "expense",
+    "proponent",
+    "contribution"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ headline was written to anger readers.",
+   "options": [
+    "irreplaceable",
+    "provocative",
+    "essential",
+    "redundant"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The lost records were ___; no copy existed.",
+   "options": [
+    "contentious",
+    "provocative",
+    "irreplaceable",
+    "redundant"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The complex form ___ most of the people using it.",
+   "options": [
+    "activated",
+    "bewildered",
+    "evaluated",
+    "attributed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ___ plan split the town into two angry camps.",
+   "options": [
+    "contentious",
+    "essential",
+    "irreplaceable",
+    "redundant"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After the show, the crowd began to ___.",
+   "options": [
+    "activate",
+    "dissipate",
+    "provoke",
+    "engender"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The win was ___ to months of careful planning.",
+   "options": [
+    "bewildered",
+    "activated",
+    "attributed",
+    "provoked"
+   ],
+   "answer": 2
+  }
+ ]
+}

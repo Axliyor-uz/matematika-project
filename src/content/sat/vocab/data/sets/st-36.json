@@ -1,0 +1,413 @@
+{
+ "id": "st-36",
+ "part": "sat-words",
+ "set": 36,
+ "title": "Kindness and Cruelty",
+ "words": [
+  {
+   "id": "st-36-01",
+   "word": "Kindness",
+   "meaning": "The quality of being friendly and caring.",
+   "example": "A small kindness can change someone’s day.",
+   "form": "kindness",
+   "antonyms": [],
+   "synonyms": [
+    "warmth"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-02",
+   "word": "Affection",
+   "meaning": "A gentle feeling of fondness or care.",
+   "example": "She spoke of her old teacher with affection.",
+   "form": "affection",
+   "antonyms": [],
+   "synonyms": [
+    "fondness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-03",
+   "word": "Hostile to",
+   "meaning": "Unfriendly or opposed to.",
+   "example": "The crowd was hostile to the new plan.",
+   "form": "hostile to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-36-04",
+   "word": "Benign",
+   "meaning": "Gentle and kind; not harmful.",
+   "example": "He had a benign smile and a soft voice.",
+   "form": "benign",
+   "antonyms": [],
+   "synonyms": [
+    "harmless"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-05",
+   "word": "Benevolent",
+   "meaning": "Kind and wishing to do good.",
+   "example": "The benevolent owner paid for the repairs.",
+   "form": "benevolent",
+   "antonyms": [],
+   "synonyms": [
+    "kindly"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-36-06",
+   "word": "Unrivaled",
+   "meaning": "Better than all others; without equal.",
+   "example": "Her skill at chess was unrivaled.",
+   "form": "unrivaled",
+   "antonyms": [],
+   "synonyms": [
+    "unmatched"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-07",
+   "word": "Sympathetic",
+   "meaning": "Showing care for another’s trouble.",
+   "example": "A sympathetic nurse sat with the frightened child.",
+   "form": "sympathetic",
+   "antonyms": [],
+   "synonyms": [
+    "understanding"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-08",
+   "word": "Placated by",
+   "meaning": "Made calmer or less angry by.",
+   "example": "The crowd was placated by a clear apology.",
+   "form": "placated by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-36-09",
+   "word": "Misanthropic",
+   "meaning": "Not liking people in general.",
+   "example": "His misanthropic mood kept him away from others.",
+   "form": "misanthropic",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-36-10",
+   "word": "Mildly",
+   "meaning": "In a gentle or small way.",
+   "example": "She was only mildly annoyed by the delay.",
+   "form": "mildly",
+   "antonyms": [],
+   "synonyms": [
+    "slightly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-11",
+   "word": "Admiration",
+   "meaning": "A feeling of respect and warm approval.",
+   "example": "He looked at the work with open admiration.",
+   "form": "admiration",
+   "antonyms": [],
+   "synonyms": [
+    "respect"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-12",
+   "word": "Supply",
+   "meaning": "To provide what is needed.",
+   "example": "The charity supplies books to poor schools.",
+   "form": "supplies",
+   "antonyms": [],
+   "synonyms": [
+    "provide"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-13",
+   "word": "Unravel",
+   "meaning": "To undo; or to solve step by step.",
+   "example": "Detectives slowly unravel the mystery.",
+   "form": "unravel",
+   "antonyms": [],
+   "synonyms": [
+    "unpick"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-14",
+   "word": "Voracity",
+   "meaning": "A very eager, greedy appetite.",
+   "example": "He read with a voracity that surprised his teachers.",
+   "form": "voracity",
+   "antonyms": [],
+   "synonyms": [
+    "greed"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-36-15",
+   "word": "Describing",
+   "meaning": "Giving an account of in words.",
+   "example": "She spent an hour describing the trip.",
+   "form": "describing",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-36-16",
+   "word": "Satisfying",
+   "meaning": "Pleasing because it meets a need.",
+   "example": "There is something satisfying about finishing a job.",
+   "form": "satisfying",
+   "antonyms": [],
+   "synonyms": [
+    "fulfilling"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-17",
+   "word": "Affluent",
+   "meaning": "Having a great deal of money; wealthy.",
+   "example": "They lived in an affluent part of town.",
+   "form": "affluent",
+   "antonyms": [],
+   "synonyms": [
+    "wealthy"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-36-18",
+   "word": "Candid",
+   "meaning": "Honest and direct.",
+   "example": "She gave a candid answer, holding nothing back.",
+   "form": "candid",
+   "antonyms": [],
+   "synonyms": [
+    "frank"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-19",
+   "word": "Convoluted",
+   "meaning": "Very complex and hard to follow.",
+   "example": "The rules were so convoluted that no one understood.",
+   "form": "convoluted",
+   "antonyms": [],
+   "synonyms": [
+    "tangled"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-36-20",
+   "word": "Discovered",
+   "meaning": "Found or learned for the first time.",
+   "example": "They discovered a hidden room behind the wall.",
+   "form": "discovered",
+   "antonyms": [],
+   "synonyms": [
+    "found"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-21",
+   "word": "Expedite",
+   "meaning": "To make something happen sooner.",
+   "example": "Extra staff helped expedite the work.",
+   "form": "expedite",
+   "antonyms": [],
+   "synonyms": [
+    "speed up"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-22",
+   "word": "Prolong",
+   "meaning": "To make something last longer.",
+   "example": "They tried to prolong the pleasant evening.",
+   "form": "prolong",
+   "antonyms": [],
+   "synonyms": [
+    "lengthen"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-23",
+   "word": "Sculpts",
+   "meaning": "Cuts and shapes into a form.",
+   "example": "The artist sculpts faces from soft stone.",
+   "form": "sculpts",
+   "antonyms": [],
+   "synonyms": [
+    "shapes"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-24",
+   "word": "Tangible",
+   "meaning": "Real and able to be touched or felt.",
+   "example": "The plan brought tangible benefits at last.",
+   "form": "tangible",
+   "antonyms": [],
+   "synonyms": [
+    "solid"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-36-25",
+   "word": "Therapeutic",
+   "meaning": "Having a healing effect.",
+   "example": "Gardening can be therapeutic after a hard week.",
+   "form": "therapeutic",
+   "antonyms": [],
+   "synonyms": [
+    "healing"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Kindness and Cruelty",
+  "subtitle": "The simplest virtue, and the quiet coldness that is its real opposite",
+  "paragraphs": [
+   "Of all the qualities we can show one another, the simplest and most underrated is plain *kindness*. It costs little, asks no special talent, and yet it changes the texture of a life more than cleverness or strength. A world is made livable or unbearable less by its great events than by the daily presence or absence of ordinary goodwill.",
+   "Kindness has relatives worth distinguishing. To feel *affection* for someone is to hold a warm fondness for them; to be *sympathetic* is to feel with them in their troubles, to let their pain register as something like your own. A *benevolent* person actively wishes others well and acts on it, while a *benign* one is simply gentle and means no harm, a quieter virtue but a real one. Most kind acts mix several of these at once, often with a quiet *admiration* for the person besides.",
+   "The opposite is not always dramatic cruelty. More common is a low, grinding coldness, a way of being *hostile to* others without ever quite attacking them, treating the people around one as obstacles or tools. At the extreme is the *misanthropic* disposition, a settled dislike of humankind itself, which poisons every encounter before it begins. Real cruelty exists, but most unkindness is smaller and more ordinary: not malice so much as the simple failure to care.",
+   "What is easy to underestimate is how much effect small kindnesses have. A single *candid* word of encouragement, even a *mildly* kind gesture, an unexpected patience, a refusal to take offence where offence was available, can shift the whole course of someone’s day or year. Kindness is, in a quiet way, *therapeutic*; it heals things that argument and force cannot reach, and people treated gently tend to become gentler themselves.",
+   "There is a hard-headed case for kindness too, beyond sentiment. A person known for goodwill is trusted, and trust is the foundation of everything cooperative that humans do. The cynic who treats kindness as weakness usually ends isolated, surrounded by people who deal with him only because they must. To be reliably kind is not naive; it is one of the most practical strategies a person can adopt, and one of the few that also happens to be good. The choice to meet others with warmth rather than suspicion, made again and again, is most of what a decent character actually consists of."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A small ___ can change the whole course of someone’s day.",
+   "options": [
+    "kindness",
+    "admiration",
+    "spectacle",
+    "voracity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ owner quietly paid for all the repairs.",
+   "options": [
+    "convoluted",
+    "benevolent",
+    "hostile",
+    "misanthropic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A ___ nurse stayed beside the frightened child.",
+   "options": [
+    "sympathetic",
+    "convoluted",
+    "misanthropic",
+    "hostile"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The angry crowd was ___ a clear and honest apology.",
+   "options": [
+    "hostile to",
+    "rooted in",
+    "describing of",
+    "placated by"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His ___ mood kept him far away from other people.",
+   "options": [
+    "sympathetic",
+    "misanthropic",
+    "benevolent",
+    "candid"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She gave a ___ answer, holding nothing back.",
+   "options": [
+    "misanthropic",
+    "convoluted",
+    "candid",
+    "hostile"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The rules were so ___ that no one could follow them.",
+   "options": [
+    "convoluted",
+    "therapeutic",
+    "candid",
+    "benign"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Extra staff were brought in to ___ the slow work.",
+   "options": [
+    "supply",
+    "prolong",
+    "expedite",
+    "unravel"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "They lived in an ___ neighbourhood near the park.",
+   "options": [
+    "misanthropic",
+    "affluent",
+    "convoluted",
+    "candid"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Quiet gardening can be ___ after a stressful week.",
+   "options": [
+    "convoluted",
+    "misanthropic",
+    "hostile",
+    "therapeutic"
+   ],
+   "answer": 3
+  }
+ ]
+}

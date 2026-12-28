@@ -1,0 +1,411 @@
+{
+ "id": "st-28",
+ "part": "sat-words",
+ "set": 28,
+ "title": "Copying and Inventing",
+ "words": [
+  {
+   "id": "st-28-01",
+   "word": "Reproduction of",
+   "meaning": "The act of making a copy of an original.",
+   "example": "The reproduction of the painting was nearly perfect.",
+   "form": "reproduction of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-28-02",
+   "word": "Replicate",
+   "meaning": "To make an exact copy of something.",
+   "example": "The team tried to replicate the first result.",
+   "form": "replicate",
+   "antonyms": [],
+   "synonyms": [
+    "copy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-03",
+   "word": "Mimic",
+   "meaning": "To copy closely the way something looks or acts.",
+   "example": "Some birds can mimic human speech.",
+   "form": "mimic",
+   "antonyms": [],
+   "synonyms": [
+    "imitate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-04",
+   "word": "Imitation",
+   "meaning": "The act of copying someone or something.",
+   "example": "His style was a clear imitation of his teacher.",
+   "form": "imitation",
+   "antonyms": [],
+   "synonyms": [
+    "copying"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-05",
+   "word": "Imitate",
+   "meaning": "To copy closely.",
+   "example": "Children learn by watching and imitating adults.",
+   "form": "imitating",
+   "antonyms": [],
+   "synonyms": [
+    "copy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-06",
+   "word": "Emulate",
+   "meaning": "To copy someone in order to equal or beat them.",
+   "example": "Young players try to emulate their heroes.",
+   "form": "emulate",
+   "antonyms": [],
+   "synonyms": [
+    "match"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-28-07",
+   "word": "Duplicate",
+   "meaning": "An exact copy.",
+   "example": "Keep a duplicate of the key in a safe place.",
+   "form": "duplicate",
+   "antonyms": [],
+   "synonyms": [
+    "copy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-08",
+   "word": "Invent",
+   "meaning": "To make something new that did not exist.",
+   "example": "He hoped to invent a cheaper engine.",
+   "form": "invent",
+   "antonyms": [],
+   "synonyms": [
+    "create"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-09",
+   "word": "Ingenious",
+   "meaning": "Clever and full of new ideas.",
+   "example": "She found an ingenious way around the problem.",
+   "form": "ingenious",
+   "antonyms": [],
+   "synonyms": [
+    "clever"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-10",
+   "word": "Derivative",
+   "meaning": "Copied from another’s work; not original.",
+   "example": "The film felt derivative and dull.",
+   "form": "derivative",
+   "antonyms": [],
+   "synonyms": [
+    "unoriginal"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-28-11",
+   "word": "Copied",
+   "meaning": "Made the same as something else.",
+   "example": "The design was copied from an older model.",
+   "form": "copied",
+   "antonyms": [],
+   "synonyms": [
+    "reproduced"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-12",
+   "word": "Utopian",
+   "meaning": "Aiming for a perfect but unreal state.",
+   "example": "His utopian plan ignored how people really act.",
+   "form": "utopian",
+   "antonyms": [],
+   "synonyms": [
+    "idealistic"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-28-13",
+   "word": "Redundancy",
+   "meaning": "The state of having more than is needed.",
+   "example": "The audit found great redundancy in the system.",
+   "form": "redundancy",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-28-14",
+   "word": "Improvised",
+   "meaning": "Made up on the spot without planning.",
+   "example": "Her improvised speech moved the room.",
+   "form": "improvised",
+   "antonyms": [],
+   "synonyms": [
+    "unplanned"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-15",
+   "word": "Imitations of",
+   "meaning": "Copies made to look like.",
+   "example": "The market sold cheap imitations of fine watches.",
+   "form": "imitations of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-28-16",
+   "word": "Fabricated",
+   "meaning": "Made up; not genuine.",
+   "example": "The whole story was fabricated.",
+   "form": "fabricated",
+   "antonyms": [],
+   "synonyms": [
+    "invented"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-28-17",
+   "word": "Elasticity",
+   "meaning": "The ability to stretch and spring back.",
+   "example": "Rubber is known for its elasticity.",
+   "form": "elasticity",
+   "antonyms": [],
+   "synonyms": [
+    "stretchiness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-18",
+   "word": "Distort",
+   "meaning": "To twist out of true shape or meaning.",
+   "example": "Anger can distort how we see events.",
+   "form": "distort",
+   "antonyms": [],
+   "synonyms": [
+    "warp"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-19",
+   "word": "Contrivances of",
+   "meaning": "Clever schemes or devices belonging to.",
+   "example": "The plot ran on the contrivances of the writer.",
+   "form": "contrivances of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-28-20",
+   "word": "Carve",
+   "meaning": "To cut or shape a hard material.",
+   "example": "He learned to carve wood as a boy.",
+   "form": "carve",
+   "antonyms": [],
+   "synonyms": [
+    "cut"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-21",
+   "word": "Farthest",
+   "meaning": "At the greatest distance.",
+   "example": "They reached the farthest point of the trail.",
+   "form": "farthest",
+   "antonyms": [],
+   "synonyms": [
+    "furthest"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-22",
+   "word": "Foregrounding",
+   "meaning": "Bringing something forward as the main focus.",
+   "example": "The essay’s foregrounding of cost missed the human side.",
+   "form": "foregrounding",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-28-23",
+   "word": "Function",
+   "meaning": "To work properly; or a purpose.",
+   "example": "The old clock still functions well.",
+   "form": "functions",
+   "antonyms": [],
+   "synonyms": [
+    "work"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-24",
+   "word": "Guaranteed",
+   "meaning": "Promised with full certainty.",
+   "example": "The tool comes with a guaranteed repair.",
+   "form": "guaranteed",
+   "antonyms": [],
+   "synonyms": [
+    "assured"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-28-25",
+   "word": "Indecipherable",
+   "meaning": "Impossible to read or make sense of.",
+   "example": "His handwriting was indecipherable.",
+   "form": "indecipherable",
+   "antonyms": [],
+   "synonyms": [
+    "unreadable"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Copying and Inventing",
+  "subtitle": "How the new grows out of the old, and why no one invents from nothing",
+  "paragraphs": [
+   "All creation sits somewhere on a line between pure copying and pure invention, and most of it is closer to the copying end than we like to admit. The new grows out of the old; even the most original work borrows more than it invents. Understanding how imitation and invention relate is part of understanding how anything new comes to be.",
+   "Begin with copying itself, which is not one thing but several. To *replicate* something is to make an exact copy, a faithful *reproduction of* the original with nothing changed, and a *duplicate* is such a copy. To *mimic* is to copy closely in manner or appearance, as one bird mimics another’s song. Mere *imitation* of this kind has a bad name, and a work that only *imitates*, that is wholly *derivative* of something better, is rightly thought to be of little worth.",
+   "But not all copying is empty. To *emulate* someone is to imitate them with the aim of equalling or surpassing them, and this is how nearly all skill is learned. The young painter copies the masters, the young writer imitates the styles they admire, not to remain a copyist but to absorb what those models knew. Imitation, in this sense, is the apprenticeship that originality is built on. No one invents from nothing.",
+   "At the far end of the line is genuine invention. To *invent* is to make something that did not exist before, and a truly *ingenious* idea solves a problem in a way no one had seen. But even invention is rarely as pure as it looks. Most new things are old things recombined, familiar parts arranged in an unfamiliar way, and the inventor who claims to owe nothing to anyone is usually mistaken about their own debts. Some new work is *improvised*, made up in the moment; some merely *distorts* an old model into a poorer copy.",
+   "The honest view treats imitation and invention not as opposites but as ends of a single process. We learn by copying, we mature by emulating, and only then, with the materials of the tradition absorbed, do we add something of our own. A work that merely *copied* its models is dead; one that *fabricated* everything from nothing is usually crude. The living work is the one that has digested its borrowings so thoroughly that what comes out, though made of old parts, is genuinely new."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The team worked for months to ___ the first result.",
+   "options": [
+    "carve",
+    "replicate",
+    "distort",
+    "invent"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Some birds can ___ human speech almost perfectly.",
+   "options": [
+    "carve",
+    "invent",
+    "distort",
+    "mimic"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Young players try to ___ the heroes they grew up watching.",
+   "options": [
+    "distort",
+    "fabricate",
+    "emulate",
+    "invent"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The critics found the film ___ and completely dull.",
+   "options": [
+    "derivative",
+    "improvised",
+    "ingenious",
+    "guaranteed"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She found an ___ way around a problem that stumped everyone.",
+   "options": [
+    "derivative",
+    "ingenious",
+    "redundant",
+    "utopian"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The whole story was ___; none of it had happened.",
+   "options": [
+    "functional",
+    "guaranteed",
+    "improvised",
+    "fabricated"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Her ___ speech, made up on the spot, moved the room.",
+   "options": [
+    "improvised",
+    "guaranteed",
+    "derivative",
+    "utopian"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Anger can ___ the way we remember an event.",
+   "options": [
+    "emulate",
+    "invent",
+    "distort",
+    "carve"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His ___ plan ignored how real people actually behave.",
+   "options": [
+    "guaranteed",
+    "utopian",
+    "improvised",
+    "derivative"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His handwriting was so messy it was ___.",
+   "options": [
+    "indecipherable",
+    "derivative",
+    "guaranteed",
+    "ingenious"
+   ],
+   "answer": 0
+  }
+ ]
+}

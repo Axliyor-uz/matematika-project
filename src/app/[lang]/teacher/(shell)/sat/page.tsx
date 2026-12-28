@@ -20,6 +20,7 @@ export default async function Page() {
       runBase={hub}
       resultBase={`${hub}/result`}
       diagnosisHref={`${hub}/diagnosis`}
+      vocabHref={`${hub}/vocab`}
     />
   );
 }

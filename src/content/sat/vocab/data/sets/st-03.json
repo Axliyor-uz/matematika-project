@@ -1,0 +1,420 @@
+{
+ "id": "st-03",
+ "part": "sat-words",
+ "set": 3,
+ "title": "Hunches, Guesses, and Theories",
+ "words": [
+  {
+   "id": "st-03-01",
+   "word": "Speculative",
+   "meaning": "Based on guessing, not facts.",
+   "example": "The reports about the deal were purely speculative.",
+   "form": "speculative",
+   "antonyms": [],
+   "synonyms": [
+    "uncertain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-02",
+   "word": "Presuppose",
+   "meaning": "To assume something is true before there is proof.",
+   "example": "The question presupposes that both sides are equal.",
+   "form": "presupposes",
+   "antonyms": [],
+   "synonyms": [
+    "assume"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-03",
+   "word": "Postulate",
+   "meaning": "To put forward an idea as a starting point.",
+   "example": "Scientists postulate that other planets may hold life.",
+   "form": "postulate",
+   "antonyms": [],
+   "synonyms": [
+    "propose",
+    "suggest"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-04",
+   "word": "Notional",
+   "meaning": "Existing only as an idea, not yet real.",
+   "example": "They set a notional deadline that no one enforced.",
+   "form": "notional",
+   "antonyms": [],
+   "synonyms": [
+    "imaginary"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-05",
+   "word": "Hypothetical",
+   "meaning": "Based on a situation that has not happened.",
+   "example": "The teacher gave a hypothetical example to explain it.",
+   "form": "hypothetical",
+   "antonyms": [],
+   "synonyms": [
+    "imagined"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-06",
+   "word": "Hypothesized",
+   "meaning": "Suggested as a possible explanation.",
+   "example": "She hypothesized that the heat had changed the result.",
+   "form": "hypothesized",
+   "antonyms": [],
+   "synonyms": [
+    "proposed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-07",
+   "word": "Estimated",
+   "meaning": "Worked out roughly, not exactly.",
+   "example": "The crowd was estimated at around five hundred.",
+   "form": "estimated",
+   "antonyms": [],
+   "synonyms": [
+    "approximate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-08",
+   "word": "Theoretical",
+   "meaning": "Based on ideas, not real experience.",
+   "example": "The benefits were only theoretical, never tested.",
+   "form": "theoretical",
+   "antonyms": [],
+   "synonyms": [
+    "abstract"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-09",
+   "word": "Infer",
+   "meaning": "To work out something from the facts you have.",
+   "example": "From the empty plates, she inferred they had eaten.",
+   "form": "inferred",
+   "antonyms": [],
+   "synonyms": [
+    "conclude",
+    "deduce"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-10",
+   "word": "Estimate",
+   "meaning": "To work out roughly how much or how many.",
+   "example": "Can you estimate how long the trip will take?",
+   "form": "estimate",
+   "antonyms": [],
+   "synonyms": [
+    "gauge"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-11",
+   "word": "Conjectures about",
+   "meaning": "Guesses formed without full proof.",
+   "example": "There were many conjectures about why she left.",
+   "form": "conjectures about",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-03-12",
+   "word": "Conjecture",
+   "meaning": "A guess made without enough proof.",
+   "example": "Without facts, his answer was pure conjecture.",
+   "form": "conjecture",
+   "antonyms": [],
+   "synonyms": [
+    "guess",
+    "speculation"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-13",
+   "word": "Idealize",
+   "meaning": "To picture something as better than it is.",
+   "example": "People often idealize the past and forget the hard parts.",
+   "form": "idealize",
+   "antonyms": [],
+   "synonyms": [
+    "romanticize"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-14",
+   "word": "Arduous",
+   "meaning": "Needing a lot of hard effort; very tiring.",
+   "example": "The climb was arduous, and some had to turn back.",
+   "form": "arduous",
+   "antonyms": [],
+   "synonyms": [
+    "gruelling",
+    "demanding"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-15",
+   "word": "Strenuous",
+   "meaning": "Needing a lot of energy or strength.",
+   "example": "Doctors warned against strenuous exercise for a week.",
+   "form": "strenuous",
+   "antonyms": [],
+   "synonyms": [
+    "taxing",
+    "demanding"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-16",
+   "word": "Satiable",
+   "meaning": "Able to be fully satisfied.",
+   "example": "The need for cheap housing proved satiable once enough was built.",
+   "form": "satiable",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-03-17",
+   "word": "Reserve",
+   "meaning": "To keep something for later use.",
+   "example": "The committee reserved its decision until the end.",
+   "form": "reserved",
+   "antonyms": [],
+   "synonyms": [
+    "hold",
+    "save"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-18",
+   "word": "Deserve",
+   "meaning": "To be worthy of something through your actions.",
+   "example": "After weeks of work, the team deserved to win.",
+   "form": "deserved",
+   "antonyms": [],
+   "synonyms": [
+    "merit",
+    "earn"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-19",
+   "word": "Animosities toward",
+   "meaning": "Strong, lasting feelings of dislike toward.",
+   "example": "Old animosities toward the rival town made teamwork hard.",
+   "form": "animosities toward",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-03-20",
+   "word": "Robust",
+   "meaning": "Strong and able to cope with hard conditions.",
+   "example": "The economy stayed robust despite the disruption.",
+   "form": "robust",
+   "antonyms": [],
+   "synonyms": [
+    "sturdy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-21",
+   "word": "Familiarize",
+   "meaning": "To make yourself well used to something.",
+   "example": "Take time to familiarize yourself with the tools.",
+   "form": "familiarize",
+   "antonyms": [],
+   "synonyms": [
+    "acquaint"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-03-22",
+   "word": "Affinity for",
+   "meaning": "A natural liking or pull toward something.",
+   "example": "She showed an early affinity for languages.",
+   "form": "affinity for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-03-23",
+   "word": "Untoward",
+   "meaning": "Unexpected and causing trouble.",
+   "example": "Nothing untoward happened during the visit.",
+   "form": "untoward",
+   "antonyms": [],
+   "synonyms": [
+    "unexpected"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-03-24",
+   "word": "Gaining on",
+   "meaning": "Getting closer to someone ahead of you.",
+   "example": "The second runner was gaining on the leader.",
+   "form": "gaining on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-03-25",
+   "word": "Reluctant",
+   "meaning": "Not wanting to do something; unwilling.",
+   "example": "She was reluctant to speak first.",
+   "form": "reluctant",
+   "antonyms": [],
+   "synonyms": [
+    "unwilling",
+    "hesitant"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Hunches, Guesses, and Theories",
+  "subtitle": "The difference between a wild guess and a tested idea",
+  "paragraphs": [
+   "Most of what we believe, we believe without certainty. We act on hunches, make educated guesses, and build theories that reach beyond what we can directly see. Far from being a weakness, this is how thought makes progress, but only if we stay honest about which of our beliefs are solid and which are merely a *conjecture*.",
+   "A guess is the rawest form of this. When you *estimate* the number of people in a crowded room, you are not counting; you are making a quick judgement that is roughly right but not exact. An *estimated* figure is useful precisely because it does not pretend to a precision it lacks. The trouble begins only when a guess forgets that it is one.",
+   "A step above a guess is a hypothesis, a proposed explanation offered to be tested. When a scientist *hypothesized* that a disease spread through water rather than air, that was not yet knowledge; it was a *hypothetical* claim, a *speculative* idea put forward so that it could be checked against the world. The value of a good hypothesis is that it is *theoretical* in the proper sense: it reaches past the present evidence, but in a way that can be confirmed or refuted.",
+   "Reasoning of this kind runs on inference. To *infer* is to reach a conclusion the evidence supports without stating it outright, the way a detective concludes from a muddy footprint that someone came in from the garden. Much of science and daily life is built from such inferences, and from a willingness to *postulate* something unseen, an atom, a motive, a cause, in order to explain what is seen.",
+   "The danger in all this is the hidden assumption. Every theory comes with things it quietly takes for granted, things it *presupposes* without arguing for them, and a conclusion is only as sound as the assumptions beneath it. A model that seems convincing may rest on a *notional* world, one that exists only in theory and matches the real one poorly. And there is always the temptation to *idealize*, to picture a situation as cleaner and simpler than it is because the tidy version is easier to reason about.",
+   "The mark of a careful thinker is not the avoidance of guesses and theories, which would leave almost nothing to think about. It is the habit of labelling them honestly: this I know, this I infer, this I merely *conjecture*. A belief held at the right strength, neither more nor less certain than its evidence allows, is worth a dozen confident ones built on *conjectures about* things no one has checked."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Without a calculator, she could only ___ the total, arriving at roughly two thousand.",
+   "options": [
+    "presuppose",
+    "estimate",
+    "postulate",
+    "idealize"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The idea was purely ___ at this stage; no one had tested it.",
+   "options": [
+    "arduous",
+    "strenuous",
+    "robust",
+    "speculative"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "From the wet umbrella by the door, we could ___ that it had been raining.",
+   "options": [
+    "reserve",
+    "infer",
+    "presuppose",
+    "idealize"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "To ___ a particle no one has seen is fine, if the theory can later be tested.",
+   "options": [
+    "reserve",
+    "deserve",
+    "postulate",
+    "familiarize"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Every argument ___ certain things without proving them.",
+   "options": [
+    "presupposes",
+    "infers",
+    "idealizes",
+    "estimates"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The plan looked perfect on paper because it described a ___ world.",
+   "options": [
+    "robust",
+    "notional",
+    "strenuous",
+    "untoward"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He tends to ___ his childhood, remembering it as happier than it was.",
+   "options": [
+    "idealize",
+    "infer",
+    "familiarize",
+    "postulate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Her conclusion was only a ___: an opinion formed without enough evidence.",
+   "options": [
+    "estimate",
+    "reserve",
+    "conjecture",
+    "affinity"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The treatment is still ___, studied in principle but not used on patients.",
+   "options": [
+    "reluctant",
+    "robust",
+    "arduous",
+    "theoretical"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Engineers ___ that the bridge fell from metal fatigue, then tested the idea.",
+   "options": [
+    "hypothesized",
+    "deserved",
+    "familiarized",
+    "reserved"
+   ],
+   "answer": 0
+  }
+ ]
+}

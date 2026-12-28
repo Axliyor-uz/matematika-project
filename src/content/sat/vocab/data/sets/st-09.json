@@ -1,0 +1,420 @@
+{
+ "id": "st-09",
+ "part": "sat-words",
+ "set": 9,
+ "title": "How We Praise and How We Blame",
+ "words": [
+  {
+   "id": "st-09-01",
+   "word": "Denigrate",
+   "meaning": "To speak badly of someone in an unfair way.",
+   "example": "He tried to denigrate her work in front of the team.",
+   "form": "denigrate",
+   "antonyms": [],
+   "synonyms": [
+    "belittle"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-02",
+   "word": "Lambaste",
+   "meaning": "To criticize someone very harshly and openly.",
+   "example": "The film was lambasted for its weak story.",
+   "form": "lambasted",
+   "antonyms": [],
+   "synonyms": [
+    "attack"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-03",
+   "word": "Commended",
+   "meaning": "Praised in an official or formal way.",
+   "example": "The firefighter was commended for his bravery.",
+   "form": "commended",
+   "antonyms": [],
+   "synonyms": [
+    "praised"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-04",
+   "word": "Blamed",
+   "meaning": "Held responsible for something that went wrong.",
+   "example": "The driver was blamed for the crash.",
+   "form": "blamed",
+   "antonyms": [],
+   "synonyms": [
+    "accused"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-05",
+   "word": "Applauded",
+   "meaning": "Praised or welcomed, often by clapping.",
+   "example": "The plan was applauded by health workers.",
+   "form": "applauded",
+   "antonyms": [],
+   "synonyms": [
+    "praised"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-06",
+   "word": "Vindicate",
+   "meaning": "To clear someone of blame or doubt.",
+   "example": "The new evidence will vindicate the man wrongly jailed.",
+   "form": "vindicate",
+   "antonyms": [],
+   "synonyms": [
+    "clear"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-07",
+   "word": "Prescribed",
+   "meaning": "Officially advised or ordered as a course of action.",
+   "example": "The doctor prescribed two weeks of rest.",
+   "form": "prescribed",
+   "antonyms": [],
+   "synonyms": [
+    "advised"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-08",
+   "word": "Praise",
+   "meaning": "To express strong approval of someone or something.",
+   "example": "She was careful not to praise one child over the others.",
+   "form": "praise",
+   "antonyms": [],
+   "synonyms": [
+    "compliment"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-09",
+   "word": "Malign",
+   "meaning": "To say harmful, untrue things about someone.",
+   "example": "The report showed they had set out to malign her.",
+   "form": "malign",
+   "antonyms": [],
+   "synonyms": [
+    "slander"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-10",
+   "word": "Irreproachable",
+   "meaning": "So good that no fault can be found.",
+   "example": "His conduct was irreproachable throughout the trial.",
+   "form": "irreproachable",
+   "antonyms": [],
+   "synonyms": [
+    "faultless"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-11",
+   "word": "Disparage",
+   "meaning": "To suggest someone or something has little worth.",
+   "example": "He was quick to disparage ideas that were not his own.",
+   "form": "disparage",
+   "antonyms": [],
+   "synonyms": [
+    "belittle"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-12",
+   "word": "Denounce",
+   "meaning": "To say openly and strongly that something is wrong.",
+   "example": "The leader was denounced by his own party.",
+   "form": "denounced",
+   "antonyms": [],
+   "synonyms": [
+    "condemn"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-13",
+   "word": "Decried",
+   "meaning": "Openly and strongly criticized.",
+   "example": "The new law was decried as an attack on free speech.",
+   "form": "decried",
+   "antonyms": [],
+   "synonyms": [
+    "condemned"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-14",
+   "word": "Culpability",
+   "meaning": "The degree to which someone is to blame.",
+   "example": "The inquiry set out each person’s culpability.",
+   "form": "culpability",
+   "antonyms": [],
+   "synonyms": [
+    "blame"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-15",
+   "word": "Congratulating",
+   "meaning": "Praising someone for success or good luck.",
+   "example": "He spent the evening congratulating the winning team.",
+   "form": "congratulating",
+   "antonyms": [],
+   "synonyms": [
+    "praising"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-16",
+   "word": "Celebrate",
+   "meaning": "To mark a happy event or success.",
+   "example": "The town gathered to celebrate the good harvest.",
+   "form": "celebrate",
+   "antonyms": [],
+   "synonyms": [
+    "honour"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-17",
+   "word": "Appraise",
+   "meaning": "To judge the value or quality of something.",
+   "example": "An expert was hired to appraise the painting.",
+   "form": "appraise",
+   "antonyms": [],
+   "synonyms": [
+    "assess"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-18",
+   "word": "Acclaim",
+   "meaning": "Strong public praise.",
+   "example": "The novel won wide acclaim and sold millions.",
+   "form": "acclaim",
+   "antonyms": [],
+   "synonyms": [
+    "praise"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-19",
+   "word": "Sincerity",
+   "meaning": "The quality of being honest and genuine.",
+   "example": "People could feel the sincerity in her apology.",
+   "form": "sincerity",
+   "antonyms": [],
+   "synonyms": [
+    "honesty"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-20",
+   "word": "Counterfactual",
+   "meaning": "About what might have happened but did not.",
+   "example": "What if the vote had gone the other way is counterfactual.",
+   "form": "counterfactual",
+   "antonyms": [],
+   "synonyms": [
+    "hypothetical"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-21",
+   "word": "Efficacy",
+   "meaning": "The power to produce the result you want.",
+   "example": "The trials showed the high efficacy of the new drug.",
+   "form": "efficacy",
+   "antonyms": [],
+   "synonyms": [
+    "effectiveness"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-22",
+   "word": "Profound",
+   "meaning": "Very deep in meaning or effect.",
+   "example": "The news had a profound effect on the whole town.",
+   "form": "profound",
+   "antonyms": [],
+   "synonyms": [
+    "deep"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-23",
+   "word": "Discretion",
+   "meaning": "Good judgement about what to say or keep private.",
+   "example": "The doctor handled the matter with great discretion.",
+   "form": "discretion",
+   "antonyms": [],
+   "synonyms": [
+    "tact"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-09-24",
+   "word": "Adroit",
+   "meaning": "Clever and skilled, especially in hard situations.",
+   "example": "She was adroit at calming a tense room.",
+   "form": "adroit",
+   "antonyms": [],
+   "synonyms": [
+    "skilful"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-09-25",
+   "word": "Gauche",
+   "meaning": "Rude or awkward in a social situation.",
+   "example": "It was gauche to ask the price in front of everyone.",
+   "form": "gauche",
+   "antonyms": [],
+   "synonyms": [
+    "awkward"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "How We Praise and How We Blame",
+  "subtitle": "The many ways we raise people up and pull them down",
+  "paragraphs": [
+   "Human beings cannot stop judging one another, and most of that judgement comes out as praise or blame. We *commend* the people we admire and *denounce* the ones we condemn, and a surprising amount of language exists for nothing but these two acts. Learning the shades of that language is learning to think more carefully about approval and disapproval themselves.",
+   "Praise has its own ladder. To *praise* someone is the plain form; to *commend* them is to do so formally, often in public; to *applaud* an action is to mark approval openly, and *acclaim* is praise on the largest scale, the enthusiastic approval of a crowd. We *celebrate* achievements and spend a good deal of effort *congratulating* one another, and most of this is harmless and good. The danger in praise is only that it can be hollow, given to flatter rather than to reflect real worth. Blame is a richer and more dangerous vocabulary. To *blame* someone is to hold them responsible; how much they are truly responsible is their *culpability*, and honest judgement tries to measure it fairly. But blame slides easily into something uglier. To *disparage* a person is to belittle them, to make them seem of little worth; to *denigrate* them is to attack their character; to *malign* someone is worse still, to spread harmful untruths. At the extreme, to *lambaste* is to attack with real ferocity, and a crowd that has *decried* someone can do lasting damage whether the charge was fair or not. Between fair and unfair judgement sits the quiet work of appraisal. To *appraise* something is to weigh its worth honestly, neither inflating it nor running it down, and this is harder than either praise or blame because it resists the pull toward a verdict. Most people find it easier to love or to condemn than to assess.",
+   "Sometimes blame is later shown to be wrong, and the accused is *vindicated*, cleared of a fault they never had. These moments matter, because they remind us that judgement is fallible. The person everyone condemned last year may turn out to have been *irreproachable* all along, and the crowd that was so sure of itself is rarely as quick to apologise as it was to accuse.",
+   "The lesson is a kind of humility. Praise and blame are powerful, and they are cheap. Before joining either chorus, it is worth asking whether the judgement has been earned, or whether we are simply enjoying the easy pleasure of approving and condemning."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The committee did not just criticize the plan; they ___ it point by point.",
+   "options": [
+    "applauded",
+    "lambasted",
+    "commended",
+    "appraised"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "After the rescue, the crew was publicly ___ by the coastguard.",
+   "options": [
+    "decried",
+    "maligned",
+    "denounced",
+    "commended"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The degree of ___ was set out so no one could claim to be innocent.",
+   "options": [
+    "culpability",
+    "sincerity",
+    "acclaim",
+    "discretion"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Speaking about a colleague’s pay in front of everyone was seen as ___.",
+   "options": [
+    "prescribed",
+    "irreproachable",
+    "gauche",
+    "profound"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The new evidence fully ___ her, and the case was dismissed.",
+   "options": [
+    "lambasted",
+    "vindicated",
+    "disparaged",
+    "maligned"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He was remarkably ___ at calming a tense room with one question.",
+   "options": [
+    "adroit",
+    "profound",
+    "prescribed",
+    "gauche"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Guessing what would have happened had they not merged is purely ___.",
+   "options": [
+    "profound",
+    "counterfactual",
+    "sincere",
+    "prescribed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The discovery had a ___ effect, overturning a century of belief.",
+   "options": [
+    "gauche",
+    "counterfactual",
+    "profound",
+    "prescribed"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "She handled the private complaint with great ___.",
+   "options": [
+    "discretion",
+    "sincerity",
+    "acclaim",
+    "efficacy"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The union voted to ___ the deal as a betrayal of the workers.",
+   "options": [
+    "applaud",
+    "commend",
+    "celebrate",
+    "denounce"
+   ],
+   "answer": 3
+  }
+ ]
+}

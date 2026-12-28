@@ -1,0 +1,419 @@
+{
+ "id": "st-04",
+ "part": "sat-words",
+ "set": 4,
+ "title": "Ulug’bek and the Measured Sky",
+ "words": [
+  {
+   "id": "st-04-01",
+   "word": "Scrutiny",
+   "meaning": "Close and careful attention.",
+   "example": "The spending came under close scrutiny.",
+   "form": "scrutiny",
+   "antonyms": [],
+   "synonyms": [
+    "inspection"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-02",
+   "word": "Scrutinize",
+   "meaning": "To examine very carefully.",
+   "example": "The inspector scrutinized every page.",
+   "form": "scrutinized",
+   "antonyms": [],
+   "synonyms": [
+    "examine"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-03",
+   "word": "Rigor",
+   "meaning": "Careful, strict, and exact work.",
+   "example": "The test was designed with great rigor.",
+   "form": "rigor",
+   "antonyms": [],
+   "synonyms": [
+    "thoroughness"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-04",
+   "word": "Meticulous",
+   "meaning": "Very careful about small details.",
+   "example": "She was meticulous in her work, checking every detail.",
+   "form": "meticulous",
+   "antonyms": [],
+   "synonyms": [
+    "thorough"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-05",
+   "word": "Examined",
+   "meaning": "Looked at closely and carefully.",
+   "example": "The data was examined by three teams.",
+   "form": "examined",
+   "antonyms": [],
+   "synonyms": [
+    "inspected"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-06",
+   "word": "Scrupulous",
+   "meaning": "Careful to do everything correctly and honestly.",
+   "example": "She was scrupulous about checking every figure.",
+   "form": "scrupulous",
+   "antonyms": [],
+   "synonyms": [
+    "careful"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-07",
+   "word": "Examination",
+   "meaning": "A close and careful study of something.",
+   "example": "A careful examination found several errors.",
+   "form": "examination",
+   "antonyms": [],
+   "synonyms": [
+    "study"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-08",
+   "word": "Exactitude",
+   "meaning": "The quality of being completely precise.",
+   "example": "The tools measured with great exactitude.",
+   "form": "exactitude",
+   "antonyms": [],
+   "synonyms": [
+    "precision"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-09",
+   "word": "Exhaustive",
+   "meaning": "Covering every detail; very complete.",
+   "example": "They made an exhaustive search of the house.",
+   "form": "exhaustive",
+   "antonyms": [],
+   "synonyms": [
+    "thorough"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-10",
+   "word": "Calibrate",
+   "meaning": "To set a tool so it measures correctly.",
+   "example": "He calibrated the scales before weighing.",
+   "form": "calibrated",
+   "antonyms": [],
+   "synonyms": [
+    "adjust"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-11",
+   "word": "Approximate",
+   "meaning": "Nearly but not exactly correct.",
+   "example": "Give me an approximate time for your arrival.",
+   "form": "approximate",
+   "antonyms": [],
+   "synonyms": [
+    "rough"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-12",
+   "word": "Analyses",
+   "meaning": "Detailed studies of something.",
+   "example": "Several analyses gave the same result.",
+   "form": "analyses",
+   "antonyms": [],
+   "synonyms": [
+    "studies"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-13",
+   "word": "Vigilance",
+   "meaning": "Careful watching for danger or problems.",
+   "example": "Constant vigilance is needed in food safety.",
+   "form": "vigilance",
+   "antonyms": [],
+   "synonyms": [
+    "watchfulness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-14",
+   "word": "Untenable",
+   "meaning": "Impossible to defend or keep up.",
+   "example": "His position became untenable and he resigned.",
+   "form": "untenable",
+   "antonyms": [],
+   "synonyms": [
+    "indefensible"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-15",
+   "word": "Undiscerning",
+   "meaning": "Not able to notice differences in quality.",
+   "example": "An undiscerning reader misses the small clues.",
+   "form": "undiscerning",
+   "antonyms": [],
+   "synonyms": [
+    "uncritical"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-16",
+   "word": "Safeguards",
+   "meaning": "Rules or measures that protect against harm.",
+   "example": "New safeguards were added to protect the data.",
+   "form": "safeguards",
+   "antonyms": [],
+   "synonyms": [
+    "protections"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-17",
+   "word": "Reflected",
+   "meaning": "Showed clearly; or thought deeply.",
+   "example": "The results reflected months of careful work.",
+   "form": "reflected",
+   "antonyms": [],
+   "synonyms": [
+    "showed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-18",
+   "word": "Recalibrate",
+   "meaning": "To adjust or correct something again.",
+   "example": "They had to recalibrate the tools after the error.",
+   "form": "recalibrate",
+   "antonyms": [],
+   "synonyms": [
+    "readjust"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-19",
+   "word": "Proxy for",
+   "meaning": "Something used to stand in for another thing.",
+   "example": "Test scores are often a proxy for ability.",
+   "form": "proxy for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-04-20",
+   "word": "Measure",
+   "meaning": "To find the size or amount of something.",
+   "example": "Use the ruler to measure each piece.",
+   "form": "measure",
+   "antonyms": [],
+   "synonyms": [
+    "gauge"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-21",
+   "word": "Locate",
+   "meaning": "To find the exact place of something.",
+   "example": "They used signals to locate the lost boat.",
+   "form": "locate",
+   "antonyms": [],
+   "synonyms": [
+    "find",
+    "pinpoint"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-22",
+   "word": "Knowledgeable (about)",
+   "meaning": "Knowing a lot about a subject.",
+   "example": "She is very knowledgeable about local history.",
+   "form": "knowledgeable",
+   "antonyms": [],
+   "synonyms": [
+    "well-informed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-23",
+   "word": "Inestimable",
+   "meaning": "Too great or valuable to be measured.",
+   "example": "The old letters were of inestimable value.",
+   "form": "inestimable",
+   "antonyms": [],
+   "synonyms": [
+    "incalculable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-04-24",
+   "word": "Embellished",
+   "meaning": "Made more interesting by adding extra details.",
+   "example": "He had embellished the story over the years.",
+   "form": "embellished",
+   "antonyms": [],
+   "synonyms": [
+    "exaggerated"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-04-25",
+   "word": "Elaborate",
+   "meaning": "Having many careful details; complex.",
+   "example": "The architect drew up an elaborate plan.",
+   "form": "elaborate",
+   "antonyms": [],
+   "synonyms": [
+    "detailed"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Ulug’bek and the Measured Sky",
+  "subtitle": "How one prince measured the heavens by hand, and what precision costs",
+  "paragraphs": [
+   "Six hundred years ago, in Samarkand, a prince built a machine for measuring the sky. Ulug’bek was the grandson of the conqueror Timur, but he cared less for war than for the stars, and what he left behind was not territory but a number: the length of the year, worked out so carefully that he was wrong by less than a minute. To see how a man without a telescope came so close, you have to understand what it means to *measure* something with real *rigor*.",
+   "His observatory was a building shaped around one enormous instrument, a curved stone arc set into the ground and rising three storeys high. The larger such an arc, the finer the scale that can be marked on it, and the greater the *exactitude* with which a star’s position can be fixed. With it, Ulug’bek and his astronomers could *locate* a star and record where it sat with a precision no one else in the world had reached.",
+   "What made the work serious was the habit of mind behind it. Every observation was *examined* and then *scrutinized* again, checked against earlier records and repeated on later nights, because a single careless reading could spoil the result. The astronomers were *meticulous* to a degree rare in any age and *scrupulous* about the smallest error, bringing to their measurements a *vigilance* that treated every figure as doubtful until it had been confirmed many times.",
+   "The great product of the observatory was a star catalogue, an *exhaustive* list of more than a thousand stars with their positions recorded. It was not copied from the old Greek tables but freshly worked out; where the ancient figures were merely *approximate*, Ulug’bek’s team set out to *recalibrate* them against their own observations. To do this they first had to *calibrate* the instrument itself against known points in the sky, correcting it patiently until its readings could be trusted. The resulting *analyses* were so accurate that European astronomers were still using these tables two centuries later, long after the observatory had been pulled down and its site forgotten. It was rediscovered only a century ago, the great stone arc still buried in the hillside where it was built. The lesson is not really about astronomy. It is about what *rigor* costs and what it buys. Ulug’bek’s figures were *inestimable* in value precisely because they were earned the hard way, through patient care rather than clever guessing. A *man knowledgeable* about the sky was common enough in his time. A man who insisted on measuring it, and measuring it again, until the numbers were as exact as human hands could make them, was rare, and that is why his name is still attached to the stars."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Once the new evidence appeared, his claim that he knew nothing became ___.",
+   "options": [
+    "untenable",
+    "elaborate",
+    "approximate",
+    "exhaustive"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The surgeon was ___ at every step, re-checking instruments already confirmed.",
+   "options": [
+    "exhaustive",
+    "knowledgeable",
+    "meticulous",
+    "approximate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The letters found in the vault were of ___ value to historians.",
+   "options": [
+    "elaborate",
+    "approximate",
+    "exhaustive",
+    "inestimable"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The story was true at heart, but he had ___ several details over the years.",
+   "options": [
+    "reflected",
+    "embellished",
+    "examined",
+    "scrutinized"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Constant ___ is needed in a food lab, where a small error can cause harm.",
+   "options": [
+    "vigilance",
+    "exactitude",
+    "scrutiny",
+    "rigor"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A specialist was brought in to ___ the documents for any changes.",
+   "options": [
+    "locate",
+    "scrutinize",
+    "calibrate",
+    "recalibrate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "After an ___ search covering every room, the officers found nothing.",
+   "options": [
+    "approximate",
+    "elaborate",
+    "exhaustive",
+    "untenable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "An ___ figure will do for now; we just need a rough sense of the cost.",
+   "options": [
+    "untenable",
+    "approximate",
+    "exhaustive",
+    "elaborate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "After several wrong readings, the technician stopped to ___ the machine.",
+   "options": [
+    "locate",
+    "reflect",
+    "scrutinize",
+    "recalibrate"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Only an ___ reader would miss how slowly the author reveals the truth.",
+   "options": [
+    "undiscerning",
+    "exhaustive",
+    "elaborate",
+    "approximate"
+   ],
+   "answer": 0
+  }
+ ]
+}

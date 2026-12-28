@@ -1,0 +1,417 @@
+{
+ "id": "st-21",
+ "part": "sat-words",
+ "set": 21,
+ "title": "Too Much and Too Little",
+ "words": [
+  {
+   "id": "st-21-01",
+   "word": "Deficient",
+   "meaning": "Lacking the amount that is needed.",
+   "example": "A diet deficient in iron was once common.",
+   "form": "deficient",
+   "antonyms": [],
+   "synonyms": [
+    "lacking"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-02",
+   "word": "Copious",
+   "meaning": "Present in large amounts; plentiful.",
+   "example": "She took copious notes during the lecture.",
+   "form": "copious",
+   "antonyms": [],
+   "synonyms": [
+    "abundant"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-03",
+   "word": "Superficial",
+   "meaning": "On the surface only; lacking depth.",
+   "example": "The reform was superficial, a new name and nothing more.",
+   "form": "superficial",
+   "antonyms": [],
+   "synonyms": [
+    "shallow"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-04",
+   "word": "Static",
+   "meaning": "Showing no movement or change.",
+   "example": "The market looked static for weeks.",
+   "form": "static",
+   "antonyms": [],
+   "synonyms": [
+    "fixed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-05",
+   "word": "Shallowness",
+   "meaning": "A lack of depth in thought or feeling.",
+   "example": "Behind the effects, critics found only shallowness.",
+   "form": "shallowness",
+   "antonyms": [],
+   "synonyms": [
+    "emptiness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-06",
+   "word": "Quintessential",
+   "meaning": "The most perfect, typical example of something.",
+   "example": "The crow is a quintessential survivor.",
+   "form": "quintessential",
+   "antonyms": [],
+   "synonyms": [
+    "ideal"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-07",
+   "word": "Profusion",
+   "meaning": "A large, rich supply of something.",
+   "example": "After rain the desert shows a profusion of flowers.",
+   "form": "profusion",
+   "antonyms": [],
+   "synonyms": [
+    "abundance"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-08",
+   "word": "Paucity",
+   "meaning": "A very small or short supply.",
+   "example": "A paucity of sources forced historians to guess.",
+   "form": "paucity",
+   "antonyms": [],
+   "synonyms": [
+    "scarcity"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-09",
+   "word": "Nonchalance",
+   "meaning": "A calm, casual manner showing no worry.",
+   "example": "He took the news with studied nonchalance.",
+   "form": "nonchalance",
+   "antonyms": [],
+   "synonyms": [
+    "composure"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-10",
+   "word": "Ineffectual",
+   "meaning": "Failing to produce any real effect.",
+   "example": "The warnings proved ineffectual against the regime.",
+   "form": "ineffectual",
+   "antonyms": [],
+   "synonyms": [
+    "ineffective"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-11",
+   "word": "Indistinct",
+   "meaning": "Not clear; hard to make out.",
+   "example": "In the fog the coast was indistinct.",
+   "form": "indistinct",
+   "antonyms": [],
+   "synonyms": [
+    "blurry"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-12",
+   "word": "Impolitely",
+   "meaning": "In a rude way.",
+   "example": "He interrupted impolitely, speaking over the expert.",
+   "form": "impolitely",
+   "antonyms": [],
+   "synonyms": [
+    "rudely"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-13",
+   "word": "Gratuitous",
+   "meaning": "More than needed, included without reason.",
+   "example": "The film’s gratuitous violence numbed rather than shocked.",
+   "form": "gratuitous",
+   "antonyms": [],
+   "synonyms": [
+    "uncalled for"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-14",
+   "word": "Fecundity",
+   "meaning": "The power to produce a lot of growth or output.",
+   "example": "The delta’s fecundity fed an empire.",
+   "form": "fecundity",
+   "antonyms": [],
+   "synonyms": [
+    "fertility"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-15",
+   "word": "Exemplar",
+   "meaning": "A perfect example of something.",
+   "example": "The hall stands as an exemplar of the style.",
+   "form": "exemplar",
+   "antonyms": [],
+   "synonyms": [
+    "model"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-16",
+   "word": "Epitomize",
+   "meaning": "To be the most typical example of something.",
+   "example": "The cramped flat came to epitomize the inequality.",
+   "form": "epitomize",
+   "antonyms": [],
+   "synonyms": [
+    "embody"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-17",
+   "word": "Emblematic of",
+   "meaning": "Serving as a clear symbol of something larger.",
+   "example": "The rusted factory became emblematic of the town’s decline.",
+   "form": "emblematic of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-21-18",
+   "word": "Distrusted",
+   "meaning": "Regarded with suspicion.",
+   "example": "The new currency was distrusted from the start.",
+   "form": "distrusted",
+   "antonyms": [],
+   "synonyms": [
+    "doubted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-19",
+   "word": "Desultory",
+   "meaning": "Lacking purpose; jumping from one thing to another with no plan.",
+   "example": "His reading was desultory, an article here, a chapter there.",
+   "form": "desultory",
+   "antonyms": [],
+   "synonyms": [
+    "aimless"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-20",
+   "word": "Dearth",
+   "meaning": "A shortage of something needed.",
+   "example": "A dearth of trained nurses limited the ward.",
+   "form": "dearth",
+   "antonyms": [],
+   "synonyms": [
+    "shortage"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-21",
+   "word": "Clumsily",
+   "meaning": "In a way that lacks skill or care.",
+   "example": "The key clause was clumsily worded and open to dispute.",
+   "form": "clumsily",
+   "antonyms": [],
+   "synonyms": [
+    "awkwardly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-22",
+   "word": "Cited",
+   "meaning": "Mentioned as an example or evidence.",
+   "example": "The ruling cited a case from a century earlier.",
+   "form": "cited",
+   "antonyms": [],
+   "synonyms": [
+    "quoted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-21-23",
+   "word": "Apathy toward",
+   "meaning": "A lack of interest or concern for something.",
+   "example": "Apathy toward local votes hands power to a small group.",
+   "form": "Apathy toward",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-21-24",
+   "word": "Amorphous",
+   "meaning": "Without a clear shape or structure.",
+   "example": "Public anger was real but amorphous, with no leader.",
+   "form": "amorphous",
+   "antonyms": [],
+   "synonyms": [
+    "shapeless"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-21-25",
+   "word": "Abundant",
+   "meaning": "Present in large amounts.",
+   "example": "Geothermal heat is abundant in Iceland.",
+   "form": "abundant",
+   "antonyms": [],
+   "synonyms": [
+    "plentiful"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Too Much and Too Little",
+  "subtitle": "The two directions of the wrong amount, and why both cause trouble",
+  "paragraphs": [
+   "Most problems of quantity are problems of the wrong amount, and the wrong amount comes in two directions. There can be too little of a thing, or too much, and a surprising number of difficulties in life and economics come from failing to notice which problem you actually have. The words for plenty and for shortage are worth holding clearly apart.",
+   "Shortage is the more obvious trouble. When something is *deficient*, there is less of it than is needed, and a *paucity* or a *dearth* of some necessary thing, water, money, skilled workers, sets a hard limit on what can be done. Scarcity concentrates the mind; it forces choices, because not everything can be had at once.",
+   "But abundance brings its own problems, less obvious and often worse. When a thing exists in *profusion*, in *copious* supply, it tends to be valued less and used carelessly, which is why the most *abundant* resources are so often the most wasted. A land of great *fecundity*, able to produce far more than it needs, may grow careless in a way a harder land never could. The Aral Sea, in an earlier set, is exactly this: water that seemed endless, spent freely until it was gone. Too much can also mean too much of the wrong kind, a profusion of the *superficial* crowding out the few things of depth.",
+   "There is a deeper point about value. Scarcity and abundance are not only facts about quantity; they shape how we treat things. We guard what is rare and squander what is plentiful, almost regardless of which actually matters more. Air is worth more to us than gold, yet we pay nothing for it, because it is everywhere. The price of a thing tracks its scarcity, not its worth, and confusing the two is a common and costly error.",
+   "The practical wisdom is to ask, of any resource, not just whether there is enough but whether the amount is being read correctly. A shortage treated as plenty leads to ruin; plenty treated as shortage leads to needless hoarding and fear. Seeing clearly whether you face too much or too little, and acting on the answer rather than on habit, is most of what good management of any resource requires."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A ___ of direct evidence forced historians to rely on inference.",
+   "options": [
+    "nonchalance",
+    "paucity",
+    "profusion",
+    "fecundity"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The derelict tower came to ___ the region’s wider decline.",
+   "options": [
+    "distrust",
+    "display",
+    "epitomize",
+    "cite"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He accepted the award with studied ___, as if it meant nothing.",
+   "options": [
+    "nonchalance",
+    "fecundity",
+    "paucity",
+    "shallowness"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The opposition’s anger was real but ___, with no leader or plan.",
+   "options": [
+    "gratuitous",
+    "desultory",
+    "quintessential",
+    "amorphous"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The warning from the body proved ___; the regime ignored it.",
+   "options": [
+    "copious",
+    "ineffectual",
+    "deficient",
+    "indistinct"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The slow summer afternoon felt like the ___ English experience.",
+   "options": [
+    "copious",
+    "gratuitous",
+    "quintessential",
+    "desultory"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The action scene added nothing; it was pure ___ spectacle.",
+   "options": [
+    "gratuitous",
+    "superficial",
+    "static",
+    "indistinct"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A ___ of trained pilots, not aircraft, stopped the airline expanding.",
+   "options": [
+    "nonchalance",
+    "dearth",
+    "fecundity",
+    "profusion"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His preparation was ___, a chapter one day, a quiz the next.",
+   "options": [
+    "static",
+    "superficial",
+    "quintessential",
+    "desultory"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The restored hall was held up as an ___ of careful conservation.",
+   "options": [
+    "exemplar",
+    "dearth",
+    "shallowness",
+    "profusion"
+   ],
+   "answer": 0
+  }
+ ]
+}

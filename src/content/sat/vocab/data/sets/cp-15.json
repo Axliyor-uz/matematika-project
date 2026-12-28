@@ -1,0 +1,438 @@
+{
+ "id": "cp-15",
+ "part": "college-panda",
+ "set": 15,
+ "title": "The Breath of Life: Decoding Cellular Respiration",
+ "words": [
+  {
+   "id": "cp-15-01",
+   "word": "Mundane",
+   "meaning": "Ordinary and dull",
+   "example": "His weekend was filled with mundane tasks like laundry and grocery shopping, nothing exciting at all.",
+   "form": "mundane",
+   "antonyms": [
+    "Exciting",
+    "Extraordinary"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-02",
+   "word": "Spur",
+   "meaning": "To encourage an activity or development, to cause something to develop faster",
+   "example": "The coach’s pep talk spurred the team to play their best and win the championship",
+   "form": "spurred",
+   "antonyms": [
+    "Discourage",
+    "Hinder"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-03",
+   "word": "Sentinel",
+   "meaning": "A guard whose job is to stand and keep watch",
+   "example": "The sentinel stood at the castle gates, alert for any signs of danger.",
+   "form": "sentinel",
+   "antonyms": [
+    "Intruder",
+    "Offender"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-04",
+   "word": "Convey",
+   "meaning": "To make (an idea or feeling) known or understandable to someone; to communicate",
+   "example": "He struggled to convey his gratitude, finally settling on a heartfelt thank-you note.",
+   "form": "convey",
+   "antonyms": [
+    "Conceal",
+    "Muddle"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-05",
+   "word": "Render",
+   "meaning": "To cause someone or something to be in a particular state",
+   "example": "The artist’s skillful painting rendered the scene so lifelike it felt like you could step into it.",
+   "form": "rendered",
+   "antonyms": [
+    "Destroy",
+    "Diminish"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-06",
+   "word": "Manifest",
+   "meaning": "To show something clearly, through signs or actions",
+   "example": "Her nervousness manifested in her shaky hands as she prepared for the presentation.",
+   "form": "manifested",
+   "antonyms": [
+    "Hide",
+    "Conceal"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-07",
+   "word": "Continuum",
+   "meaning": "A continuous sequence; a range",
+   "example": "Emotions exist on a continuum, with happiness at one end and sadness at the other.",
+   "form": "continuum",
+   "antonyms": [
+    "Fragment",
+    "Interruption"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-08",
+   "word": "Redress",
+   "meaning": "To correct a wrong",
+   "example": "The company offered free repairs to redress the problems caused by their faulty products.",
+   "form": "redress",
+   "antonyms": [
+    "Worsen",
+    "Aggravate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-09",
+   "word": "Underscore",
+   "meaning": "To emphasize the importance of something",
+   "example": "The teacher underscored the importance of studying, reminding students that the final exam was only a week away.",
+   "form": "underscored",
+   "antonyms": [
+    "Downplay",
+    "Diminish"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-10",
+   "word": "Enfeeble",
+   "meaning": "To make someone or something very weak",
+   "example": "The long illness enfeebled him so much that even walking across the room was exhausting.",
+   "form": "enfeebled",
+   "antonyms": [
+    "Strengthen",
+    "Energize"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-11",
+   "word": "Disdain",
+   "meaning": "Dislike of someone or something that one feels does not deserve respect",
+   "example": "He looked at the broken-down car with disdain, refusing to even consider buying it.",
+   "form": "disdain",
+   "antonyms": [
+    "Respect",
+    "Admiration"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-12",
+   "word": "Flatter",
+   "meaning": "To praise someone in order to please him or her",
+   "example": "The employee tried to flatter the boss with compliments, hoping to get a promotion.",
+   "form": "flatter",
+   "antonyms": [
+    "Criticize",
+    "Insult"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-13",
+   "word": "Posterity",
+   "meaning": "All future generations of people",
+   "example": "The founding fathers made decisions that would affect posterity, ensuring freedom for future generations.",
+   "form": "posterity",
+   "antonyms": [
+    "Ancestors",
+    "Forefathers"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-14",
+   "word": "Sustain",
+   "meaning": "To strengthen or support; to keep alive",
+   "example": "The trees sustained the village by providing food, shelter, and medicine for generations.",
+   "form": "sustained",
+   "antonyms": [
+    "Harm",
+    "Weaken"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-15",
+   "word": "Sheer",
+   "meaning": "1) Not mixed with anything else; pure or complete 2) Very large",
+   "example": "The sheer size of the mountain left everyone speechless as they began the long climb.",
+   "form": "sheer",
+   "antonyms": [
+    "Partial",
+    "Mixed"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-16",
+   "word": "Assess",
+   "meaning": "To judge the quality or importance of something",
+   "example": "The coach carefully assessed each player’s performance before making the final team selection",
+   "form": "assessed",
+   "antonyms": [
+    "Ignore",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-17",
+   "word": "Artisan",
+   "meaning": "A person who does skilled work with his or her hands",
+   "example": "The artisan crafted beautiful, handmade pottery that was admired by everyone at the market.",
+   "form": "artisan",
+   "antonyms": [
+    "Amateur",
+    "Novice"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-18",
+   "word": "Subtle",
+   "meaning": "Not loud, bright, noticeable, or obvious",
+   "example": "The subtle hint of lemon in the dish added a refreshing flavor without overpowering the other ingredients",
+   "form": "subtle",
+   "antonyms": [
+    "Obvious",
+    "Blatant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-19",
+   "word": "Repudiate",
+   "meaning": "To refuse to accept something or someone; to reject",
+   "example": "He repudiated the false accusations, providing evidence that proved his innocence.",
+   "form": "repudiated",
+   "antonyms": [
+    "Accept",
+    "Embrace"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-20",
+   "word": "Meander",
+   "meaning": "To follow a route that is not straight or direct",
+   "example": "The river meandered through the valley, twisting and turning before reaching the ocean",
+   "form": "meandered",
+   "antonyms": [
+    "Rush",
+    "Go straight"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-21",
+   "word": "Effectual",
+   "meaning": "Successful in producing the intended results",
+   "example": "His effectual leadership helped the company grow faster than anyone expected.",
+   "form": "effectual",
+   "antonyms": [
+    "Ineffective",
+    "Useless"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-22",
+   "word": "Meager",
+   "meaning": "Very small in amount or number",
+   "example": "The meager portion of food left everyone still feeling hungry after dinner",
+   "form": "meager",
+   "antonyms": [
+    "Abundant",
+    "Plentiful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-23",
+   "word": "Tedious",
+   "meaning": "Boring, slow, and tiring",
+   "example": "Sorting through the paperwork was a tedious task, but it had to be done.",
+   "form": "tedious",
+   "antonyms": [
+    "Exciting",
+    "Engaging"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-24",
+   "word": "Calibrate",
+   "meaning": "To carefully measure or adjust",
+   "example": "The technician calibrated the machine to ensure it worked accurately",
+   "form": "calibrated",
+   "antonyms": [
+    "Disorganize",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-15-25",
+   "word": "Potent",
+   "meaning": "Powerful, persuasive, or effective",
+   "example": "The potent medicine worked quickly, relieving her headache in minutes",
+   "form": "potent",
+   "antonyms": [
+    "Weak",
+    "Ineffective"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Breath of Life: Decoding Cellular Respiration",
+  "subtitle": null,
+  "paragraphs": [
+   "Cellular respiration is a fundamental process that might seem *mundane* to those unfamiliar with its complexity and significance. Yet, this biochemical pathway is anything but ordinary; it is the *potent* force behind the energy production in both plants and animals, playing a crucial role in *sustaining* life on Earth.",
+   "At its core, cellular respiration *conveys* glucose and oxygen into energy, water, and carbon dioxide—a *continuum* that *underscore* the interconnectedness of all living organisms. This process is *manifest* in the most *subtle* of ways, yet its impact is profound, providing the energy needed to *sustain* every action from the growth of a tree to the beating of a heart.",
+   "The intricacies of this process can often appear *tedious* to students first encountering the subject. However, as they *meander* through the pathways of glycolysis, the Krebs cycle, and oxidative phosphorylation, they come to appreciate the *effectual* nature of these reactions. To *calibrate* their understanding, educators often use models and simulations to *render* these microscopic events in ways that are engaging and informative.",
+   "Yet, there remains a *sheer* *disdain* among some who *repudiate* the importance of such detailed study, considering it too *meager* in practical application. These critics are often *enfeebled* in their arguments by the sheer scope of cellular respiration's relevance, from its role in medical science to its implications for agriculture and energy production.",
+   "Scientists and educators alike act as *sentinels* guarding the knowledge of cellular respiration, ensuring that it is passed down to *posterity*. Their work helps *flatter* the curiosity of new generations of students, encouraging them to *assess* and explore the depths of biological sciences. Through their efforts, the *artisan* of science education crafts lessons that are not only informative but also inspirational.",
+   "As research continues, new discoveries about cellular respiration are made, further *underscore* its vital role. These findings often *spur* advancements in biotechnology and healthcare, offering *redress* for diseases that affect mitochondrial functions, for example. The ongoing study of cellular respiration thus remains a *potent* reminder of the importance of basic science in driving technological and medical progress.",
+   "In conclusion, understanding cellular respiration is essential, not only for biologists but for anyone interested in the life sciences. It is a topic that bridges the gap between the *mundane* and the extraordinary, revealing the *subtle* yet powerful forces at work in every breath taken and every heartbeat. This process ensures that life, in all its complexity and diversity, is *sustain* across the globe, underpinning the very essence of existence for all living organisms."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "His job involved performing the same ___ tasks every day, with nothing exciting ever happening. The repetitive nature of his work made it feel dull and uninteresting.",
+   "options": [
+    "subtle",
+    "potent",
+    "mundane",
+    "tedious"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The coach’s encouragement helped ___ the team to work harder and play better. His words caused the players to improve their performance.",
+   "options": [
+    "repudiate",
+    "spur",
+    "assess",
+    "render"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ___ stood watch at the castle gates, ensuring no one entered without permission. His constant vigilance protected the royal family.",
+   "options": [
+    "artisan",
+    "sentinel",
+    "continuum",
+    "flatterer"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The teacher used simple language to ___ the complex theory, making it easier for the students to understand. Her explanation was clear and effective.",
+   "options": [
+    "calibrate",
+    "meander",
+    "render",
+    "convey"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The heavy rain ___ the roads impassable, causing many cars to get stuck. The sudden change in conditions created chaos for drivers.",
+   "options": [
+    "rendered",
+    "repudiate",
+    "manifested",
+    "underscored"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Life is often seen as a ___, with each phase flowing into the next, from birth to old age. This continuous sequence makes it hard to pinpoint exact transitions.",
+   "options": [
+    "sheer",
+    "subtle",
+    "artisan",
+    "continuum"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The company offered financial compensation to ___ the harm caused by their faulty product. This act of correcting the wrong helped restore their reputation.",
+   "options": [
+    "repudiate",
+    "redress",
+    "flatter",
+    "sustain"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The teacher used real-world examples to ___ the importance of math in everyday life. By emphasizing its relevance, she kept the students engaged.",
+   "options": [
+    "underscore",
+    "meander",
+    "enfeeble",
+    "assess"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The disease had begun to ___ the elderly patient, leaving him too weak to even stand. His frailty was a sign of the illness's progression.",
+   "options": [
+    "sustain",
+    "calibrate",
+    "flatter",
+    "enfeeble"
+   ],
+   "answer": 3
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "id": "st-06",
+ "part": "sat-words",
+ "set": 6,
+ "title": "When a Word Means More Than One Thing",
+ "words": [
+  {
+   "id": "st-06-01",
+   "word": "Nuance",
+   "meaning": "A small but important difference in meaning.",
+   "example": "Her answer missed the nuance of the question.",
+   "form": "nuance",
+   "antonyms": [],
+   "synonyms": [
+    "subtlety"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-02",
+   "word": "Equivocal",
+   "meaning": "Unclear on purpose; open to more than one meaning.",
+   "example": "His equivocal reply left everyone guessing.",
+   "form": "equivocal",
+   "antonyms": [],
+   "synonyms": [
+    "ambiguous"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-03",
+   "word": "Ambiguous",
+   "meaning": "Having more than one possible meaning.",
+   "example": "The instructions were ambiguous, so people did different things.",
+   "form": "ambiguous",
+   "antonyms": [],
+   "synonyms": [
+    "unclear",
+    "vague"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-04",
+   "word": "Ambiguity",
+   "meaning": "The state of having more than one meaning.",
+   "example": "The ambiguity in the contract caused a later dispute.",
+   "form": "ambiguity",
+   "antonyms": [],
+   "synonyms": [
+    "vagueness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-05",
+   "word": "Imply",
+   "meaning": "To suggest something without saying it directly.",
+   "example": "Her silence seemed to imply that something was wrong.",
+   "form": "imply",
+   "antonyms": [],
+   "synonyms": [
+    "suggest",
+    "hint"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-06",
+   "word": "Implicit",
+   "meaning": "Suggested but not stated openly.",
+   "example": "There was an implicit agreement not to mention it.",
+   "form": "implicit",
+   "antonyms": [],
+   "synonyms": [
+    "unspoken"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-07",
+   "word": "Unequivocal",
+   "meaning": "Completely clear; leaving no room for doubt.",
+   "example": "His answer was unequivocal: he would not change his mind.",
+   "form": "unequivocal",
+   "antonyms": [],
+   "synonyms": [
+    "definite"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-08",
+   "word": "Suggests",
+   "meaning": "Points to something without stating it.",
+   "example": "The empty shops suggest that trade is slow.",
+   "form": "suggest",
+   "antonyms": [],
+   "synonyms": [
+    "implies",
+    "indicates"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-09",
+   "word": "Subtle",
+   "meaning": "Not obvious; quiet but real.",
+   "example": "There was a subtle change in his voice.",
+   "form": "subtle",
+   "antonyms": [],
+   "synonyms": [
+    "faint",
+    "delicate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-10",
+   "word": "Precarious",
+   "meaning": "Not safe or steady; likely to fail.",
+   "example": "The old ladder felt precarious under his weight.",
+   "form": "precarious",
+   "antonyms": [],
+   "synonyms": [
+    "unstable",
+    "risky"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-11",
+   "word": "Perception of",
+   "meaning": "The way someone sees or understands something.",
+   "example": "The public’s perception of the company changed fast.",
+   "form": "perception of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-06-12",
+   "word": "Overspend",
+   "meaning": "To spend more money than planned.",
+   "example": "The council overspent and had to cut services.",
+   "form": "overspent",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-06-13",
+   "word": "Misunderstood",
+   "meaning": "Understood in the wrong way.",
+   "example": "Her comment was misunderstood and caused upset.",
+   "form": "misunderstood",
+   "antonyms": [],
+   "synonyms": [
+    "misread"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-14",
+   "word": "Misunderstandings of",
+   "meaning": "Cases of understanding something wrongly.",
+   "example": "Many arguments begin with misunderstandings of a message.",
+   "form": "misunderstandings of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-06-15",
+   "word": "Misconstrue",
+   "meaning": "To understand something in the wrong way.",
+   "example": "Her words were misconstrued by the press.",
+   "form": "misconstrued",
+   "antonyms": [],
+   "synonyms": [
+    "misread"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-16",
+   "word": "Imperceptibly",
+   "meaning": "So slowly or slightly that it cannot be noticed.",
+   "example": "The weather changed imperceptibly over the years.",
+   "form": "imperceptibly",
+   "antonyms": [],
+   "synonyms": [
+    "gradually"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-17",
+   "word": "Dispute",
+   "meaning": "An argument or disagreement.",
+   "example": "The two families had a long dispute over the land.",
+   "form": "dispute",
+   "antonyms": [],
+   "synonyms": [
+    "argument"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-18",
+   "word": "Hesitancy",
+   "meaning": "The state of being unsure or slow to act.",
+   "example": "There was some hesitancy before anyone agreed.",
+   "form": "hesitancy",
+   "antonyms": [],
+   "synonyms": [
+    "uncertainty"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-19",
+   "word": "Hew out",
+   "meaning": "To cut or shape something from hard material.",
+   "example": "The steps were hewn out of the solid rock.",
+   "form": "hewn out",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-06-20",
+   "word": "Vacate",
+   "meaning": "To leave a place or position.",
+   "example": "Guests must vacate their rooms by eleven.",
+   "form": "vacate",
+   "antonyms": [],
+   "synonyms": [
+    "leave"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-21",
+   "word": "Conspicuous",
+   "meaning": "Easy to notice; standing out.",
+   "example": "Her bright coat was conspicuous in the grey crowd.",
+   "form": "conspicuous",
+   "antonyms": [],
+   "synonyms": [
+    "noticeable",
+    "obvious"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-22",
+   "word": "Bemused",
+   "meaning": "Confused or puzzled.",
+   "example": "She looked bemused by the strange question.",
+   "form": "bemused",
+   "antonyms": [],
+   "synonyms": [
+    "puzzled"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-23",
+   "word": "Vitriolic",
+   "meaning": "Full of bitter anger or hatred.",
+   "example": "The review was vitriolic, attacking the writer himself.",
+   "form": "vitriolic",
+   "antonyms": [],
+   "synonyms": [
+    "bitter",
+    "scathing"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-06-24",
+   "word": "Biased",
+   "meaning": "Giving unfair support to one side.",
+   "example": "The judge was removed for being biased.",
+   "form": "biased",
+   "antonyms": [],
+   "synonyms": [
+    "prejudiced"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-06-25",
+   "word": "Corollary",
+   "meaning": "Something that naturally follows from something else.",
+   "example": "If everyone drives more, a corollary is higher fuel prices.",
+   "form": "corollary",
+   "antonyms": [],
+   "synonyms": [
+    "consequence"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "When a Word Means More Than One Thing",
+  "subtitle": "Ambiguity, nuance, and the cost of being unclear",
+  "paragraphs": [
+   "Language is never quite as precise as we pretend. The same sentence can carry more than one meaning, the same word can shift its sense between two speakers, and a great deal of misunderstanding comes from treating words as if each had exactly one fixed sense. Learning to handle this slipperiness is part of learning to think.",
+   "Begin with the simplest case. A statement is *ambiguous* when it can be read in more than one way, like a sign reading “fine for parking”, which might permit parking or threaten a penalty for it. Such *ambiguity* is usually accidental and can be cleared up by rewording. A close cousin is the *equivocal* statement, left open to interpretation on purpose, often by someone who wishes to avoid committing themselves. The opposite of both is an *unequivocal* statement, so clear it leaves no room for doubt.",
+   "Then there is meaning that is never stated at all. Much of what we communicate is *implicit*, carried below the surface of the words. When a sentence *suggests* something without saying it, or *implys* a conclusion it never states outright, the real message lives in what is left unsaid. A skilled reader learns to hear that quieter layer; a careless one misses half of what is meant.",
+   "This is where *nuance* matters. A *subtle* difference in wording, a word swapped for its nearsynonym, can change the whole colour of a sentence, and someone deaf to such shades will *misconstrue* what they read. To say a decision was “brave” or “reckless” may describe the same act, but the two words carry opposite judgements. Meaning shifts *imperceptibly* from one to the next, and the difference, though small, is often the whole point.",
+   "The cost of ignoring all this is constant misunderstanding. A message that is *misunderstood* can do as much harm as a false one, and many *misunderstandings of* a statement are not failures of honesty but failures to notice ambiguity. How a statement is read depends heavily on the *perception of* the person reading it, on what they already expect to hear.",
+   "None of this makes language useless; it makes it human. The lesson is not to demand impossible precision but to stay alert to the gaps where meaning can split. A *corollary* follows: the careful writer removes ambiguity where clarity is wanted, and the careful reader watches for it everywhere, knowing the surface of a sentence is rarely the whole of it."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The message was deliberately ___, so different readers each felt addressed.",
+   "options": [
+    "ambiguous",
+    "subtle",
+    "implicit",
+    "unequivocal"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After weeks of avoiding it, she gave an ___ answer: no, she would not change.",
+   "options": [
+    "equivocal",
+    "unequivocal",
+    "subtle",
+    "implicit"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His silence after the news was easy to ___ as anger.",
+   "options": [
+    "misconstrue",
+    "imply",
+    "dispute",
+    "vacate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The whole structure looked ___ — chairs stacked with a heavy box on top.",
+   "options": [
+    "bemused",
+    "conspicuous",
+    "precarious",
+    "subtle"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "A survey in which only happy customers reply will always be ___.",
+   "options": [
+    "implicit",
+    "biased",
+    "equivocal",
+    "ambiguous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The reaction online was ___ — not just critical but full of hatred.",
+   "options": [
+    "vitriolic",
+    "conspicuous",
+    "equivocal",
+    "subtle"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The heat rose so ___ that he only noticed once he felt unwell.",
+   "options": [
+    "conspicuously",
+    "ambiguously",
+    "subtly",
+    "imperceptibly"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "If prices rise, a direct ___ is that some customers will leave.",
+   "options": [
+    "hesitancy",
+    "dispute",
+    "corollary",
+    "nuance"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "In a quiet, orderly street, the broken-down house was instantly ___.",
+   "options": [
+    "implicit",
+    "precarious",
+    "subtle",
+    "conspicuous"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She translated the words correctly but lost all the ___ of the humour.",
+   "options": [
+    "corollary",
+    "nuance",
+    "hesitancy",
+    "ambiguity"
+   ],
+   "answer": 1
+  }
+ ]
+}

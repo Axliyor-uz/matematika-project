@@ -1,0 +1,449 @@
+{
+ "id": "cp-08",
+ "part": "college-panda",
+ "set": 8,
+ "title": "Giants of the Past: The Tale of Dinosaur Extinction",
+ "words": [
+  {
+   "id": "cp-08-01",
+   "word": "Aggregate",
+   "meaning": "Collection or sum total",
+   "example": "The aggregate of all his birthday gifts was impressive—especially the giant stuffed giraffe that wouldn’t fit through the door",
+   "form": "aggregate",
+   "antonyms": [
+    "Individual",
+    "Fragment"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-02",
+   "word": "Scatterbrained",
+   "meaning": "Disorganized, forgetful",
+   "example": "His scatterbrained approach to packing meant he showed up to the beach with three pairs of socks but no swimsuit",
+   "form": "scatterbrained",
+   "antonyms": [
+    "Organized",
+    "Focused"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-03",
+   "word": "Yearn",
+   "meaning": "To have an intense feeling of longing for something",
+   "example": "After weeks of salad, he yearned for a cheeseburger like a desert yearns for rain.",
+   "form": "yearned",
+   "antonyms": [
+    "Dislike",
+    "Reject"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-04",
+   "word": "Consummate (adj.)",
+   "meaning": "Complete or perfect, having a high degree of skill",
+   "example": "She was the consummate chess player, planning her moves ten steps ahead while her opponent was still figuring out where to sit.",
+   "form": "consummate",
+   "antonyms": [
+    "Incomplete",
+    "Imperfect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-05",
+   "word": "Endorse",
+   "meaning": "To support",
+   "example": "The celebrity endorsed the new shoe brand, and suddenly everyone wanted to wear them—even though they looked like bananas",
+   "form": "endorsed",
+   "antonyms": [
+    "Oppose",
+    "Reject"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-06",
+   "word": "Ascertain",
+   "meaning": "To find (something) out for certain",
+   "example": "He had to ascertain whether his dog really ate his homework or if it was just an excuse—spoiler: it was both.",
+   "form": "ascertain",
+   "antonyms": [
+    "Ignore",
+    "Overlook"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-07",
+   "word": "Onerous",
+   "meaning": "Involving a lot of effort, difficult",
+   "example": "The onerous task of cleaning the garage took so long that he considered turning it into a new room instead",
+   "form": "onerous",
+   "antonyms": [
+    "Easy",
+    "Simple"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-08",
+   "word": "Objective (adj.)",
+   "meaning": "Fair-minded, not influenced by personal feelings",
+   "example": "The judge remained objective throughout the debate, even though one side had cookies as a bribe",
+   "form": "objective",
+   "antonyms": [
+    "Biased",
+    "Subjective"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-09",
+   "word": "Aspire",
+   "meaning": "To hope to achieve something or be successful",
+   "example": "He aspired to become a world-famous chef, but for now, his specialty was burning toast",
+   "form": "aspired",
+   "antonyms": [
+    "Settle",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-10",
+   "word": "Obsolete",
+   "meaning": "No longer produced or used; out of date",
+   "example": "His old flip phone was so obsolete that when he pulled it out, people thought it was an antique.",
+   "form": "obsolete",
+   "antonyms": [
+    "Modern",
+    "Current"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-11",
+   "word": "Inflammatory",
+   "meaning": "Arousing angry or violent feelings",
+   "example": "His inflammatory comment about pineapple on pizza sparked a fiery debate that nearly tore the group apart",
+   "form": "inflammatory",
+   "antonyms": [
+    "Calming",
+    "Soothing"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-12",
+   "word": "Sentiment",
+   "meaning": "A view of or attitude towards a situation or event; a general feeling or opinion",
+   "example": "The general sentiment in the room was that cats were better than dogs, but the lone dog lover refused to back down",
+   "form": "sentiment",
+   "antonyms": [
+    "Indifference",
+    "Apathy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-13",
+   "word": "Candor",
+   "meaning": "Honesty",
+   "example": "His candor during the meeting was refreshing—he wasn’t afraid to say the project was a mess and needed fixing",
+   "form": "candor",
+   "antonyms": [
+    "Deceit",
+    "Dishonesty"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-14",
+   "word": "Materialistic",
+   "meaning": "Excessively concerned with material possessions or money",
+   "example": "His materialistic obsession with buying the latest gadgets meant he owned five smartwatches—but only had one wrist",
+   "form": "materialistic",
+   "antonyms": [
+    "Spiritual",
+    "Minimalist"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-15",
+   "word": "Prejudice",
+   "meaning": "A dislike or unfair opinion (of someone) that is not based on reason or actual experience",
+   "example": "His prejudice against pineapple on pizza was so strong that he refused to try it, despite everyone’s pleas",
+   "form": "prejudice",
+   "antonyms": [
+    "Fairness",
+    "Impartiality"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-16",
+   "word": "Distinct",
+   "meaning": "Clearly separate and different",
+   "example": "The distinct sound of the ice cream truck was enough to make every kid in the neighborhood drop what they were doing and run",
+   "form": "distinct",
+   "antonyms": [
+    "Similar",
+    "Indistinct"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-17",
+   "word": "Deference",
+   "meaning": "Respect",
+   "example": "He treated his grandmother with deference, always listening carefully to her stories and following her advice.",
+   "form": "deference",
+   "antonyms": [
+    "Disrespect",
+    "Disregard"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-18",
+   "word": "Extensive",
+   "meaning": "Large in amount or scale",
+   "example": "His extensive collection of hats was so large that he needed a separate room just to store them all",
+   "form": "extensive",
+   "antonyms": [
+    "Limited",
+    "Small"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-19",
+   "word": "Impose",
+   "meaning": "1) To force the acceptance of something 2) To cause inconvenience to someone",
+   "example": "He didn’t want to impose on his friend by asking for a ride, but the bus stop was ten miles away",
+   "form": "impose",
+   "antonyms": [
+    "Relieve",
+    "Lift"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-20",
+   "word": "Articulate",
+   "meaning": "Having the ability to speak fluently and persuasively",
+   "example": "His ability to articulate his thoughts clearly made him the go-to person for giving speeches",
+   "form": "articulate",
+   "antonyms": [
+    "Inarticulate",
+    "Mumbled"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-21",
+   "word": "Pristine",
+   "meaning": "Original and pure; not spoiled or worn from use",
+   "example": "The pristine condition of the rare comic book made it worth more than his entire savings",
+   "form": "pristine",
+   "antonyms": [
+    "Dirty",
+    "Worn"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-22",
+   "word": "Veranda",
+   "meaning": "A porch or balcony",
+   "example": "They spent the afternoon lounging on the veranda, sipping lemonade and enjoying the view of the garden",
+   "form": "veranda",
+   "antonyms": [
+    "Interior",
+    "Indoors"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-23",
+   "word": "Atypical",
+   "meaning": "Unusual, uncommon",
+   "example": "His atypical approach to baking involved using chili peppers in cupcakes, which had a surprisingly spicy reception",
+   "form": "atypical",
+   "antonyms": [
+    "Typical",
+    "Common"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-24",
+   "word": "Subjugate",
+   "meaning": "To bring under domination or control, to conquer",
+   "example": "The villain’s plan was to subjugate the world with an army of robots, but his cat kept knocking over the blueprints.",
+   "form": "subjugate",
+   "antonyms": [
+    "Liberate",
+    "Free"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-08-25",
+   "word": "Ubiquitous",
+   "meaning": "Everywhere, universal",
+   "example": "Cell phones have become so ubiquitous that you can’t walk five feet without seeing someone staring at one.",
+   "form": "ubiquitous",
+   "antonyms": [
+    "Rare",
+    "Scarce"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Giants of the Past: The Tale of Dinosaur Extinction",
+  "subtitle": null,
+  "paragraphs": [
+   "The narrative of dinosaurs, those formidable rulers of prehistoric Earth, is a saga of evolution, dominance, and eventual demise—a *veranda* into a world so *distinct* from our own, yet integral to understanding our planet's biological history. Modern science, through *extensive* research and discovery, helps us *ascertain* the causes and conditions that led to their extinction, moving beyond the realm of speculation into that of solid evidence.",
+   "Dinosaurs once *ubiquitous* across the globe now only linger in the *pristine* halls of museums and the collective *sentiment* of curiosity and awe they inspire. These creatures, whose very existence seems *atypical* to us, reigned over Earth's ecosystems with a might that seemed *consummate*—perfect in its grandeur. Yet, despite their formidable presence, they were *subjugate* to the merciless forces of nature and evolution.",
+   "The *aggregate* knowledge gained from fossil records tells a story of both flourishing life and sudden cataclysm. Scientists *aspire* to piece together this puzzle, not out of mere *candor* or academic pursuit but from a *yearn* to understand how such a dominant group could fall so completely. What emerges is a picture of environmental upheaval—*inflammatory* volcanic activity and catastrophic asteroid impacts that created a chain reaction, altering the Earth’s climate in ways too *onerous* for even the mightiest dinosaurs to adapt.",
+   "This shift was not immediate, but the impact was undeniable. The once *pristine* landscapes where dinosaurs thrived became *obsolete* wastelands, their lushness replaced by arid deserts and acidic rains. The *objective* of such studies is not only to feed human curiosity but to offer lessons on resilience and adaptation.",
+   "The theories of their extinction, once *scatterbrained* and inconsistent, have now been *articulate* by the scientific community with clarity and consensus. Researchers *defer* to the evidence that paints a vivid picture of a world where adaptability dictated survival. This evidence challenges any *prejudice* that views human dominance over nature as a given, reminding us of our own vulnerabilities.",
+   "As we *endorse* these insights, they *impose* lessons not just about the past but about our present interaction with the environment. The fall of the dinosaurs is a stark reminder of the power of planetary changes—whether natural or anthropogenic—and the potential consequences of environmental disregard.",
+   "In recounting the tale of the dinosaurs, we find a narrative rich with *materialistic* insights, from the minerals preserved in their fossils to the profound impact of their existence on sedimentary processes. Their story, though set in a world vastly different from our own, provides a *candor* that is essential for the future of paleontology and earth science. It underscores the need for humility and caution as we tread forward, shaping the planet that will one day tell our story.",
+   "In the end, the legacy of the dinosaurs extends beyond their fossils. It challenges us to reflect on our environmental policies and scientific endeavors, ensuring that our own story, unlike theirs, does not end in a tale of decline and fall but is guided by knowledge and respect for the natural world."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The report included an ___ of data from multiple sources, providing a complete overview of the research. The sum total of the findings allowed for a comprehensive analysis.",
+   "options": [
+    "sentiment",
+    "aggregate",
+    "obsolete",
+    "deference"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She was known for being ___, often forgetting important meetings and losing track of her tasks. Her disorganized nature made it difficult for her to stay on top of her work.",
+   "options": [
+    "articulate",
+    "distinct",
+    "scatterbrained",
+    "pristine"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "After years abroad, he began to ___ for the peaceful countryside of his hometown. The intense feeling of longing for the past consumed his thoughts.",
+   "options": [
+    "aspire",
+    "impose",
+    "yearn",
+    "ascertain"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The athlete was a ___ performer, executing every move with perfection and demonstrating a high degree of skill. Her flawless abilities made her a standout in her field.",
+   "options": [
+    "obsolete",
+    "consummate",
+    "ubiquitous",
+    "onerous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The senator decided to ___ the new bill, publicly showing his support for the proposed legislation. His endorsement helped gain more followers for the cause.",
+   "options": [
+    "subjugate",
+    "yearn",
+    "ascertain",
+    "endorse"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The investigator worked hard to ___ the truth behind the mystery. After days of research, he finally found the definitive answers he was looking for.",
+   "options": [
+    "articulate",
+    "ascertain",
+    "impose",
+    "aspire"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The task proved to be more ___ than expected, requiring hours of effort and great difficulty to complete. The level of effort needed left the entire team exhausted.",
+   "options": [
+    "distinct",
+    "inflammatory",
+    "onerous",
+    "scatterbrained"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The outdated machinery in the factory had become ___, replaced by newer, more efficient equipment. The old tools were no longer in use and were stored away.",
+   "options": [
+    "materialistic",
+    "ubiquitous",
+    "obsolete",
+    "extensive"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His ___ remarks about the policy sparked anger and frustration among the crowd. The statements were designed to stir up strong emotions and provoke a reaction.",
+   "options": [
+    "articulate",
+    "inflammatory",
+    "pristine",
+    "onerous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The old house had been preserved in ___ condition, with its original features untouched and well-maintained. The building looked as if it had never been altered or damaged.",
+   "options": [
+    "pristine",
+    "materialistic",
+    "subjugated",
+    "deference"
+   ],
+   "answer": 0
+  }
+ ]
+}

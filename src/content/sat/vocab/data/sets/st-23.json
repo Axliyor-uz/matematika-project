@@ -1,0 +1,409 @@
+{
+ "id": "st-23",
+ "part": "sat-words",
+ "set": 23,
+ "title": "Knowing When to Stop",
+ "words": [
+  {
+   "id": "st-23-01",
+   "word": "Immoderate",
+   "meaning": "Going beyond normal or sensible limits.",
+   "example": "His immoderate spending soon left him in debt.",
+   "form": "immoderate",
+   "antonyms": [],
+   "synonyms": [
+    "excessive"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-23-02",
+   "word": "Modest",
+   "meaning": "Not boasting; humble about oneself.",
+   "example": "She was modest about her many wins.",
+   "form": "modest",
+   "antonyms": [],
+   "synonyms": [
+    "humble"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-03",
+   "word": "Indulgently",
+   "meaning": "In a way that gives in too easily to pleasure or wishes.",
+   "example": "He smiled indulgently and let the child stay up late.",
+   "form": "indulgently",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-23-04",
+   "word": "Excessive",
+   "meaning": "More than is needed or right.",
+   "example": "The excessive heat made it hard to work.",
+   "form": "excessive",
+   "antonyms": [],
+   "synonyms": [
+    "too much"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-05",
+   "word": "Unpretentious",
+   "meaning": "Plain; not trying to seem important.",
+   "example": "The cafe was small and unpretentious.",
+   "form": "unpretentious",
+   "antonyms": [],
+   "synonyms": [
+    "modest"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-06",
+   "word": "Satiate",
+   "meaning": "To satisfy a need or want fully.",
+   "example": "One meal could not satiate his huge hunger.",
+   "form": "satiate",
+   "antonyms": [],
+   "synonyms": [
+    "satisfy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-07",
+   "word": "Modesty",
+   "meaning": "The quality of being humble, not boasting.",
+   "example": "She took the prize with quiet modesty.",
+   "form": "modesty",
+   "antonyms": [],
+   "synonyms": [
+    "humility"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-08",
+   "word": "Hastily",
+   "meaning": "Done too quickly, often without care.",
+   "example": "The note was written hastily and full of errors.",
+   "form": "hastily",
+   "antonyms": [],
+   "synonyms": [
+    "quickly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-09",
+   "word": "Excessive for",
+   "meaning": "More than is right or fitting for something.",
+   "example": "The fee was excessive for such a small job.",
+   "form": "excessive for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-23-10",
+   "word": "Eschew",
+   "meaning": "To deliberately avoid or keep away from.",
+   "example": "He chose to eschew rich food for a month.",
+   "form": "eschew",
+   "antonyms": [],
+   "synonyms": [
+    "avoid"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-23-11",
+   "word": "Abstain",
+   "meaning": "To choose not to do or have something.",
+   "example": "She decided to abstain from sweets during the fast.",
+   "form": "abstain",
+   "antonyms": [],
+   "synonyms": [
+    "refrain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-12",
+   "word": "Reflection",
+   "meaning": "Serious thought; or an image thrown back by a surface.",
+   "example": "After much reflection, he changed his mind.",
+   "form": "reflection",
+   "antonyms": [],
+   "synonyms": [
+    "thought"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-13",
+   "word": "Object",
+   "meaning": "A goal or aim; or to say you disagree.",
+   "example": "Several members rose to object to the new rule.",
+   "form": "object",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-23-14",
+   "word": "Regret",
+   "meaning": "A feeling of sorrow over something done or lost.",
+   "example": "She felt deep regret over the lost chance.",
+   "form": "regret",
+   "antonyms": [],
+   "synonyms": [
+    "sorrow"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-15",
+   "word": "Debated",
+   "meaning": "Argued or discussed at length.",
+   "example": "The plan was debated for hours before the vote.",
+   "form": "debated",
+   "antonyms": [],
+   "synonyms": [
+    "argued"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-16",
+   "word": "Succession",
+   "meaning": "A series of people or things, one after another.",
+   "example": "A succession of bad harvests left the town poor.",
+   "form": "succession",
+   "antonyms": [],
+   "synonyms": [
+    "sequence"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-17",
+   "word": "Expiration",
+   "meaning": "The end of something; the point it runs out.",
+   "example": "Check the expiration date before you use the food.",
+   "form": "expiration",
+   "antonyms": [],
+   "synonyms": [
+    "end"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-18",
+   "word": "Advocated for",
+   "meaning": "Publicly supported or argued in favour of.",
+   "example": "She advocated for cleaner streets for years.",
+   "form": "advocated for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-23-19",
+   "word": "Oscillated",
+   "meaning": "Moved back and forth; could not settle.",
+   "example": "He oscillated between two choices for weeks.",
+   "form": "oscillated",
+   "antonyms": [],
+   "synonyms": [
+    "wavered"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-23-20",
+   "word": "Abated",
+   "meaning": "Became less strong.",
+   "example": "The storm finally abated by morning.",
+   "form": "abated",
+   "antonyms": [],
+   "synonyms": [
+    "lessened"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-21",
+   "word": "Acknowledged in",
+   "meaning": "Recognised or admitted within something.",
+   "example": "The error was acknowledged in the final report.",
+   "form": "acknowledged in",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-23-22",
+   "word": "Mention",
+   "meaning": "To refer to something briefly.",
+   "example": "He did not even mention the cost.",
+   "form": "mention",
+   "antonyms": [],
+   "synonyms": [
+    "note"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-23",
+   "word": "Subverted by",
+   "meaning": "Quietly weakened or overturned by.",
+   "example": "The plan was subverted by a few who never agreed.",
+   "form": "subverted by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-23-24",
+   "word": "Retrieve",
+   "meaning": "To get back or recover something.",
+   "example": "She ran back to retrieve her keys.",
+   "form": "retrieve",
+   "antonyms": [],
+   "synonyms": [
+    "recover"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-23-25",
+   "word": "Caricature",
+   "meaning": "A funny picture that makes someone’s features look too big.",
+   "example": "The cartoon was a sharp caricature of the leader.",
+   "form": "caricature",
+   "antonyms": [],
+   "synonyms": [
+    "parody"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Knowing When to Stop",
+  "subtitle": "Why almost any good thing becomes harmful in excess",
+  "paragraphs": [
+   "One of the oldest pieces of wisdom in every culture is also one of the hardest to follow: know when to stop. Almost any good thing becomes harmful in excess, and the difference between a virtue and a vice is often only a matter of degree. Learning to recognise the point of too much is a skill worth more than most.",
+   "The trouble is that desire does not switch itself off. To *satiate* a want is to satisfy it fully, but many wants are not satisfied so much as fed, growing larger the more they are indulged. A desire that seems *abated* returns with the next opportunity. What is enjoyed *indulgently*, without limit, tends to demand more next time, and a habit that begins as a pleasure can become a need. This is how the *immoderate* life takes hold: not by a single choice to go too far, but by a thousand small failures to stop.",
+   "Against this, most traditions praise restraint. To be *modest* in one’s wants, to live in an *unpretentious* way that does not constantly reach for more, is held up as a kind of strength, and *modesty* of this sort is less about poverty than about freedom from the tyranny of wanting. The person who can *abstain*, who can choose not to take the available pleasure, is freer than the one who cannot, whatever each appears to possess.",
+   "This does not mean less is always better. To *eschew* every pleasure, to treat all enjoyment as suspect, is its own kind of excess, a greed for self-denial that can be as joyless as greed for indulgence. The goal is not the elimination of desire but its government, the ability to enjoy a thing fully and then to stop, rather than either refusing it entirely or being unable to leave it.",
+   "The hard part is that the right amount is rarely obvious in advance, and the appetite is a poor judge of it. What feels like “just a little more” in the moment is exactly the voice that cannot be trusted. The practical answer most traditions reach is to set a limit before the desire is active, while the mind is clear, and then to hold to it, because the point at which an *excessive* thing should have been stopped is almost always passed before it is felt."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "His ___ spending went far beyond anything sensible.",
+   "options": [
+    "hasty",
+    "immoderate",
+    "unpretentious",
+    "modest"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She was ___ about her success, never once boasting.",
+   "options": [
+    "indulgent",
+    "excessive",
+    "modest",
+    "immoderate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He chose to ___ rich food for the whole month.",
+   "options": [
+    "eschew",
+    "retrieve",
+    "mention",
+    "satiate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After long ___, she finally changed her mind.",
+   "options": [
+    "regret",
+    "reflection",
+    "expiration",
+    "succession"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The fee was ___ such a small and simple job.",
+   "options": [
+    "debated",
+    "abated",
+    "mentioned",
+    "excessive for"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "He ___ between the two plans for weeks, unable to settle.",
+   "options": [
+    "oscillated",
+    "abstained",
+    "retrieved",
+    "mentioned"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The storm finally ___ by the early morning.",
+   "options": [
+    "oscillated",
+    "debated",
+    "retrieved",
+    "abated"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She felt deep ___ over the chance she had let slip.",
+   "options": [
+    "regret",
+    "succession",
+    "expiration",
+    "reflection"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "He decided to ___ from sweets during the fast.",
+   "options": [
+    "satiate",
+    "abstain",
+    "eschew",
+    "object"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The cartoon was a sharp ___ of the mayor.",
+   "options": [
+    "regret",
+    "reflection",
+    "caricature",
+    "succession"
+   ],
+   "answer": 2
+  }
+ ]
+}

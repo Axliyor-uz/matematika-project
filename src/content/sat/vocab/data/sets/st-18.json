@@ -1,0 +1,417 @@
+{
+ "id": "st-18",
+ "part": "sat-words",
+ "set": 18,
+ "title": "Building Up and Breaking Down",
+ "words": [
+  {
+   "id": "st-18-01",
+   "word": "Expand",
+   "meaning": "To grow larger in size or scope.",
+   "example": "The company plans to expand into three new markets.",
+   "form": "expand",
+   "antonyms": [],
+   "synonyms": [
+    "grow"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-02",
+   "word": "Thrive",
+   "meaning": "To grow strongly; to do well.",
+   "example": "Few plants thrive in soil ruined by salt.",
+   "form": "thrive",
+   "antonyms": [],
+   "synonyms": [
+    "flourish"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-03",
+   "word": "Augment",
+   "meaning": "To make something greater by adding to it.",
+   "example": "The surgeon augments her view with live images.",
+   "form": "augments",
+   "antonyms": [],
+   "synonyms": [
+    "increase"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-04",
+   "word": "Amplify",
+   "meaning": "To increase the strength or effect of something.",
+   "example": "The platform’s design actively amplifies strong opinions.",
+   "form": "amplifies",
+   "antonyms": [],
+   "synonyms": [
+    "intensify"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-05",
+   "word": "Accrete",
+   "meaning": "To grow by slowly adding material from outside.",
+   "example": "Coral reefs accrete over centuries, layer on layer.",
+   "form": "accrete",
+   "antonyms": [],
+   "synonyms": [
+    "accumulate"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-06",
+   "word": "Shape",
+   "meaning": "To influence how something develops; to form it.",
+   "example": "The questions a survey asks shape the answers it gets.",
+   "form": "shape",
+   "antonyms": [],
+   "synonyms": [
+    "form"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-07",
+   "word": "Renewing",
+   "meaning": "Bringing something back to a fresh state.",
+   "example": "Renewing the wetland meant undoing a century of draining.",
+   "form": "Renewing",
+   "antonyms": [],
+   "synonyms": [
+    "restoring"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-08",
+   "word": "Ongoing",
+   "meaning": "Still happening; not finished.",
+   "example": "The dispute remains ongoing decades after the treaty.",
+   "form": "ongoing",
+   "antonyms": [],
+   "synonyms": [
+    "continuing"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-09",
+   "word": "Nourish",
+   "meaning": "To give what is needed for growth and health.",
+   "example": "Floods that destroy a crop also nourish the soil.",
+   "form": "nourish",
+   "antonyms": [],
+   "synonyms": [
+    "feed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-10",
+   "word": "Influenced",
+   "meaning": "Had an effect on how something developed.",
+   "example": "The young architect was deeply influenced by old photos.",
+   "form": "influenced",
+   "antonyms": [],
+   "synonyms": [
+    "shaped"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-11",
+   "word": "Gain",
+   "meaning": "To get or increase something.",
+   "example": "A currency can gain on the mere hope that it will.",
+   "form": "gain",
+   "antonyms": [],
+   "synonyms": [
+    "acquire"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-12",
+   "word": "Enlarged",
+   "meaning": "Made greater in size or scope.",
+   "example": "The heart, enlarged by years of strain, could not keep up.",
+   "form": "enlarged",
+   "antonyms": [],
+   "synonyms": [
+    "expanded"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-13",
+   "word": "Enhancements",
+   "meaning": "Improvements that raise quality.",
+   "example": "Each round of enhancements added features no one used.",
+   "form": "enhancements",
+   "antonyms": [],
+   "synonyms": [
+    "upgrades"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-14",
+   "word": "Ebb",
+   "meaning": "To slowly decline or fall back.",
+   "example": "As the fever began to ebb, his colour returned.",
+   "form": "ebb",
+   "antonyms": [],
+   "synonyms": [
+    "recede"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-15",
+   "word": "Detract",
+   "meaning": "To reduce the quality or value of something.",
+   "example": "A few clumsy lines detract from a strong essay.",
+   "form": "detract",
+   "antonyms": [],
+   "synonyms": [
+    "diminish"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-16",
+   "word": "Derived from",
+   "meaning": "Came or developed from a source.",
+   "example": "Aspirin is derived from a compound in willow bark.",
+   "form": "derived from",
+   "antonyms": [],
+   "synonyms": [
+    "based on"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-17",
+   "word": "Collapse",
+   "meaning": "To fall apart or fail suddenly.",
+   "example": "Lose confidence and a bank can collapse in an afternoon.",
+   "form": "collapse",
+   "antonyms": [],
+   "synonyms": [
+    "fail"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-18",
+   "word": "Astonishment",
+   "meaning": "A feeling of great surprise.",
+   "example": "To their astonishment, the discarded sample held the answer.",
+   "form": "astonishment",
+   "antonyms": [],
+   "synonyms": [
+    "amazement"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-19",
+   "word": "Apprised of",
+   "meaning": "Informed or made aware of something.",
+   "example": "The board was never properly apprised of the risks.",
+   "form": "apprised of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-18-20",
+   "word": "Beneficial",
+   "meaning": "Producing good or helpful results.",
+   "example": "Some gut bacteria are not just harmless but beneficial.",
+   "form": "beneficial",
+   "antonyms": [],
+   "synonyms": [
+    "helpful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-18-21",
+   "word": "Elusive",
+   "meaning": "Hard to find, catch, or achieve.",
+   "example": "A lasting cure has proved elusive.",
+   "form": "elusive",
+   "antonyms": [],
+   "synonyms": [
+    "hard to pin down"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-22",
+   "word": "Cursory",
+   "meaning": "Done quickly and without enough care.",
+   "example": "A cursory check missed the clause that cost millions.",
+   "form": "cursory",
+   "antonyms": [],
+   "synonyms": [
+    "hasty"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-23",
+   "word": "Discerning",
+   "meaning": "Able to judge quality well.",
+   "example": "A discerning editor senses where a sentence goes wrong.",
+   "form": "discerning",
+   "antonyms": [],
+   "synonyms": [
+    "perceptive"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-24",
+   "word": "Salient",
+   "meaning": "The most noticeable or important feature.",
+   "example": "A good summary pulls out only the salient facts.",
+   "form": "salient",
+   "antonyms": [],
+   "synonyms": [
+    "key"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-18-25",
+   "word": "Universal",
+   "meaning": "Affecting all people or cases.",
+   "example": "Gravity is universal, acting on apple and galaxy alike.",
+   "form": "universal",
+   "antonyms": [],
+   "synonyms": [
+    "general"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Building Up and Breaking Down",
+  "subtitle": "Growth, decay, and the forces behind each",
+  "paragraphs": [
+   "Things grow and things decay, and a great deal of the world can be read as a contest between the two. A forest, a business, a language, a friendship: each is either being built up or breaking down at any moment, rarely standing still. The vocabulary of growth and decline is worth knowing because the processes it names are everywhere, quietly *shapeing* how all around us develops. Growth takes several forms. The simplest is to *expand*, to grow larger in size or scope. To *augment* something is to add to it deliberately, to make it greater by addition, and to *amplify* is to increase its strength or effect. Some growth is sudden, but much happens slowly, by *accrete* ion, tiny additions gathering over time until they amount to something large. A thing well fed and cared for will *thrive*, and what we *nourish*, whether a plant, a skill, or a relationship, tends to grow, while what we neglect does not. A system that keeps *renewing* itself, adding small *enhancements* year after year, can grow almost without limit.",
+   "Decline is the mirror image. Where growth adds, decay takes away. The forces that *detract* from something wear it down, reducing its value a little at a time, the way a reputation is chipped away by small slights. Often decline is gradual, a slow *ebb* like a tide going out, so quiet that no one notices until much is gone. But it can also be sudden: a structure weakened for years may *collapse* in an instant, and the abruptness of the fall hides the long decay that made it possible. What makes this worth study is that growth and decay are usually happening at once. A thriving city is also, in places, decaying; a declining one still has corners that *thrive*. The question is rarely whether something is growing or breaking down in absolute terms, but which is winning, and where. A wise observer looks past the overall impression to the actual balance of forces underneath.",
+   "The practical lesson is that both building and decay compound. Small additions, repeated, *gain* on their own and produce large growth; small losses, ignored, accumulate into ruin. Whether you tend a skill, an institution, or a life, the same rule holds: what is steadily nourished grows, what is steadily neglected fails, and the direction is set less by any single dramatic event than by the quiet daily balance between adding and losing."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The algorithm does not just show content; it ___ whatever angers people.",
+   "options": [
+    "amplifies",
+    "augments",
+    "expands",
+    "nourishes"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A lasting answer has proved ___, since the problem is political.",
+   "options": [
+    "beneficial",
+    "elusive",
+    "ongoing",
+    "universal"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A ___ check before the sale missed several serious faults.",
+   "options": [
+    "beneficial",
+    "salient",
+    "cursory",
+    "discerning"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "A good manager first picks out the ___ facts that change the outcome.",
+   "options": [
+    "cursory",
+    "salient",
+    "ongoing",
+    "universal"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Moderate exercise is ___ for mood as well as the body.",
+   "options": [
+    "beneficial",
+    "enlarged",
+    "ongoing",
+    "elusive"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Only when public anger began to ___ could the measure be introduced.",
+   "options": [
+    "thrive",
+    "collapse",
+    "expand",
+    "ebb"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Lose confidence and the whole bank can ___ within days.",
+   "options": [
+    "ebb",
+    "collapse",
+    "expand",
+    "amplify"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A ___ reader notices the shift in tone before naming it.",
+   "options": [
+    "cursory",
+    "universal",
+    "discerning",
+    "salient"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Floods that ruin one harvest also ___ the soil for the next.",
+   "options": [
+    "detract",
+    "amplify",
+    "shape",
+    "nourish"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "To their ___, the set-aside compound beat a decade of designs.",
+   "options": [
+    "astonishment",
+    "enhancement",
+    "ebb",
+    "collapse"
+   ],
+   "answer": 0
+  }
+ ]
+}

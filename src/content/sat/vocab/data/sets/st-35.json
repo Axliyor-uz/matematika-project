@@ -1,0 +1,411 @@
+{
+ "id": "st-35",
+ "part": "sat-words",
+ "set": 35,
+ "title": "Keeping Your Cool, and Losing It",
+ "words": [
+  {
+   "id": "st-35-01",
+   "word": "Tranquil",
+   "meaning": "Calm and free from trouble.",
+   "example": "The lake was tranquil in the early morning.",
+   "form": "tranquil",
+   "antonyms": [],
+   "synonyms": [
+    "calm"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-02",
+   "word": "Serene",
+   "meaning": "Calm and peaceful.",
+   "example": "She had a serene smile that calmed everyone.",
+   "form": "serene",
+   "antonyms": [],
+   "synonyms": [
+    "peaceful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-03",
+   "word": "Sanguine",
+   "meaning": "Hopeful, even in a hard situation.",
+   "example": "He stayed sanguine despite the bad news.",
+   "form": "sanguine",
+   "antonyms": [],
+   "synonyms": [
+    "optimistic"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-04",
+   "word": "Peaceful",
+   "meaning": "Calm and quiet; free from trouble.",
+   "example": "It was a peaceful village by the sea.",
+   "form": "peaceful",
+   "antonyms": [],
+   "synonyms": [
+    "calm"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-05",
+   "word": "Fortitude",
+   "meaning": "Strength of mind to bear hardship.",
+   "example": "She faced the illness with great fortitude.",
+   "form": "fortitude",
+   "antonyms": [],
+   "synonyms": [
+    "courage"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-06",
+   "word": "Disturb",
+   "meaning": "To upset or break the calm of something.",
+   "example": "Please do not disturb the sleeping baby.",
+   "form": "disturb",
+   "antonyms": [],
+   "synonyms": [
+    "unsettle"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-07",
+   "word": "Composure",
+   "meaning": "A calm and steady manner.",
+   "example": "He kept his composure under hard questions.",
+   "form": "composure",
+   "antonyms": [],
+   "synonyms": [
+    "calmness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-08",
+   "word": "Exuberant",
+   "meaning": "Full of energy and joy.",
+   "example": "The children were exuberant on the last day of school.",
+   "form": "exuberant",
+   "antonyms": [],
+   "synonyms": [
+    "lively"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-09",
+   "word": "Gregariousness",
+   "meaning": "The love of being with other people.",
+   "example": "Her gregariousness made her the heart of the group.",
+   "form": "gregariousness",
+   "antonyms": [],
+   "synonyms": [
+    "sociability"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-10",
+   "word": "Halt",
+   "meaning": "To stop.",
+   "example": "The work came to a sudden halt.",
+   "form": "halt",
+   "antonyms": [],
+   "synonyms": [
+    "stop"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-11",
+   "word": "Helpful to",
+   "meaning": "Giving useful help to.",
+   "example": "The guide was helpful to every new student.",
+   "form": "helpful to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-35-12",
+   "word": "Humorous",
+   "meaning": "Funny; causing laughter.",
+   "example": "His humorous reply broke the tension.",
+   "form": "humorous",
+   "antonyms": [],
+   "synonyms": [
+    "funny"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-13",
+   "word": "Illuminating",
+   "meaning": "Helping to make something clear.",
+   "example": "The talk was illuminating and easy to follow.",
+   "form": "illuminating",
+   "antonyms": [],
+   "synonyms": [
+    "enlightening"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-14",
+   "word": "Inaccessible",
+   "meaning": "Not able to be reached or understood.",
+   "example": "The cabin was inaccessible in winter.",
+   "form": "inaccessible",
+   "antonyms": [],
+   "synonyms": [
+    "unreachable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-15",
+   "word": "Methods",
+   "meaning": "Ways of doing something.",
+   "example": "They tried several methods before one worked.",
+   "form": "methods",
+   "antonyms": [],
+   "synonyms": [
+    "ways"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-16",
+   "word": "Misgiving",
+   "meaning": "A feeling of doubt or worry.",
+   "example": "She had a misgiving about the plan from the start.",
+   "form": "misgiving",
+   "antonyms": [],
+   "synonyms": [
+    "doubt"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-17",
+   "word": "Presupposing",
+   "meaning": "Assuming something true before there is proof.",
+   "example": "The plan, presupposing calm weather, soon failed.",
+   "form": "presupposing",
+   "antonyms": [],
+   "synonyms": [
+    "assuming"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-18",
+   "word": "Proprietary",
+   "meaning": "Owned privately by a company or person.",
+   "example": "The firm guarded its proprietary design.",
+   "form": "proprietary",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-35-19",
+   "word": "Regression",
+   "meaning": "A return to an earlier, worse state.",
+   "example": "The patient showed a sudden regression.",
+   "form": "regression",
+   "antonyms": [],
+   "synonyms": [
+    "backsliding"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-20",
+   "word": "Responds",
+   "meaning": "Reacts or gives an answer.",
+   "example": "The body responds quickly to a known germ.",
+   "form": "responds",
+   "antonyms": [],
+   "synonyms": [
+    "reacts"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-21",
+   "word": "Responsibility",
+   "meaning": "A duty to deal with something.",
+   "example": "He took full responsibility for the error.",
+   "form": "responsibility",
+   "antonyms": [],
+   "synonyms": [
+    "duty"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-22",
+   "word": "Retrospective",
+   "meaning": "Looking back on the past.",
+   "example": "The show was a retrospective of her long career.",
+   "form": "retrospective",
+   "antonyms": [],
+   "synonyms": [
+    "backward-looking"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-35-23",
+   "word": "Reuse",
+   "meaning": "To use again.",
+   "example": "They wash and reuse the jars.",
+   "form": "reuse",
+   "antonyms": [],
+   "synonyms": [
+    "use again"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-35-24",
+   "word": "Rooted in",
+   "meaning": "Coming from; based on.",
+   "example": "His calm was rooted in years of practice.",
+   "form": "rooted in",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-35-25",
+   "word": "Seasonal",
+   "meaning": "Tied to a particular season.",
+   "example": "Fruit picking is seasonal work.",
+   "form": "seasonal",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Keeping Your Cool, and Losing It",
+  "subtitle": "The temperament that stays steady under pressure, and how it is trained",
+  "paragraphs": [
+   "Some people stay calm when everything around them is falling apart, and others come undone at the smallest setback. This difference in temperament, in how much it takes to disturb a person’s inner steadiness, shapes a life more than almost any skill, and unlike most traits it can be partly trained. At one end is the calm temperament. A *tranquil* mind is undisturbed by small troubles; a *serene* one holds its peace even in difficulty; a *peaceful* disposition does not look for conflict and is not easily drawn into it. The prize quality here is *composure*, the calmness of manner that lets a person think clearly under pressure when others panic. Composure is not coldness; it is control, the ability to feel strongly and still act well.",
+   "What composure rests on is *fortitude*, the inner strength that lets someone endure pain or fear without being overwhelmed. A person of fortitude is not one who feels nothing, but one whom hardship does not break. This is why the calmest people in a crisis are often not the most detached but the most courageous: they are afraid, and steady anyway.",
+   "Calm is not the only good temperament, and too much of it can shade into dullness. There is great value in being *exuberant*, full of energy and enthusiasm, and in the *gregariousness* that draws people together and makes a group more than a collection of individuals. The best temperaments combine warmth and steadiness, able to be lively without being unstable, calm without being cold. What is easy to forget is that temperament responds to habit. The person easily *disturbed* can, with practice, become harder to rattle; the one prone to gloom can cultivate a more *sanguine* outlook, learning to expect the best rather than the worst. It is slow work, and no one changes their nature entirely. But the small daily choice to meet trouble with steadiness rather than alarm, repeated over years, genuinely reshapes how much it takes to shake a person, and a *misgiving* that once would have grown into panic can, in a trained mind, be noticed and set aside."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The lake was perfectly ___ in the still morning air.",
+   "options": [
+    "humorous",
+    "tranquil",
+    "exuberant",
+    "seasonal"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She faced the long illness with great ___.",
+   "options": [
+    "regression",
+    "composure",
+    "fortitude",
+    "misgiving"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He kept his ___ even under the hardest questions.",
+   "options": [
+    "composure",
+    "spectacle",
+    "regression",
+    "fortitude"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Despite the bad news, he stayed ___ about the future.",
+   "options": [
+    "seasonal",
+    "sanguine",
+    "tranquil",
+    "humorous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The children were ___ on the last day of term.",
+   "options": [
+    "exuberant",
+    "tranquil",
+    "inaccessible",
+    "seasonal"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She had a ___ about the plan even before it began.",
+   "options": [
+    "fortitude",
+    "spectacle",
+    "misgiving",
+    "composure"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The talk was ___, making a hard idea clear.",
+   "options": [
+    "inaccessible",
+    "illuminating",
+    "exuberant",
+    "seasonal"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The cabin was ___ once the snow blocked the road.",
+   "options": [
+    "seasonal",
+    "exuberant",
+    "tranquil",
+    "inaccessible"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "He took full ___ for the mistake and apologised.",
+   "options": [
+    "responsibility",
+    "regression",
+    "misgiving",
+    "composure"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Her calm was ___ years of quiet practice.",
+   "options": [
+    "hostile to",
+    "seasonal for",
+    "helpful to",
+    "rooted in"
+   ],
+   "answer": 3
+  }
+ ]
+}

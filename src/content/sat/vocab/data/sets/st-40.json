@@ -1,0 +1,407 @@
+{
+ "id": "st-40",
+ "part": "sat-words",
+ "set": 40,
+ "title": "Putting the World in Order",
+ "words": [
+  {
+   "id": "st-40-01",
+   "word": "Classification",
+   "meaning": "The act of sorting into groups by type.",
+   "example": "The library uses a clear classification system.",
+   "form": "classification",
+   "antonyms": [],
+   "synonyms": [
+    "sorting"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-02",
+   "word": "Lobbying",
+   "meaning": "Trying to influence those in power.",
+   "example": "Years of lobbying finally changed the law.",
+   "form": "lobbying",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-40-03",
+   "word": "Designation",
+   "meaning": "An official name or title given to something.",
+   "example": "The area was given the designation of a park.",
+   "form": "designation",
+   "antonyms": [],
+   "synonyms": [
+    "label"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-04",
+   "word": "Categorize",
+   "meaning": "To place into groups by shared features.",
+   "example": "They categorize each book by subject.",
+   "form": "categorize",
+   "antonyms": [],
+   "synonyms": [
+    "sort"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-05",
+   "word": "Superior",
+   "meaning": "Higher in rank or quality.",
+   "example": "The new model is superior to the old one.",
+   "form": "superior",
+   "antonyms": [],
+   "synonyms": [
+    "better"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-06",
+   "word": "Subordinate",
+   "meaning": "Lower in rank or position.",
+   "example": "A subordinate officer carried out the order.",
+   "form": "subordinate",
+   "antonyms": [],
+   "synonyms": [
+    "lower"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-07",
+   "word": "Resolutions",
+   "meaning": "Firm decisions to do something.",
+   "example": "She made several resolutions for the new year.",
+   "form": "resolutions",
+   "antonyms": [],
+   "synonyms": [
+    "decisions"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-08",
+   "word": "Rank",
+   "meaning": "To place in order by value or quality.",
+   "example": "Judges rank the entries from best to worst.",
+   "form": "rank",
+   "antonyms": [],
+   "synonyms": [
+    "grade"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-09",
+   "word": "Rambling",
+   "meaning": "Long and not well ordered.",
+   "example": "His rambling answer never reached a point.",
+   "form": "rambling",
+   "antonyms": [],
+   "synonyms": [
+    "wandering"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-10",
+   "word": "Prioritize",
+   "meaning": "To treat as more important than others.",
+   "example": "You must prioritize the urgent tasks.",
+   "form": "prioritize",
+   "antonyms": [],
+   "synonyms": [
+    "rank first"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-11",
+   "word": "Pranks",
+   "meaning": "Playful tricks meant to fool someone.",
+   "example": "The students played harmless pranks on each other.",
+   "form": "pranks",
+   "antonyms": [],
+   "synonyms": [
+    "tricks"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-12",
+   "word": "Perturbation",
+   "meaning": "A state of worry; or a small upset.",
+   "example": "A slight perturbation showed in her voice.",
+   "form": "perturbation",
+   "antonyms": [],
+   "synonyms": [
+    "unease"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-40-13",
+   "word": "Partisan",
+   "meaning": "Strongly supporting one side.",
+   "example": "The crowd was loud and partisan.",
+   "form": "partisan",
+   "antonyms": [],
+   "synonyms": [
+    "one-sided"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-40-14",
+   "word": "Investigate",
+   "meaning": "To examine something carefully.",
+   "example": "Police will investigate the cause of the fire.",
+   "form": "investigate",
+   "antonyms": [],
+   "synonyms": [
+    "look into"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-15",
+   "word": "Indoctrinate",
+   "meaning": "To teach a fixed set of beliefs without question.",
+   "example": "The group tried to indoctrinate new members.",
+   "form": "indoctrinate",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-40-16",
+   "word": "Haphazard",
+   "meaning": "With no clear order or plan.",
+   "example": "The papers were stacked in a haphazard pile.",
+   "form": "haphazard",
+   "antonyms": [],
+   "synonyms": [
+    "disorderly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-17",
+   "word": "Exclusive",
+   "meaning": "Limited to a few; not open to all.",
+   "example": "The club was small and exclusive.",
+   "form": "exclusive",
+   "antonyms": [],
+   "synonyms": [
+    "select"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-18",
+   "word": "Excluded from",
+   "meaning": "Kept out of or left out of.",
+   "example": "He felt excluded from the group.",
+   "form": "excluded from",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-40-19",
+   "word": "Exciting to",
+   "meaning": "Causing eager interest in.",
+   "example": "The new idea was exciting to the young team.",
+   "form": "exciting to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-40-20",
+   "word": "Esoteric",
+   "meaning": "Understood by only a small expert group.",
+   "example": "The lecture was too esoteric for most of us.",
+   "form": "esoteric",
+   "antonyms": [],
+   "synonyms": [
+    "obscure"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-40-21",
+   "word": "Enumerate",
+   "meaning": "To list one by one.",
+   "example": "She began to enumerate the reasons.",
+   "form": "enumerate",
+   "antonyms": [],
+   "synonyms": [
+    "list"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-22",
+   "word": "Enmity",
+   "meaning": "Deep, lasting hatred between people.",
+   "example": "Old enmity divided the two families.",
+   "form": "enmity",
+   "antonyms": [],
+   "synonyms": [
+    "hostility"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-40-23",
+   "word": "Dismantle",
+   "meaning": "To take apart; to break down.",
+   "example": "They began to dismantle the old machine.",
+   "form": "dismantle",
+   "antonyms": [],
+   "synonyms": [
+    "take apart"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-40-24",
+   "word": "Disliked by",
+   "meaning": "Not liked by.",
+   "example": "The rule was disliked by nearly everyone.",
+   "form": "disliked by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-40-25",
+   "word": "Controversial among",
+   "meaning": "Causing disagreement within a group.",
+   "example": "The plan was controversial among the staff.",
+   "form": "controversial among",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Putting the World in Order",
+  "subtitle": "Why the mind must sort the world, and the danger of mistaking the sorting for the world",
+  "paragraphs": [
+   "The human mind cannot hold the world as it is, an endless mass of particular things, so it does the only thing it can: it sorts. We *categorize* what we meet, placing each new thing into a group of things like it, and this act of *classification* is so automatic that we rarely notice we are doing it. Yet almost all understanding begins here, with the drawing of the world into ordered kinds. To sort is to impose structure on chaos. A *haphazard* pile of facts, with no organizing principle, is nearly useless; the same facts arranged become knowledge. We *enumerate* things to count and track them, we *rank* them to know which matters most, and we *prioritize* among them because attention is limited and not everything can come first. A *rambling*, disorganized account of anything is hard to use precisely because it has not been ordered.",
+   "Much ordering is about rank as well as kind. We arrange things as *superior* and *subordinate*, higher and lower, in hierarchies that tell us how the parts relate. Some of this is necessary and useful; a library needs its *classification* system, an army its chain of command. But ranking carries a danger that mere sorting does not, because to call one thing superior is to call another lower, and systems of rank built for convenience can harden into systems of worth.",
+   "This points to the deeper problem with all classification. The categories we use are tools, made by us for our purposes, not features of the world itself. A scheme that *excluded from* it some things and includes others, that treats a category as *exclusive* and closed, can come to feel like a fact of nature when it is really a choice. Much harm has been done by people who mistook their own categories for the structure of reality, and forgot that a different scheme would have cut the world differently. The wise use of classification holds its own categories lightly. We order the world because we must, and good order is a real achievement, the difference between a heap and a library. But the best thinkers remember that their categories are provisional, ready to *dismantle* a scheme that has stopped fitting the facts and build a better one. To sort the world is necessary; to mistake the sorting for the world is the error that ordered minds must most guard against."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The library uses a clear ___ system to sort its books.",
+   "options": [
+    "classification",
+    "designation",
+    "perturbation",
+    "enmity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "You must ___ the urgent jobs before the rest.",
+   "options": [
+    "investigate",
+    "prioritize",
+    "categorize",
+    "enumerate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His ___ answer wandered for ten minutes and reached no point.",
+   "options": [
+    "esoteric",
+    "superior",
+    "exclusive",
+    "rambling"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The crowd was loud and ___, cheering only one side.",
+   "options": [
+    "superior",
+    "haphazard",
+    "partisan",
+    "exclusive"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The lecture was too ___ for anyone outside the field.",
+   "options": [
+    "rambling",
+    "esoteric",
+    "exclusive",
+    "superior"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The papers were piled in a ___ heap with no order.",
+   "options": [
+    "partisan",
+    "exclusive",
+    "haphazard",
+    "superior"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Old ___ between the families went back generations.",
+   "options": [
+    "enmity",
+    "perturbation",
+    "classification",
+    "designation"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Police were called in to ___ the cause of the fire.",
+   "options": [
+    "enumerate",
+    "investigate",
+    "prioritize",
+    "categorize"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The group tried to ___ new members with its strict beliefs.",
+   "options": [
+    "indoctrinate",
+    "investigate",
+    "categorize",
+    "enumerate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The workers began to ___ the old machine, part by part.",
+   "options": [
+    "prioritize",
+    "categorize",
+    "enumerate",
+    "dismantle"
+   ],
+   "answer": 3
+  }
+ ]
+}

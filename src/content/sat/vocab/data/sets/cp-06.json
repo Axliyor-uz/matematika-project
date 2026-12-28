@@ -1,0 +1,448 @@
+{
+ "id": "cp-06",
+ "part": "college-panda",
+ "set": 6,
+ "title": "Beyond the Stars: How Space Tech Enhances Earth's Economy",
+ "words": [
+  {
+   "id": "cp-06-01",
+   "word": "Demeanor",
+   "meaning": "Manner, attitude, appearance",
+   "example": "His cheerful demeanor was so infectious that even the grumpy cat started to smile—well, almost",
+   "form": "demeanor",
+   "antonyms": [
+    "Dullness",
+    "Hostility"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-02",
+   "word": "Emigration",
+   "meaning": "The act of leaving one’s own country",
+   "example": "The emigration of penguins from Antarctica to a warmer beach resort was the talk of the animal kingdom",
+   "form": "emigration",
+   "antonyms": [
+    "Immigration",
+    "Arrival"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-03",
+   "word": "Irate",
+   "meaning": "Angry, furious",
+   "example": "He became irate when he found out someone had eaten his last slice of pizza—revenge was inevitable",
+   "form": "irate",
+   "antonyms": [
+    "Calm",
+    "Peaceful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-04",
+   "word": "Tentative",
+   "meaning": "Unconfirmed, subject to change",
+   "example": "Their tentative plans for a beach trip were quickly canceled when they realized they didn’t have enough sunscreen",
+   "form": "tentative",
+   "antonyms": [
+    "Definite",
+    "Certain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-05",
+   "word": "Merely",
+   "meaning": "Only; just",
+   "example": "He merely wanted a snack, but ended up devouring the entire cake",
+   "form": "merely",
+   "antonyms": [
+    "Significantly",
+    "Considerably"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-06",
+   "word": "Deceive",
+   "meaning": "To trick or mislead someone",
+   "example": "He deceived his little brother into believing that broccoli was just “green candy,” but the taste gave it away",
+   "form": "deceived",
+   "antonyms": [
+    "Honest",
+    "Inform"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-07",
+   "word": "Trifling",
+   "meaning": "Unimportant, insignificant",
+   "example": "Arguing over who gets the front seat seemed trifling compared to the fact that they were late for the concert",
+   "form": "trifling",
+   "antonyms": [
+    "Significant",
+    "Important"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-08",
+   "word": "Labyrinthine",
+   "meaning": "Complicated or confusing",
+   "example": "The school’s labyrinthine hallways made it feel like they needed a map and a compass just to find the cafeteria",
+   "form": "labyrinthine",
+   "antonyms": [
+    "Simple",
+    "Straightforward"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-09",
+   "word": "Decrepit",
+   "meaning": "1) Weak, disabled 2) In a run-down state, decayed",
+   "example": "The decrepit old house creaked so much, it sounded like it was telling ghost stories to itself",
+   "form": "decrepit",
+   "antonyms": [
+    "Sturdy",
+    "New"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-10",
+   "word": "Corroborate",
+   "meaning": "To confirm, to verify",
+   "example": "The detective corroborated the suspect’s alibi with security footage of him happily eating donuts at the time of the crime",
+   "form": "corroborated",
+   "antonyms": [
+    "Contradict",
+    "Disprove"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-11",
+   "word": "Obstinacy",
+   "meaning": "Stubbornness, unwilling to change",
+   "example": "His obstinacy about not asking for directions turned a 10-minute trip into a 2-hour adventure",
+   "form": "obstinacy",
+   "antonyms": [
+    "Flexibility",
+    "Open-mindedness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-12",
+   "word": "Confinement",
+   "meaning": "Imprisonment, captivity",
+   "example": "The dog’s brief confinement in the backyard felt like a lifetime, and the dramatic escape plan began at once",
+   "form": "confinement",
+   "antonyms": [
+    "Freedom",
+    "Release"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-13",
+   "word": "Monotony",
+   "meaning": "Boredom, dullness, lack of variety",
+   "example": "The monotony of online meetings was only broken by the occasional appearance of a surprise cat on screen",
+   "form": "monotony",
+   "antonyms": [
+    "Excitement",
+    "Variety"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-14",
+   "word": "Degrade",
+   "meaning": "Treat with disrespect",
+   "example": "The teacher reminded students not to degrade each other, even during competitive games of dodgeball",
+   "form": "degrade",
+   "antonyms": [
+    "Respect",
+    "Honor"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-15",
+   "word": "Dilemma",
+   "meaning": "A situation in which a difficult choice has to be made between 2 or more alternatives",
+   "example": "He faced a true dilemma: whether to spend his last dollar on ice cream or save it for tomorrow’s lunch",
+   "form": "dilemma",
+   "antonyms": [
+    "Solution",
+    "Certainty"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-16",
+   "word": "Conventional",
+   "meaning": "Traditional, accepted, mainstream, standard",
+   "example": "Wearing a suit to a pool party was far from conventional, but at least he looked sharp in the water",
+   "form": "conventional",
+   "antonyms": [
+    "Unorthodox",
+    "Unconventional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-17",
+   "word": "Proliferate",
+   "meaning": "Increase or grow rapidly",
+   "example": "His collection of quirky hats began to proliferate after he discovered a store that sold hats shaped like food",
+   "form": "proliferate",
+   "antonyms": [
+    "Decrease",
+    "Dwindle"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-18",
+   "word": "Aesthetic",
+   "meaning": "Concerned with beauty or the appreciation of beauty",
+   "example": "Her aesthetic sense was so strong that she could turn even the most ordinary room into a work of art",
+   "form": "aesthetic",
+   "antonyms": [
+    "Unattractive",
+    "Plain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-19",
+   "word": "Prominent",
+   "meaning": "Important; famous",
+   "example": "The prominent scientist was so famous that even aliens might recognize him if they came to Earth",
+   "form": "prominent",
+   "antonyms": [
+    "Obscure",
+    "Unimportant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-20",
+   "word": "Unwieldy",
+   "meaning": "Difficult to carry or move",
+   "example": "The unwieldy box of art supplies was so large that it looked like it was trying to move him, not the other way around",
+   "form": "unwieldy",
+   "antonyms": [
+    "Manageable",
+    "Convenient"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-21",
+   "word": "Unilaterally",
+   "meaning": "Done by only one person or group, without the agreement of others",
+   "example": "He unilaterally decided that every meeting should now involve cake, which no one objected to in the end.",
+   "form": "unilaterally",
+   "antonyms": [
+    "Jointly",
+    "Collaboratively"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-22",
+   "word": "Stimulate",
+   "meaning": "To trigger, spark, or activate; to excite",
+   "example": "The surprise visit from the puppy stimulated a wave of energy in the office that lasted for hours",
+   "form": "stimulated",
+   "antonyms": [
+    "Suppress",
+    "Dull"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-23",
+   "word": "Abate",
+   "meaning": "To become less intense or widespread",
+   "example": "The storm’s intensity finally began to abate, leaving behind a rainbow and a yard full of soggy shoes",
+   "form": "abate",
+   "antonyms": [
+    "Intensify",
+    "Escalate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-24",
+   "word": "Diligent",
+   "meaning": "Hard-working",
+   "example": "Her diligent study habits paid off when she aced the final exam, making her textbooks proud",
+   "form": "diligent",
+   "antonyms": [
+    "Lazy",
+    "Negligent"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-06-25",
+   "word": "Relegate",
+   "meaning": "To downgrade, to lower in rank or status",
+   "example": "After losing the championship, they were relegated to second-tier status, but they vowed to make a comeback.",
+   "form": "relegated",
+   "antonyms": [
+    "Promote",
+    "Elevate"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Beyond the Stars: How Space Tech Enhances Earth's Economy",
+  "subtitle": null,
+  "paragraphs": [
+   "In the expanding realm of space exploration, technological advancements have not *merely* pushed the boundaries of human reach but have also started to *proliferate* opportunities back on Earth, reshaping our economy in unforeseen ways. As satellites orbit in a seemingly *labyrinthine* dance above us, their applications in communication, weather forecasting, and even agriculture *corroborate* the growing economic impact of space technology.",
+   "The *demeanor* of the global market has shifted from skeptical to eagerly anticipative as the benefits of these technologies become more *prominent*. Yet, the integration of space-derived data into Earth’s industries presents a *dilemma*; while the potential is vast, the path is fraught with *labyrinthine* regulatory and logistical challenges. The transition from *conventional* methods to space-enhanced systems is *tentative*, marked by both excitement and *obstinacy* from different sectors, reluctant to abandon tried-and-true practices.",
+   "Space technology, once thought to be *unwieldy* and *decrepit*, has evolved. It now offers solutions that help *abate* the *monotony* of traditional processes and *stimulate* economic growth through enhanced resource management and disaster mitigation. However, this shift has not been without its casualties; some industries feel *relegated* to the sidelines, their roles diminished in the face of high-tech replacements.",
+   "The economic *confinement* that once defined global trade is slowly lifting. Countries no longer *unilaterally* dictate trade terms but instead find themselves part of a vast, interconnected network facilitated by satellites. This network, while *unwieldy*, challenges traditional notions of geopolitical sovereignty and commerce, making the global market a more competitive yet collaborative space.",
+   "Despite the *aesthetic* appeal and the *prominent* successes of space technologies, the path forward is *tentative*. Companies must be *diligent* in their development and deployment of space resources. Missteps can *degrade* public trust as quickly as successes can enhance it, and the potential to *deceive* —whether intentionally or not—remains a *trifling* yet real risk.",
+   "The ultimate goal of space exploration might still focus on the stars and planets, but the immediate returns are increasingly seen on Earth. The technologies developed above us help *stimulate* our economies below, turning what was once the stuff of science fiction into tangible benefits for our global society. As we continue to navigate this complex and *labyrinthine* journey, the economic landscapes of tomorrow promise to be as dynamic and diversified as the cosmos we strive to explore.",
+   "The concept of *emigration* has taken on new dimensions as we contemplate the possibility of colonizing other planets. This futuristic idea sparks both curiosity and concern, offering a solution to Earth's overpopulation and resource depletion. However, the discussions often leave environmentalists *irate* who argue that we should focus more on solving our planet's problems rather than escaping to another celestial body. They fear that diverting attention and resources to extraterrestrial colonies could undermine ongoing efforts to sustain and restore Earth's ecosystems."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Her calm ___ made her the perfect leader during the crisis, as her composed attitude reassured everyone around her. People were drawn to her confident and positive appearance.",
+   "options": [
+    "obstinacy",
+    "monotony",
+    "demeanor",
+    "confinement"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "After the political unrest, many people considered ___ to neighboring countries, hoping to start a new life abroad. Leaving their homeland was a difficult decision for most.",
+   "options": [
+    "confinement",
+    "emigration",
+    "trifling",
+    "relegate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The customer became ___ after waiting in line for over an hour without being helped. His frustration quickly turned to anger, and he demanded to see the manager.",
+   "options": [
+    "trifling",
+    "tentative",
+    "aesthetic",
+    "irate"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The meeting time is still ___, as we are waiting to hear back from a few key participants. We might need to reschedule if they can't attend.",
+   "options": [
+    "tentative",
+    "decrepit",
+    "unwieldy",
+    "obstinacy"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The witness’s testimony was essential to ___ the defendant's alibi, providing evidence that supported his version of events. This confirmation was key in the case.",
+   "options": [
+    "degrade",
+    "corroborate",
+    "stimulate",
+    "proliferate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His stubborn ___ was evident in the way he refused to consider anyone else's ideas during the meeting. No matter how much they tried to convince him, he remained unwilling to change.",
+   "options": [
+    "obstinacy",
+    "trifling",
+    "monotony",
+    "confinement"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The once beautiful building had become ___ after years of neglect, with crumbling walls and broken windows. The decayed state of the property made it unsafe to enter.",
+   "options": [
+    "unwieldy",
+    "prominent",
+    "trifling",
+    "decrepit"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The small disagreement over where to have lunch seemed ___ in comparison to the larger issues they were facing. It was unimportant and hardly worth arguing about.",
+   "options": [
+    "trifling",
+    "prominent",
+    "prolific",
+    "relegate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The artist’s latest exhibit focused on the ___ aspects of everyday objects, highlighting their hidden beauty. His work encouraged viewers to appreciate the world in new ways.",
+   "options": [
+    "obstinacy",
+    "conventional",
+    "aesthetic",
+    "prominent"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The new regulations caused the number of small businesses to ___, with new shops opening on every corner. The rapid growth of the industry surprised many experts.",
+   "options": [
+    "abate",
+    "proliferate",
+    "stimulate",
+    "unilaterally"
+   ],
+   "answer": 1
+  }
+ ]
+}

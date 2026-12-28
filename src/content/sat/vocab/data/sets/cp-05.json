@@ -1,0 +1,450 @@
+{
+ "id": "cp-05",
+ "part": "college-panda",
+ "set": 5,
+ "title": "The Red Jewel: The Cultural Tapestry of the Tomato",
+ "words": [
+  {
+   "id": "cp-05-01",
+   "word": "Engender",
+   "meaning": "To cause or give rise to (a feeling, situation, or condition)",
+   "example": "His unexpected compliment engendered a wave of confidence that carried her through the entire day",
+   "form": "engendered",
+   "antonyms": [
+    "Suppress",
+    "Prevent"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-02",
+   "word": "Temperament",
+   "meaning": "A person’s nature, character, or frame of mind",
+   "example": "His easygoing temperament made him the perfect mediator during family game night—especially when Monopoly got intense",
+   "form": "temperament",
+   "antonyms": [
+    "Irritability",
+    "Volatility"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-03",
+   "word": "Upheaval",
+   "meaning": "A sudden change or disruption, chaos",
+   "example": "The surprise snowstorm caused such an upheaval that even the snowmen were caught off guard",
+   "form": "upheaval",
+   "antonyms": [
+    "Stability",
+    "Calm"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-04",
+   "word": "Embrace",
+   "meaning": "To welcome with open arms, to accept or support willingly",
+   "example": "He embraced the idea of a pajama day at work, showing up in a full onesie without hesitation",
+   "form": "embraced",
+   "antonyms": [
+    "Reject",
+    "Shun"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-05",
+   "word": "Substantiate",
+   "meaning": "To show to be true",
+   "example": "He tried to substantiate his claim that aliens ate his homework by showing a blurry UFO picture—but no one was convinced.",
+   "form": "substantiate",
+   "antonyms": [
+    "Disprove",
+    "Refute"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-06",
+   "word": "Superficial",
+   "meaning": "Shallow, on the surface",
+   "example": "His knowledge of French was superficial, limited to knowing how to order croissants and say “bonjour.”",
+   "form": "superficial",
+   "antonyms": [
+    "Deep",
+    "Thorough"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-07",
+   "word": "Sovereignty",
+   "meaning": "Supreme power or authority",
+   "example": "The sovereignty of the tiny nation was symbolized by its proud flag, which was carried everywhere—even to picnics",
+   "form": "sovereignty",
+   "antonyms": [
+    "Subordination",
+    "Powerlessness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-08",
+   "word": "Lavish",
+   "meaning": "Luxurious",
+   "example": "The birthday party was so lavish, it had a chocolate fountain, fireworks, and a live band—just for the dog",
+   "form": "lavish",
+   "antonyms": [
+    "Frugal",
+    "Modest"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-09",
+   "word": "Crux",
+   "meaning": "The essence, the main point",
+   "example": "The crux of the mystery was solved when they realized the butler had been stealing all the cookies",
+   "form": "crux",
+   "antonyms": [
+    "Detail",
+    "Side issue"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-10",
+   "word": "Indifference",
+   "meaning": "Lack of interest and concern",
+   "example": "His indifference toward the new movie was clear—he spent more time looking at his phone than the screen",
+   "form": "indifference",
+   "antonyms": [
+    "Interest",
+    "Enthusiasm"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-11",
+   "word": "Tact",
+   "meaning": "Skillfulness and sensitivity in dealing with others or difficult issues",
+   "example": "She handled the awkward situation with such tact that no one even realized there had been a problem.",
+   "form": "tact",
+   "antonyms": [
+    "Insensitivity",
+    "Rudeness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-12",
+   "word": "Abundant",
+   "meaning": "Plentiful",
+   "example": "The garden was so abundant with vegetables that even the neighbors started leaving zucchini on each other’s doorsteps",
+   "form": "abundant",
+   "antonyms": [
+    "Scarce",
+    "Insufficient"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-13",
+   "word": "Viable",
+   "meaning": "Capable of working successfully, realistic, doable",
+   "example": "His plan to build a fort out of pillows and blankets was not only viable but also a masterpiece in engineering",
+   "form": "viable",
+   "antonyms": [
+    "Unworkable",
+    "Impractical"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-14",
+   "word": "Scorn",
+   "meaning": "Contempt, the feeling that someone or something is worthless",
+   "example": "He looked at the burnt toast with such scorn that you’d think it had personally insulted him.",
+   "form": "scorn",
+   "antonyms": [
+    "Admiration",
+    "Respect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-15",
+   "word": "Transgress",
+   "meaning": "Misbehave, disobey",
+   "example": "His decision to transgress the “No dessert before dinner” rule resulted in the sneakiest midnight ice cream raid ever",
+   "form": "transgress",
+   "antonyms": [
+    "Obey",
+    "Comply"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-16",
+   "word": "Analogy",
+   "meaning": "A comparison between two things",
+   "example": "Comparing his bad haircut to a mop was an analogy that perfectly captured the disaster",
+   "form": "analogy",
+   "antonyms": [
+    "Difference",
+    "Contrast"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-17",
+   "word": "Objection",
+   "meaning": "A reason for disagreeing",
+   "example": "His only objection to the plan was that it didn’t include any snacks—and that was a dealbreaker.",
+   "form": "objection",
+   "antonyms": [
+    "Agreement",
+    "Consent"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-18",
+   "word": "Construe",
+   "meaning": "To interpret in a particular way",
+   "example": "He construed her silence as agreement, but little did he know, she was just thinking about pizza",
+   "form": "construed",
+   "antonyms": [
+    "Misunderstand",
+    "Confuse"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-19",
+   "word": "Procure",
+   "meaning": "Obtain, acquire",
+   "example": "He managed to procure front-row tickets to the concert, a feat that felt like winning the lottery",
+   "form": "procure",
+   "antonyms": [
+    "Lose",
+    "Forfeit"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-20",
+   "word": "Evoke",
+   "meaning": "To bring to mind",
+   "example": "The smell of fresh-baked cookies evoked memories of childhood visits to his grandma’s house",
+   "form": "evoked",
+   "antonyms": [
+    "Suppress",
+    "Forget"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-21",
+   "word": "Depiction",
+   "meaning": "Portrayal, illustration",
+   "example": "The artist’s depiction of a cat playing the piano was so realistic, it almost seemed like the cat could play Mozart",
+   "form": "depiction",
+   "antonyms": [
+    "Misrepresentation",
+    "Distortion"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-22",
+   "word": "Burden",
+   "meaning": "A difficulty, problem, or responsibility",
+   "example": "Carrying his little brother on his shoulders all day at the amusement park was both a joy and a burden",
+   "form": "burden",
+   "antonyms": [
+    "Relief",
+    "Aid"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-23",
+   "word": "Recollection",
+   "meaning": "A memory; the act of remembering",
+   "example": "His recollection of the event was a little fuzzy, but he clearly remembered the giant cake at the end.",
+   "form": "recollection",
+   "antonyms": [
+    "Forgetfulness",
+    "Amnesia"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-24",
+   "word": "Tumult",
+   "meaning": "Confusion or disorder",
+   "example": "The tumult in the cafeteria was so loud, it sounded like a herd of elephants had taken over lunch.",
+   "form": "tumult",
+   "antonyms": [
+    "Peace",
+    "Order"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-05-25",
+   "word": "Concede",
+   "meaning": "Admit that something is true after first denying it",
+   "example": "After hours of debate, he finally conceded that pineapple on pizza wasn’t that bad",
+   "form": "conceded",
+   "antonyms": [
+    "Deny",
+    "Refute"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Red Jewel: The Cultural Tapestry of the Tomato",
+  "subtitle": null,
+  "paragraphs": [
+   "The journey of the tomato has been one of significant *upheaval*, transforming from a plant steeped in *scorn* and superstition to a cornerstone of global cuisines. The narrative of the tomato is not just a tale of its *abundant* proliferation but a story that *engenders* a deeper appreciation for how food can shape civilization.",
+   "Historically, the tomato was met with *indifference* and fear, mis*construed* as poisonous due to its bright red color and membership in the nightshade family. This *superficial* judgment delayed its acceptance in Europe until its *viability* was *substantiated* by those brave enough to *embrace* its potential. The *temperament* of European chefs gradually shifted from suspicion to curiosity, which was a crucial turning point.",
+   "The *sovereignty* of the tomato began in earnest with its introduction to the Mediterranean diets, where it found a *lavish* environment ripe for integration. The *crux* of this integration was the tomato’s versatility and its ability to enhance the flavors of traditional dishes. In Italy, for example, the tomato became synonymous with national identity, featuring prominently in dishes like pizza and pasta. This transformation was not without its *tumult*, as culinary purists initially resisted the new ingredient. However, the *analogy* of the tomato’s integration to that of the potato and corn—other New World foods—helped ease this transition.",
+   "In the Americas, the tomato was always more than a mere vegetable; it was a symbol of agricultural *sovereignty* and innovation. The stories of Indigenous peoples using tomatoes to sustain their communities are *recollection* passed down through generations, highlighting the plant’s role in survival and cultural resilience.",
+   "The *depiction* of the tomato in art and literature further *evokes* its ascent from an underestimated newcomer to a celebrated icon of culinary art. The image of a ripe, juicy tomato still *engenders* feelings of warmth and nostalgia, a testament to its role in family gatherings and festive meals. Its acceptance into cuisines around the world speaks to a universal *temperament* that values flavor and communal dining experiences.",
+   "Despite its popularity, there have been periods of *objection*—from economic concerns about overproduction to health scares that once again cast doubt on its safety. Yet, each challenge was met with *tact*, as the agricultural and culinary communities worked together to reinforce the reputation of the tomato as safe and beneficial.",
+   "Today, the tomato stands as a testament to the idea that the most *construed* and ordinary items can have extraordinary impacts on human life. To *concede* the significance of the tomato in global cuisines is to acknowledge a narrative filled with adaptation and appreciation.",
+   "As we contemplate the past and look to the future, the tomato continues to compel innovation in gastronomy, driving chefs to explore new flavors and combinations. Its story is a vibrant chapter in the history of food, one that continues to unfold across dinner tables and in the hearts of food lovers around the world.",
+   "In recent years, researchers have sought to *procure* heirloom varieties, which are not only more *viable* in terms of genetic diversity but also offer richer flavors. This endeavor, however, is not without its *burden*. Maintaining a wide array of tomato species requires meticulous care and often means navigating the complex regulations that *transgress* the simple act of seed sharing across borders. Despite these challenges, the commitment to preserving tomato diversity underscores its enduring appeal and importance to global food heritage."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The company’s new policy was designed to ___ more collaboration among team members. The hope was that it would create a stronger sense of unity in the workplace.",
+   "options": [
+    "engender",
+    "procure",
+    "embrace",
+    "evoke"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "His calm ___ allowed him to handle stressful situations without becoming overwhelmed. His composed character was admired by his colleagues.",
+   "options": [
+    "upheaval",
+    "scorn",
+    "indifference",
+    "temperament"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The sudden political ___ in the country led to widespread protests and demonstrations. The chaos disrupted daily life and created uncertainty for the future.",
+   "options": [
+    "scorn",
+    "transgress",
+    "upheaval",
+    "tact"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The community was quick to ___ the idea of building a new park, supporting it with donations and volunteer work. Their willingness to accept the project helped it move forward.",
+   "options": [
+    "construe",
+    "embrace",
+    "procure",
+    "burden"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The lawyer presented evidence to ___ his client’s claim of innocence. This proof was crucial in convincing the jury of the truth.",
+   "options": [
+    "evoke",
+    "substantiate",
+    "transgress",
+    "burden"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His knowledge of the topic was only ___, as he had only read a few articles. His shallow understanding became clear during the discussion.",
+   "options": [
+    "abundant",
+    "tact",
+    "superficial",
+    "viable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The king maintained complete ___ over the land, ruling without question. His supreme authority was recognized by all his subjects.",
+   "options": [
+    "sovereignty",
+    "crux",
+    "construe",
+    "tumult"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The millionaire’s ___ lifestyle included private jets and luxurious vacations. He spared no expense when it came to living in luxury.",
+   "options": [
+    "viable",
+    "lavish",
+    "superficial",
+    "tact"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ___ of the matter was whether the company had violated any laws. The main point of the discussion focused on this key issue.",
+   "options": [
+    "recollection",
+    "objection",
+    "analogy",
+    "crux"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Despite his poor behavior, the teacher showed ___ and handled the situation without losing her cool. Her sensitivity in dealing with difficult situations was remarkable.",
+   "options": [
+    "tact",
+    "indifference",
+    "tumult",
+    "objection"
+   ],
+   "answer": 0
+  }
+ ]
+}

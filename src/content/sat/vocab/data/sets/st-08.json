@@ -1,0 +1,417 @@
+{
+ "id": "st-08",
+ "part": "sat-words",
+ "set": 8,
+ "title": "Timur: Hero or Tyrant?",
+ "words": [
+  {
+   "id": "st-08-01",
+   "word": "Prestige",
+   "meaning": "High respect that people give to someone or something.",
+   "example": "Winning the prize brought her great prestige.",
+   "form": "prestige",
+   "antonyms": [],
+   "synonyms": [
+    "status"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-02",
+   "word": "Aggrandize",
+   "meaning": "To make someone seem more important than they are.",
+   "example": "The statue was built to aggrandize the leader.",
+   "form": "aggrandize",
+   "antonyms": [],
+   "synonyms": [
+    "glorify"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-08-03",
+   "word": "Transcends",
+   "meaning": "Goes beyond the usual limits of something.",
+   "example": "Her appeal transcends age; everyone seems to like her.",
+   "form": "transcends",
+   "antonyms": [],
+   "synonyms": [
+    "exceeds"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-08-04",
+   "word": "Surpassed",
+   "meaning": "Went beyond a level or limit; did better than.",
+   "example": "Her score surpassed everyone’s expectations.",
+   "form": "surpassed",
+   "antonyms": [],
+   "synonyms": [
+    "exceeded"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-05",
+   "word": "Reputation",
+   "meaning": "The general opinion people have of someone.",
+   "example": "The shop had a strong reputation for quality.",
+   "form": "reputation",
+   "antonyms": [],
+   "synonyms": [
+    "standing"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-06",
+   "word": "Overshadows",
+   "meaning": "Makes something else seem less important.",
+   "example": "The bad news overshadows everything else this week.",
+   "form": "overshadows",
+   "antonyms": [],
+   "synonyms": [
+    "outshines"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-07",
+   "word": "Overshadow",
+   "meaning": "To make something seem less important by comparison.",
+   "example": "One mistake threatened to overshadow his whole career.",
+   "form": "overshadow",
+   "antonyms": [],
+   "synonyms": [
+    "eclipse"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-08",
+   "word": "Outsized",
+   "meaning": "Much larger than normal.",
+   "example": "He had an outsized influence for someone so young.",
+   "form": "outsized",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-08-09",
+   "word": "Inferior",
+   "meaning": "Lower in quality or value.",
+   "example": "The cheaper model proved inferior and broke quickly.",
+   "form": "inferior",
+   "antonyms": [],
+   "synonyms": [
+    "worse"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-10",
+   "word": "Imposing",
+   "meaning": "Large and impressive in appearance.",
+   "example": "The old courthouse was an imposing building.",
+   "form": "imposing",
+   "antonyms": [],
+   "synonyms": [
+    "grand"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-11",
+   "word": "Exceed",
+   "meaning": "To go beyond a number or limit.",
+   "example": "If costs exceed income for too long, the business fails.",
+   "form": "exceed",
+   "antonyms": [],
+   "synonyms": [
+    "surpass"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-12",
+   "word": "Eclipsed",
+   "meaning": "Made to seem less important by something greater.",
+   "example": "His early work was eclipsed by his later success.",
+   "form": "eclipsed",
+   "antonyms": [],
+   "synonyms": [
+    "outshone"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-13",
+   "word": "Discredit",
+   "meaning": "To damage someone’s good name.",
+   "example": "The article was written to discredit the scientist.",
+   "form": "discredit",
+   "antonyms": [],
+   "synonyms": [
+    "undermine"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-08-14",
+   "word": "Designate",
+   "meaning": "To officially give something a name or role.",
+   "example": "The area was designated a national park in 1998.",
+   "form": "designated",
+   "antonyms": [],
+   "synonyms": [
+    "appoint"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-15",
+   "word": "Certification",
+   "meaning": "An official paper showing you have the right skills.",
+   "example": "You need a diving certification to rent the gear.",
+   "form": "certification",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-08-16",
+   "word": "Adept",
+   "meaning": "Very skilled at something.",
+   "example": "She is adept at solving problems quickly.",
+   "form": "adept",
+   "antonyms": [],
+   "synonyms": [
+    "skilled",
+    "expert"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-17",
+   "word": "Lighthearted about",
+   "meaning": "Relaxed and cheerful about something.",
+   "example": "He stayed lighthearted about the criticism.",
+   "form": "lighthearted about",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-08-18",
+   "word": "Outstrip",
+   "meaning": "To grow faster than or move ahead of.",
+   "example": "The town’s population began to outstrip its housing.",
+   "form": "outstrip",
+   "antonyms": [],
+   "synonyms": [
+    "outpace"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-19",
+   "word": "Palatable",
+   "meaning": "Acceptable or pleasant enough to accept.",
+   "example": "The deal was not ideal, but it was palatable to both.",
+   "form": "palatable",
+   "antonyms": [],
+   "synonyms": [
+    "acceptable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-08-20",
+   "word": "Unpalatable",
+   "meaning": "Unpleasant or hard to accept.",
+   "example": "The truth was unpalatable but clear.",
+   "form": "unpalatable",
+   "antonyms": [],
+   "synonyms": [
+    "unacceptable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-21",
+   "word": "Aperture",
+   "meaning": "A small opening that lets in light or air.",
+   "example": "The camera’s aperture was too small for the dark room.",
+   "form": "aperture",
+   "antonyms": [],
+   "synonyms": [
+    "opening"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-22",
+   "word": "Reprieve",
+   "meaning": "A short break from something hard or unpleasant.",
+   "example": "The rain gave the farmers a brief reprieve.",
+   "form": "reprieve",
+   "antonyms": [],
+   "synonyms": [
+    "relief"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-08-23",
+   "word": "Oddity",
+   "meaning": "Something strange or unusual.",
+   "example": "A left-handed clock was seen as a charming oddity.",
+   "form": "oddity",
+   "antonyms": [],
+   "synonyms": [
+    "curiosity"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-24",
+   "word": "Coincidence",
+   "meaning": "When things happen together by chance.",
+   "example": "We booked the same hotel by pure coincidence.",
+   "form": "coincidence",
+   "antonyms": [],
+   "synonyms": [
+    "chance"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-08-25",
+   "word": "Incident",
+   "meaning": "An event, often one that causes trouble.",
+   "example": "The security incident was handled within an hour.",
+   "form": "incident",
+   "antonyms": [],
+   "synonyms": [
+    "event"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Timur: Hero or Tyrant?",
+  "subtitle": "How reputation is built, inflated, and torn down",
+  "paragraphs": [
+   "In the centre of Tashkent stands a statue of a man on horseback, gazing out over the city. He is Amir Timur, the conqueror who six hundred years ago made Samarkand the capital of an empire that reached across much of Asia. To Uzbekistan he is a founding figure, the source of one of the most brilliant periods in the region’s history. To some of the lands his armies entered, his name meant something very different. The story of his *reputation* is a lesson in how one life can be judged in opposite ways.",
+   "Begin with what is not in dispute. Timur was a commander of extraordinary ability, *adept* at war as few in history have been. He built an empire that *surpassed* in size almost anything the region had seen, and his power was *outsized* even by the standards of a hard age. The *prestige* of his court drew scholars, artists, and architects to Samarkand, and the city he raised there, with its great mosques and tiled domes, has *overshadowed* the work of many later rulers. In that sense his achievement *transcends* his own century: the Timurid age he began produced Ulug’bek’s astronomy and some of the finest architecture in the Islamic world.",
+   "But the same campaigns that built that *prestige* were, for the people on the other side of them, a catastrophe. Timur’s conquests were destructive and costly in human life, as the great conquests of that era generally were, and the cities that resisted him were treated harshly. To his enemies he was no hero but a destroyer, and the accounts they left try hard to *discredit* the image of the wise ruler that his own court promoted.",
+   "Which judgement is right? The honest answer is that both describe real things, and neither alone is the whole man. Powerful conquerors are rarely simply good or simply cruel; they tend to be remembered as heroes by the people whose greatness they founded and as tyrants by the people they defeated. Timur’s reputation does not *exceed* the facts in either direction so much as it splits along them.",
+   "What is striking is how a reputation can recover across centuries. For a long time, under Soviet rule, Timur’s memory was pushed aside and his achievements made to seem *inferior* to a story imposed from outside. After independence Uzbekistan restored him to the centre of its history, and the figure once *eclipsed* became a national symbol again. Nations, like people, choose which parts of their past to *aggrandize* and which to set down, and Timur is a case where that choice was made deliberately and in full view.",
+   "The point of studying a figure like this is not to settle whether he was good or bad. It is to notice that a reputation is never a simple fact about a person. It is a judgement, made by particular people, from a particular place, for particular reasons, and it shifts with the vantage point of those who make it."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The old government building was ___, its stone columns rising high above all.",
+   "options": [
+    "imposing",
+    "inferior",
+    "adept",
+    "outsized"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "All her earlier novels were ___ by the huge success of her third.",
+   "options": [
+    "discredited",
+    "eclipsed",
+    "aggrandized",
+    "surpassed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The campaign aimed not to answer the evidence but to ___ the scientist.",
+   "options": [
+    "designate",
+    "outstrip",
+    "discredit",
+    "aggrandize"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The proposal became more ___ once its worst clause was removed.",
+   "options": [
+    "palatable",
+    "inferior",
+    "imposing",
+    "unpalatable"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After years in the role, she was remarkably ___ at reading people.",
+   "options": [
+    "lighthearted",
+    "inferior",
+    "imposing",
+    "adept"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "They chose the same place that summer — a complete ___.",
+   "options": [
+    "oddity",
+    "coincidence",
+    "reprieve",
+    "incident"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Within five years, demand began to ___ the capacity of every factory.",
+   "options": [
+    "transcend",
+    "exceed",
+    "outstrip",
+    "surpass"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The snowfall gave the rescue teams a brief ___ from the danger.",
+   "options": [
+    "reprieve",
+    "prestige",
+    "incident",
+    "oddity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The findings were deeply ___ to the board, showing costs far too high.",
+   "options": [
+    "inferior",
+    "adept",
+    "palatable",
+    "unpalatable"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The scholarship carried enormous ___ and was the field’s highest honour.",
+   "options": [
+    "reputation",
+    "prestige",
+    "coincidence",
+    "certification"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "st-01",
+ "part": "sat-words",
+ "set": 1,
+ "title": "How Do We Know What’s True?",
+ "words": [
+  {
+   "id": "st-01-01",
+   "word": "Substantiated",
+   "meaning": "Backed up with evidence; proved true.",
+   "example": "The detective’s theory was substantiated when the missing letter turned up.",
+   "form": "substantiated",
+   "antonyms": [],
+   "synonyms": [
+    "confirmed"
+   ],
+   "top300": false,
+   "uzbek": "dalillar bilan isbotlangan",
+   "partOfSpeech": "adjective",
+   "ipa": "/səbˈstænʃieɪtɪd/",
+   "tip": "The verb is “substantiate”. A claim is substantiated by evidence."
+  },
+  {
+   "id": "st-01-02",
+   "word": "Substantiate",
+   "meaning": "To give evidence that proves a claim.",
+   "example": "You cannot substantiate so serious a charge with a single rumour.",
+   "form": "substantiate",
+   "antonyms": [],
+   "synonyms": [
+    "back up"
+   ],
+   "top300": true,
+   "uzbek": "dalil bilan isbotlamoq",
+   "partOfSpeech": "verb",
+   "ipa": "/səbˈstænʃieɪt/",
+   "tip": "Partner words: substantiate a claim or a charge. Not “substantial” (large)."
+  },
+  {
+   "id": "st-01-03",
+   "word": "Corroborate",
+   "meaning": "To support a claim with evidence from another source.",
+   "example": "A second witness came forward to corroborate her account.",
+   "form": "corroborate",
+   "antonyms": [],
+   "synonyms": [
+    "confirm"
+   ],
+   "top300": true,
+   "uzbek": "boshqa dalil bilan tasdiqlamoq",
+   "partOfSpeech": "verb",
+   "ipa": "/kəˈrɒbəreɪt/",
+   "tip": "co- = together: a second source supports the first. Partner: corroborate a story."
+  },
+  {
+   "id": "st-01-04",
+   "word": "Verifiable",
+   "meaning": "Able to be checked and proved true.",
+   "example": "A careful report sticks to verifiable facts rather than guesses.",
+   "form": "verifiable",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "tekshirib koʻrsa boʻladigan",
+   "partOfSpeech": "adjective",
+   "ipa": "/ˈverɪfaɪəbl/",
+   "tip": "verify + -able = you can check it. Partner: verifiable facts."
+  },
+  {
+   "id": "st-01-05",
+   "word": "Unsupported by",
+   "meaning": "Not backed or confirmed by.",
+   "example": "His bold theory was unsupported by any real evidence.",
+   "form": "unsupported by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "…ga asoslanmagan",
+   "partOfSpeech": "adjective phrase",
+   "ipa": "/ˌʌnsəˈpɔːtɪd baɪ/",
+   "tip": "Typical: a claim unsupported by evidence. The opposite is “backed by”."
+  },
+  {
+   "id": "st-01-06",
+   "word": "Confirmed",
+   "meaning": "Shown to be true or certain.",
+   "example": "The lab results confirmed what the doctor had suspected.",
+   "form": "confirmed",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "tasdiqlangan",
+   "partOfSpeech": "adjective",
+   "ipa": "/kənˈfɜːmd/",
+   "tip": "The verb is “confirm”. Partner: confirmed by tests, a confirmed case."
+  },
+  {
+   "id": "st-01-07",
+   "word": "Attest to",
+   "meaning": "To state or prove that something is true.",
+   "example": "Three colleagues could attest to where he was that night.",
+   "form": "attest to",
+   "antonyms": [],
+   "synonyms": [
+    "vouch for"
+   ],
+   "top300": false,
+   "uzbek": "guvohlik bermoq",
+   "partOfSpeech": "phrasal verb",
+   "ipa": "/əˈtest tuː/",
+   "tip": "Formal. Pattern: attest to + a fact, for example attest to her honesty."
+  },
+  {
+   "id": "st-01-08",
+   "word": "Validate",
+   "meaning": "To confirm that something is correct or sound.",
+   "example": "Other scientists repeated the work to validate the result.",
+   "form": "validate",
+   "antonyms": [],
+   "synonyms": [
+    "verify"
+   ],
+   "top300": false,
+   "uzbek": "toʻgʻriligini tasdiqlamoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ˈvælɪdeɪt/",
+   "tip": "valid = correct and sound. Partner: validate a result or a theory."
+  },
+  {
+   "id": "st-01-09",
+   "word": "Evince",
+   "meaning": "To show a quality or feeling clearly.",
+   "example": "Her steady answers evince a deep grasp of the subject.",
+   "form": "evince",
+   "antonyms": [],
+   "synonyms": [
+    "display"
+   ],
+   "top300": true,
+   "uzbek": "yaqqol koʻrsatmoq (sifat, his)",
+   "partOfSpeech": "verb",
+   "ipa": "/ɪˈvɪns/",
+   "tip": "Formal. Partner: evince interest or a grasp of. Not “evict” (throw out)."
+  },
+  {
+   "id": "st-01-10",
+   "word": "Authenticated by",
+   "meaning": "Proved genuine by.",
+   "example": "The painting was authenticated by two leading historians.",
+   "form": "authenticated by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "…tomonidan haqiqiyligi tasdiqlangan",
+   "partOfSpeech": "adjective phrase",
+   "ipa": "/ɔːˈθentɪkeɪtɪd baɪ/",
+   "tip": "authentic = real, not fake. Partner: authenticated by experts."
+  },
+  {
+   "id": "st-01-11",
+   "word": "Warranted",
+   "meaning": "Justified by good reasons or evidence.",
+   "example": "Given the new findings, a second inquiry was clearly warranted.",
+   "form": "warranted",
+   "antonyms": [],
+   "synonyms": [
+    "justified"
+   ],
+   "top300": true,
+   "uzbek": "asosli, oqlangan",
+   "partOfSpeech": "adjective",
+   "ipa": "/ˈwɒrəntɪd/",
+   "tip": "Partner: concern or action is warranted. A noun too: a warrant (a legal paper)."
+  },
+  {
+   "id": "st-01-12",
+   "word": "Veritable",
+   "meaning": "Real; truly deserving the name.",
+   "example": "The old library was a veritable treasure house of rare books.",
+   "form": "veritable",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true,
+   "uzbek": "haqiqiy, chinakam",
+   "partOfSpeech": "adjective",
+   "ipa": "/ˈverɪtəbl/",
+   "tip": "From Latin veritas = truth. It comes before a noun: a veritable feast."
+  },
+  {
+   "id": "st-01-13",
+   "word": "Substantial",
+   "meaning": "Large in size, value, or importance.",
+   "example": "They had gathered substantial evidence before going to court.",
+   "form": "substantial",
+   "antonyms": [],
+   "synonyms": [
+    "considerable"
+   ],
+   "top300": false,
+   "uzbek": "katta, salmoqli",
+   "partOfSpeech": "adjective",
+   "ipa": "/səbˈstænʃl/",
+   "tip": "Partner: substantial evidence or amount. Not “substantiate” (to prove)."
+  },
+  {
+   "id": "st-01-14",
+   "word": "Sponsor",
+   "meaning": "To fund or support a person or project.",
+   "example": "A local firm agreed to sponsor the school science fair.",
+   "form": "sponsor",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "homiylik qilmoq, moliyalashtirmoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ˈspɒnsə/",
+   "tip": "Partner: sponsor an event or a student. A noun too: a sponsor."
+  },
+  {
+   "id": "st-01-15",
+   "word": "Nullify",
+   "meaning": "To cancel something or leave it with no effect.",
+   "example": "Fresh evidence can nullify a verdict reached years before.",
+   "form": "nullify",
+   "antonyms": [],
+   "synonyms": [
+    "cancel out"
+   ],
+   "top300": true,
+   "uzbek": "yoʻqqa chiqarmoq, kuchsiz qilib qoʻymoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ˈnʌlɪfaɪ/",
+   "tip": "null = zero, nothing. Partner: nullify a verdict or an effect."
+  },
+  {
+   "id": "st-01-16",
+   "word": "Manifest",
+   "meaning": "To show something clearly; make it plain.",
+   "example": "The illness can manifest itself long before any test detects it.",
+   "form": "manifest",
+   "antonyms": [],
+   "synonyms": [
+    "reveal"
+   ],
+   "top300": true,
+   "uzbek": "namoyon boʻlmoq, koʻrinmoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ˈmænɪfest/",
+   "tip": "Pattern: manifest itself (as or in). An adjective too: clear, obvious."
+  },
+  {
+   "id": "st-01-17",
+   "word": "Justify",
+   "meaning": "To show that something is right or reasonable.",
+   "example": "She had enough evidence to justify reopening the case.",
+   "form": "justify",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "oqlamoq, asoslab bermoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ˈdʒʌstɪfaɪ/",
+   "tip": "just = fair. Partner: justify a decision or the cost."
+  },
+  {
+   "id": "st-01-18",
+   "word": "Impugn",
+   "meaning": "To attack as false or dishonest; cast doubt on.",
+   "example": "He tried to impugn the witness rather than answer the charge.",
+   "form": "impugn",
+   "antonyms": [],
+   "synonyms": [
+    "challenge"
+   ],
+   "top300": true,
+   "uzbek": "shubha ostiga qoʻymoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ɪmˈpjuːn/",
+   "tip": "Partner: impugn someone's honesty or motives. Not “impute” or “impose”."
+  },
+  {
+   "id": "st-01-19",
+   "word": "Improve on",
+   "meaning": "To do or make better than before.",
+   "example": "The new study improved on the old one by testing more people.",
+   "form": "improved on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "…dan yaxshiroq qilmoq",
+   "partOfSpeech": "phrasal verb",
+   "ipa": "/ɪmˈpruːv ɒn/",
+   "tip": "improve on = do better than something that already exists."
+  },
+  {
+   "id": "st-01-20",
+   "word": "Improve",
+   "meaning": "To make or become better.",
+   "example": "Careful checking improves the reliability of any result.",
+   "form": "improves",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "yaxshilamoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ɪmˈpruːv/",
+   "tip": "Partner: improve skills or results. It can have an object, or not."
+  },
+  {
+   "id": "st-01-21",
+   "word": "Exhibit",
+   "meaning": "To show or display, often as evidence.",
+   "example": "The samples exhibited clear signs of contamination.",
+   "form": "exhibited",
+   "antonyms": [],
+   "synonyms": [
+    "display"
+   ],
+   "top300": false,
+   "uzbek": "namoyish etmoq, koʻrsatmoq",
+   "partOfSpeech": "verb",
+   "ipa": "/ɪɡˈzɪbɪt/",
+   "tip": "Partner: exhibit signs or symptoms. A noun too: an exhibit in a museum."
+  },
+  {
+   "id": "st-01-22",
+   "word": "Enhanced",
+   "meaning": "Made greater in quality or value.",
+   "example": "The enhanced images revealed details the originals had hidden.",
+   "form": "enhanced",
+   "antonyms": [],
+   "synonyms": [
+    "improved"
+   ],
+   "top300": false,
+   "uzbek": "yaxshilangan, sifati oshirilgan",
+   "partOfSpeech": "adjective",
+   "ipa": "/ɪnˈhɑːnst/",
+   "tip": "en- = make: enhance = make higher. Partner: enhanced images, enhanced security."
+  },
+  {
+   "id": "st-01-23",
+   "word": "Credible",
+   "meaning": "Believable; worth taking seriously.",
+   "example": "Without a source, even a true story sounds less credible.",
+   "form": "credible",
+   "antonyms": [],
+   "synonyms": [
+    "convincing"
+   ],
+   "top300": false,
+   "uzbek": "ishonchli, ishonarli",
+   "partOfSpeech": "adjective",
+   "ipa": "/ˈkredəbl/",
+   "tip": "cred = believe. Not “credulous” (believes too easily)."
+  },
+  {
+   "id": "st-01-24",
+   "word": "Annul",
+   "meaning": "To cancel something officially so it no longer counts.",
+   "example": "A court can annul a contract signed under threat.",
+   "form": "annul",
+   "antonyms": [],
+   "synonyms": [
+    "void"
+   ],
+   "top300": true,
+   "uzbek": "rasman bekor qilmoq",
+   "partOfSpeech": "verb",
+   "ipa": "/əˈnʌl/",
+   "tip": "an- + null: make it null. Partner: annul a marriage, a contract or an election."
+  },
+  {
+   "id": "st-01-25",
+   "word": "Anecdotal",
+   "meaning": "Based on personal stories, not careful study.",
+   "example": "The cure has only anecdotal support, not a single proper trial.",
+   "form": "anecdotal",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false,
+   "uzbek": "alohida hikoyalarga asoslangan",
+   "partOfSpeech": "adjective",
+   "ipa": "/ˌænɪkˈdəʊtl/",
+   "tip": "anecdote = a short personal story. Anecdotal evidence = stories, not data."
+  }
+ ],
+ "passage": {
+  "title": "How Do We Know What’s True?",
+  "subtitle": "Evidence, proof, and the gap between believing and knowing",
+  "paragraphs": [
+   "How do we know that something is true? Not merely that we believe it, or that it feels right, but that it actually holds. The question sounds simple and is not, and the whole machinery of science, law, and careful thought exists to answer it. At its centre is one idea: a claim is worth believing to the degree that it can be *substantiated*, backed by something more than the confidence of the person making it.",
+   "The basic tool is evidence. To *substantiate* a claim is to provide evidence that supports it, and the more independent that evidence, the stronger the claim. A single report may be mistaken, but when a second source comes forward to *corroborate* it, confirming the same thing from a different direction, the claim grows firmer. The strongest claims are *verifiable*: anyone who doubts them can check for themselves and see the matter *confirmed*. A claim *unsupported by* any evidence at all, however confidently stated, has earned no belief.",
+   "Not all evidence is equal. A witness can *attest to* what they saw, but human memory is fallible, and testimony alone rarely settles a serious question. Documents and objects can be *authenticated by* experts, shown to be genuine rather than forged. The aim throughout is to *validate* a claim, to confirm that it is accurate, and a claim the evidence genuinely *evinces*, that the facts plainly show, is one a careful person can accept. When belief is *warranted* by the evidence in this way, it is no longer mere opinion.",
+   "A great deal of error comes from trusting the wrong kind of support. The weakest is the *anecdotal*: a single vivid story, someone’s personal experience, offered as though it settled a general question. Anecdotes feel *credible* precisely because they are concrete and memorable, but one story, however striking, is not proof. A *veritable* mountain of such stories still does not equal a single careful study, because the plural of anecdote is not data.",
+   "Establishing truth also means being willing to tear claims down. To *impugn* a claim is to call its honesty or soundness into question, and this is not hostility but the ordinary work of inquiry. New evidence can *nullify* an old conclusion, and a finding once accepted may have to be *annulled* entirely when better information arrives. A claim that cannot survive being challenged was never as solid as it looked.",
+   "The honest position, then, is to ask of any claim what would *justify* believing it. What evidence is there, how good is it, and does the claim *manifest* itself in ways we can check, or does it merely *exhibit* the confidence of its champion? To know what is true is not to feel sure. It is to have looked for the evidence, weighed it honestly, and believed only as much as that evidence will *substantiate*."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A second witness came forward to ___ her account of the accident.",
+   "options": [
+    "nullify",
+    "corroborate",
+    "annul",
+    "impugn"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Without a named source, even a true report seems less ___.",
+   "options": [
+    "credible",
+    "anecdotal",
+    "warranted",
+    "substantial"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The lawyer could not ___ so serious a charge with a single rumour.",
+   "options": [
+    "annul",
+    "substantiate",
+    "impugn",
+    "nullify"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Two leading historians ___ the painting, proving it was genuine.",
+   "options": [
+    "annulled",
+    "impugned",
+    "nullified",
+    "authenticated"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His bold theory was ___ any real evidence and convinced no one.",
+   "options": [
+    "unsupported by",
+    "confirmed by",
+    "corroborated by",
+    "validated by"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Fresh DNA evidence can ___ a conviction reached decades earlier.",
+   "options": [
+    "validate",
+    "substantiate",
+    "nullify",
+    "corroborate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Three coworkers could ___ where he had been that evening.",
+   "options": [
+    "nullify",
+    "attest to",
+    "annul",
+    "impugn"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Other scientists repeated the test to ___ the surprising result.",
+   "options": [
+    "impugn",
+    "annul",
+    "validate",
+    "nullify"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The treatment has only ___ support, not one proper trial behind it.",
+   "options": [
+    "verifiable",
+    "substantial",
+    "credible",
+    "anecdotal"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The new evidence was strong enough to ___ reopening the closed case.",
+   "options": [
+    "justify",
+    "nullify",
+    "annul",
+    "impugn"
+   ],
+   "answer": 0
+  }
+ ]
+}

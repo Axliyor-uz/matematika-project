@@ -1,0 +1,450 @@
+{
+ "id": "cp-10",
+ "part": "college-panda",
+ "set": 10,
+ "title": "The Quantum Leap: Reshaping Data Security",
+ "words": [
+  {
+   "id": "cp-10-01",
+   "word": "Indignation",
+   "meaning": "Anger or annoyance",
+   "example": "His indignation was obvious when he discovered his favorite snack was missing, and the culprit was his own dog",
+   "form": "indignation",
+   "antonyms": [
+    "Calmness",
+    "Contentment"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-02",
+   "word": "Fetter",
+   "meaning": "To restrict or restrain, to put in chains",
+   "example": "The strict rules fettered his creativity, making it impossible to express himself freely in art class",
+   "form": "fettered",
+   "antonyms": [
+    "Free",
+    "Release"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-03",
+   "word": "Rigid",
+   "meaning": "Stiff, firm, unchangeable",
+   "example": "His rigid schedule allowed no room for spontaneous ice cream breaks, much to the dismay of his friends",
+   "form": "rigid",
+   "antonyms": [
+    "Flexible",
+    "Adaptable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-04",
+   "word": "Cultivate",
+   "meaning": "To grow, to develop",
+   "example": "She worked hard to cultivate a love of reading in her children by filling the house with books",
+   "form": "cultivate",
+   "antonyms": [
+    "Neglect",
+    "Abandon"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-05",
+   "word": "Juvenile",
+   "meaning": "Young, childish, immature",
+   "example": "His juvenile sense of humor made everyone roll their eyes, especially when he pulled out the whoopee cushion",
+   "form": "juvenile",
+   "antonyms": [
+    "Mature",
+    "Adult"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-06",
+   "word": "Convulsion",
+   "meaning": "A sudden, violent, irregular movement of the body",
+   "example": "His attempt to dance looked more like a series of convulsions, but at least he was having fun",
+   "form": "convulsions",
+   "antonyms": [
+    "Calmness",
+    "Stillness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-07",
+   "word": "Devise",
+   "meaning": "To plan or invent by careful thought",
+   "example": "They devised an elaborate plan to surprise their friend, which involved cake, balloons, and a marching band",
+   "form": "devised",
+   "antonyms": [
+    "Improvise",
+    "Forget"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-08",
+   "word": "Immure",
+   "meaning": "To imprison someone against their will",
+   "example": "The villain planned to immure the hero in a tower, but the hero had other ideas—like escaping through the window",
+   "form": "immure",
+   "antonyms": [
+    "Release",
+    "Liberate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-09",
+   "word": "Perturb",
+   "meaning": "To make someone anxious or unsettled; to disturb",
+   "example": "The creepy noises coming from the attic perturbed him so much that he slept with the lights on",
+   "form": "perturbed",
+   "antonyms": [
+    "Calm",
+    "Soothe"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-10",
+   "word": "Solicitude",
+   "meaning": "Care or concern for someone or something",
+   "example": "His grandmother’s constant solicitude meant she was always asking if he’d eaten enough or needed a sweater",
+   "form": "solicitude",
+   "antonyms": [
+    "Indifference",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-11",
+   "word": "Pervasive",
+   "meaning": "Spreading widely throughout an area or group of people",
+   "example": "The pervasive smell of freshly baked cookies filled the entire house, drawing everyone to the kitchen.",
+   "form": "pervasive",
+   "antonyms": [
+    "Limited",
+    "Contained"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-12",
+   "word": "Tyranny",
+   "meaning": "Cruel and abusive government or rule",
+   "example": "The king’s tyranny led to a revolt as people demanded freedom from his unfair laws.",
+   "form": "tyranny",
+   "antonyms": [
+    "Freedom",
+    "Democracy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-13",
+   "word": "Apprehensive",
+   "meaning": "Anxious or fearful that something bad or unpleasant will happen",
+   "example": "He was apprehensive about skydiving, but once he jumped, the fear turned into excitement",
+   "form": "apprehensive",
+   "antonyms": [
+    "Confident",
+    "Relaxed"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-14",
+   "word": "Provision",
+   "meaning": "1) A condition or requirement in a legal document 2) The act of providing services or resources",
+   "example": "The contract had a provision that allowed them to cancel anytime, which gave them peace of mind",
+   "form": "provision",
+   "antonyms": [
+    "Refusal",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-15",
+   "word": "Insolent",
+   "meaning": "Showing a rude lack of respect",
+   "example": "His insolent remark to the teacher earned him a trip to the principal’s office",
+   "form": "insolent",
+   "antonyms": [
+    "Polite",
+    "Respectful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-16",
+   "word": "Consensus",
+   "meaning": "General agreement",
+   "example": "After much debate, the group reached a consensus to order pizza for dinner.",
+   "form": "consensus",
+   "antonyms": [
+    "Disagreement",
+    "Division"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-17",
+   "word": "Discord",
+   "meaning": "Disagreement between people",
+   "example": "The discord between the two teams was so intense that even the referees couldn’t calm things down",
+   "form": "discord",
+   "antonyms": [
+    "Harmony",
+    "Agreement"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-18",
+   "word": "Complement (verb)",
+   "meaning": "To add to (something) in a way that enhances or completes it",
+   "example": "The spicy salsa complemented the mild guacamole perfectly, creating a delicious balance of flavors.",
+   "form": "complemented",
+   "antonyms": [
+    "Contrast",
+    "Clash"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-19",
+   "word": "Mortify",
+   "meaning": "To cause (someone) to feel embarrassed, ashamed, or humiliated",
+   "example": "He was mortified when his phone rang loudly in the middle of the silent library.",
+   "form": "mortified",
+   "antonyms": [
+    "Comfort",
+    "Praise"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-20",
+   "word": "Dissipate",
+   "meaning": "To disappear or evaporate",
+   "example": "The fog dissipated as the sun rose, revealing a clear view of the mountains",
+   "form": "dissipated",
+   "antonyms": [
+    "Gather",
+    "Accumulate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-21",
+   "word": "Doctrine",
+   "meaning": "A belief or set of beliefs",
+   "example": "The school’s doctrine emphasized kindness and respect for all, values they instilled in every student",
+   "form": "doctrine",
+   "antonyms": [
+    "Ambiguity",
+    "Doubt"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-22",
+   "word": "Incomprehensible",
+   "meaning": "Not able to be understood",
+   "example": "His handwriting was so messy that it was completely incomprehensible, leaving everyone guessing what the note said",
+   "form": "incomprehensible",
+   "antonyms": [
+    "Understandable",
+    "Clear"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-23",
+   "word": "Recount",
+   "meaning": "To tell someone about something, to give a report of an event",
+   "example": "He eagerly recounted the story of his adventure at the amusement park, complete with sound effects and dramatic pauses",
+   "form": "recounted",
+   "antonyms": [
+    "Conceal",
+    "Hide"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-24",
+   "word": "Inefficacious",
+   "meaning": "Unable to produce the intended result",
+   "example": "His attempt to fix the leaky faucet with duct tape was inefficacious, and water sprayed everywhere",
+   "form": "inefficacious",
+   "antonyms": [
+    "Effective",
+    "Successful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-10-25",
+   "word": "Adversary",
+   "meaning": "One’s opponent or enemy",
+   "example": "His adversary in the chess tournament was a fierce competitor, but he managed to win with a clever move",
+   "form": "adversary",
+   "antonyms": [
+    "Ally",
+    "Friend"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Quantum Leap: Reshaping Data Security",
+  "subtitle": null,
+  "paragraphs": [
+   "In the ever-evolving landscape of technology, the development of quantum computing stands as a pivotal *doctrine* set to revolutionize the realms of computation and data security. This cutting-edge technology, while still in its *juvenile* stages, promises capabilities so vast they are almost *incomprehensible* to the current standards of computing.",
+   "Quantum computers, with their ability to process exponentially more data than classical computers, bring a wave of potential that could either *dissipate* current security protocols or reinforce them to unprecedented levels. The core of quantum computing lies in its use of qubits, which, unlike traditional bits, can represent numerous possible combinations of 1 and 0 at the same time. This ability to handle a multitude of states simultaneously could effectively *fetter* the *tyranny* of hackers and *adversaries* who thrive on the limitations of classical computing.",
+   "However, the path to integrating quantum computing into everyday data security systems is not without its *convulsions*. The radical shift from binary to quantum is a *rigid* challenge that requires rethinking the very fabric of current cryptographic techniques. Companies and governments alike are *perturbed* by the dual nature of quantum computing—its potential to secure data like never before, while also posing a significant threat if harnessed by the wrong hands.",
+   "Amidst this technological upheaval, the scientific community continues to *cultivate* a *consensus* on the best approaches to quantum computing adoption. The *solicitude* for data integrity and privacy has never been more critical, prompting researchers to *devise* new algorithms that could harness the power of quantum mechanics safely and effectively. These efforts are driven by the *apprehension* that conventional encryption methods could soon become obsolete, leaving sensitive information exposed.",
+   "The development of quantum-resistant encryption is an attempt to preemptively *immure* data against the *inefficacious* attacks of tomorrow. Such proactive measures are necessary to ensure that as quantum capabilities become more *pervasive*, they *complement* rather than complicate the landscape of cybersecurity.",
+   "Yet, this transition is marred by *discord*, as debates over the ethical implications and the fear of an impending quantum *tyranny* grow. The potential for quantum computers to break traditional encryption has introduced a new form of *indignation*, particularly among those who fear the rise of an all-seeing technological overlord. Despite these concerns, the forward march of quantum research is seen as essential, albeit fraught with moral and practical complexities.",
+   "In the broader narrative, as security experts *recount* their trials and breakthroughs, a vivid picture emerges: quantum computing, though still budding, is set to redefine the boundaries of what is technologically possible. As these machines grow from prototypes to practical tools, their integration into data security will likely follow a path of cautious optimism, marked by rigorous testing and *provision* for unexpected challenges.",
+   "The implications of quantum computing extend beyond mere data protection; they promise a new era of efficiency and speed in processing that could *dissipate* current computational limitations. Yet, as with any disruptive technology, the journey will be punctuated by moments of triumph and *mortification*, as the global community navigates its profound impact on privacy, security, and beyond.",
+   "In conclusion, quantum computing remains a *rigid* yet fascinating frontier in the quest for ultimate data security. Its development is a testament to human ingenuity—a beacon of hope against the *insolent* challenges of cyber threats and a potential key to unlocking new realms of digital safety and efficiency."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Her ___ at being unfairly accused of the mistake was clear from the way she slammed the door. The anger she felt was hard to contain.",
+   "options": [
+    "solicitude",
+    "provision",
+    "indignation",
+    "discord"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The new rules seemed to ___ the workers, limiting their ability to take breaks and making their jobs harder. The restrictions made them feel chained down.",
+   "options": [
+    "immure",
+    "fetter",
+    "cultivate",
+    "dissipate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The company’s policies were so ___ that employees had no room for creativity or change. Their strict and unchangeable nature frustrated the staff.",
+   "options": [
+    "insolent",
+    "pervasive",
+    "rigid",
+    "apprehensive"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Farmers must ___ the land to ensure healthy crops each season. Proper care and development lead to successful harvests.",
+   "options": [
+    "cultivate",
+    "devise",
+    "recount",
+    "dissipate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "His ___ behavior at the meeting, constantly interrupting others and making rude comments, shocked everyone. No one expected him to be so disrespectful.",
+   "options": [
+    "apprehensive",
+    "juvenile",
+    "insolent",
+    "adversary"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The earthquake caused severe ___, making it hard for people to stand or move. The violent shaking left everyone terrified.",
+   "options": [
+    "indignation",
+    "convulsions",
+    "doctrines",
+    "provisions"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The engineers worked late into the night to ___ a solution to the complex problem. Their careful planning paid off in the end.",
+   "options": [
+    "devise",
+    "recount",
+    "fetter",
+    "cultivate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The dictator used fear to ___ his people, keeping them under strict control and preventing any rebellion. His oppressive regime left citizens feeling trapped.",
+   "options": [
+    "dissipate",
+    "immure",
+    "complement",
+    "mortify"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The announcement of the upcoming test began to ___ the students, who grew increasingly anxious about their preparation. Their nervousness affected their focus.",
+   "options": [
+    "apprehensive",
+    "perturb",
+    "dissipate",
+    "cultivate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His ___ for his sick grandmother was evident in the way he spent every day caring for her. His concern touched everyone who saw him.",
+   "options": [
+    "tyranny",
+    "discord",
+    "solicitude",
+    "indignation"
+   ],
+   "answer": 2
+  }
+ ]
+}

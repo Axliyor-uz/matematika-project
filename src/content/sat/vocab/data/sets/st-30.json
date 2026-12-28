@@ -1,0 +1,403 @@
+{
+ "id": "st-30",
+ "part": "sat-words",
+ "set": 30,
+ "title": "Mixing and Pulling Apart",
+ "words": [
+  {
+   "id": "st-30-01",
+   "word": "Blend",
+   "meaning": "To mix things so the parts are no longer separate.",
+   "example": "Blend the colours to make a soft grey.",
+   "form": "Blend",
+   "antonyms": [],
+   "synonyms": [
+    "mix"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-02",
+   "word": "Partitioned",
+   "meaning": "Divided into separate sections.",
+   "example": "The hall was partitioned into small rooms.",
+   "form": "partitioned",
+   "antonyms": [],
+   "synonyms": [
+    "divided"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-03",
+   "word": "Partition",
+   "meaning": "To divide into parts; or a dividing wall.",
+   "example": "A thin partition split the office in two.",
+   "form": "partition",
+   "antonyms": [],
+   "synonyms": [
+    "divide"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-30-04",
+   "word": "Combine",
+   "meaning": "To join things together.",
+   "example": "They combined the two teams into one.",
+   "form": "combined",
+   "antonyms": [],
+   "synonyms": [
+    "join"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-05",
+   "word": "Coalesce",
+   "meaning": "To come together into one mass or group.",
+   "example": "The small groups slowly coalesced into a party.",
+   "form": "coalesced",
+   "antonyms": [],
+   "synonyms": [
+    "merge"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-30-06",
+   "word": "Amalgamated",
+   "meaning": "Combined into a single whole.",
+   "example": "The two firms amalgamated last year.",
+   "form": "amalgamated",
+   "antonyms": [],
+   "synonyms": [
+    "merged"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-30-07",
+   "word": "Separate",
+   "meaning": "To set or keep apart.",
+   "example": "A wall separates the two gardens.",
+   "form": "separates",
+   "antonyms": [],
+   "synonyms": [
+    "divide"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-08",
+   "word": "Isolate",
+   "meaning": "To set something entirely apart.",
+   "example": "They had to isolate the sick birds.",
+   "form": "isolate",
+   "antonyms": [],
+   "synonyms": [
+    "set apart"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-09",
+   "word": "Intermingled with",
+   "meaning": "Mixed together with.",
+   "example": "The old houses are intermingled with new ones.",
+   "form": "intermingled with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-10",
+   "word": "Integrated with",
+   "meaning": "Joined with something into a whole.",
+   "example": "The new tool is integrated with the old system.",
+   "form": "integrated with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-11",
+   "word": "Conflate with",
+   "meaning": "To wrongly treat two things as the same as.",
+   "example": "People often conflate price with value.",
+   "form": "conflate",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-12",
+   "word": "Blender",
+   "meaning": "A machine used to mix or purée food.",
+   "example": "She mixed the fruit in a blender.",
+   "form": "blender",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-13",
+   "word": "Withhold",
+   "meaning": "To hold back or refuse to give.",
+   "example": "The firm chose to withhold the report.",
+   "form": "withhold",
+   "antonyms": [],
+   "synonyms": [
+    "hold back"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-14",
+   "word": "Synthesis",
+   "meaning": "The joining of separate parts into a new whole.",
+   "example": "The essay was a fine synthesis of many sources.",
+   "form": "synthesis",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-15",
+   "word": "Rejects",
+   "meaning": "Refuses to accept.",
+   "example": "The body sometimes rejects a new organ.",
+   "form": "rejects",
+   "antonyms": [],
+   "synonyms": [
+    "refuses"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-16",
+   "word": "Polarizing",
+   "meaning": "Causing people to split into opposing sides.",
+   "example": "The leader was a polarizing figure.",
+   "form": "polarizing",
+   "antonyms": [],
+   "synonyms": [
+    "divisive"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-17",
+   "word": "Partite",
+   "meaning": "Divided into parts.",
+   "example": "The form had a partite structure with three sections.",
+   "form": "partite",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-18",
+   "word": "Lonely",
+   "meaning": "Sad from being alone.",
+   "example": "He felt lonely in the new city.",
+   "form": "lonely",
+   "antonyms": [],
+   "synonyms": [
+    "isolated"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-19",
+   "word": "Inextricable from",
+   "meaning": "Impossible to separate from.",
+   "example": "Her name is inextricable from the company’s rise.",
+   "form": "inextricable from",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-30-20",
+   "word": "Distinct",
+   "meaning": "Clearly separate or different.",
+   "example": "The two ideas are quite distinct.",
+   "form": "distinct",
+   "antonyms": [],
+   "synonyms": [
+    "separate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-21",
+   "word": "Dissociated with",
+   "meaning": "Separated or cut off from.",
+   "example": "He dissociated himself from the old group.",
+   "form": "dissociated",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-30-22",
+   "word": "Dissociate from",
+   "meaning": "To separate oneself from something.",
+   "example": "She tried to dissociate herself from the scandal.",
+   "form": "dissociate",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-30-23",
+   "word": "Deny",
+   "meaning": "To refuse to accept as true.",
+   "example": "He continued to deny any part in it.",
+   "form": "deny",
+   "antonyms": [],
+   "synonyms": [
+    "refuse"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-24",
+   "word": "Defy",
+   "meaning": "To openly resist or refuse to obey.",
+   "example": "The small town chose to defy the order.",
+   "form": "defy",
+   "antonyms": [],
+   "synonyms": [
+    "resist"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-30-25",
+   "word": "Conflate",
+   "meaning": "To wrongly merge two separate things into one.",
+   "example": "Do not conflate being busy with being useful.",
+   "form": "conflate",
+   "antonyms": [],
+   "synonyms": [
+    "merge"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Mixing and Pulling Apart",
+  "subtitle": "Putting things together and taking them apart, and the joints between",
+  "paragraphs": [
+   "Two of the most basic operations of thought are putting things together and taking them apart. We *combine* separate things into a whole and we *separate* a whole into its parts, and a surprising amount of understanding depends on knowing which to do when. Mixing and dividing are not opposites so much as complementary tools.",
+   "Combining takes several forms. To *blend* things is to mix them until the parts are no longer distinct; to combine them is to join them while they may remain visible; to *coalesce* is for separate things to come together into one of their own accord. When two organisations *amalgamated*, they merge into a single body; when ideas are *integrated with* one another, they form a whole larger than the sum. The highest form of this is *synthesis*, the combination of separate elements into something genuinely new, which is the aim of most serious thought.",
+   "Separation is the reverse motion. To separate is to set apart what was joined; to *partition* is to divide a whole into sections by a deliberate line; to *isolate* something is to set it entirely apart so it can be examined or contained on its own. Much of analysis is exactly this: taking a tangled whole and dividing it into *distinct* parts that can be understood one at a time.",
+   "The errors here are instructive. The commonest is to *conflate* two things that should be kept apart, to treat as one what are really two, and a great deal of confused argument comes from exactly this, distinct ideas quietly merged until no one can tell them apart. The opposite error is to separate what truly belongs together, to treat as *dissociate from* things that are in fact *inextricable from* one another, and to lose, in the dividing, the very relationship that mattered.",
+   "The skill, then, is to know the natural joints of a thing, where it genuinely divides and where it does not. Some things are best understood whole, their parts so *intermingled with* one another that pulling them apart destroys them. Others yield their secrets only when separated. Wisdom is partly the judgement of which is which, the sense of when to mix and when to divide, and the discipline not to conflate what should stay distinct nor sever what should stay joined."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Slowly the small groups ___ into one large party.",
+   "options": [
+    "isolated",
+    "coalesced",
+    "withheld",
+    "separated"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The two firms ___ to form a single large company.",
+   "options": [
+    "separated",
+    "withheld",
+    "isolated",
+    "amalgamated"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "They had to ___ the sick birds from the healthy ones.",
+   "options": [
+    "blend",
+    "combine",
+    "isolate",
+    "coalesce"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "People often ___ price with value, treating them as one.",
+   "options": [
+    "conflate",
+    "separate",
+    "isolate",
+    "withhold"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The firm chose to ___ the report until the trial ended.",
+   "options": [
+    "coalesce",
+    "withhold",
+    "blend",
+    "combine"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The essay was a fine ___ of many different sources.",
+   "options": [
+    "synthesis",
+    "withhold",
+    "partition",
+    "blender"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The leader was a ___ figure, loved and hated in equal part.",
+   "options": [
+    "partite",
+    "lonely",
+    "polarizing",
+    "distinct"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Her name is ___ the company’s early rise.",
+   "options": [
+    "inextricable from",
+    "distinct from",
+    "isolated from",
+    "separate from"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The two ideas are quite ___ and should not be mixed.",
+   "options": [
+    "integrated",
+    "distinct",
+    "blended",
+    "combined"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The small town chose to ___ the unfair order.",
+   "options": [
+    "blend",
+    "combine",
+    "withhold",
+    "defy"
+   ],
+   "answer": 3
+  }
+ ]
+}

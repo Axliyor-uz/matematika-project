@@ -1,0 +1,410 @@
+{
+ "id": "st-11",
+ "part": "sat-words",
+ "set": 11,
+ "title": "How an Idea Catches On",
+ "words": [
+  {
+   "id": "st-11-01",
+   "word": "Sway",
+   "meaning": "To influence someone’s opinion or choice.",
+   "example": "A strong speech can sway voters who have not yet chosen.",
+   "form": "sway",
+   "antonyms": [],
+   "synonyms": [
+    "influence"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-02",
+   "word": "Pervasive",
+   "meaning": "Spreading through every part of something.",
+   "example": "A pervasive sense of worry filled the office.",
+   "form": "pervasive",
+   "antonyms": [],
+   "synonyms": [
+    "widespread"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-03",
+   "word": "Persuade",
+   "meaning": "To make someone agree by giving reasons.",
+   "example": "He tried to persuade the team that the change was good.",
+   "form": "persuade",
+   "antonyms": [],
+   "synonyms": [
+    "convince"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-04",
+   "word": "Inducements to",
+   "meaning": "Things offered to encourage someone to act.",
+   "example": "Tax breaks were the inducements to build there.",
+   "form": "inducements to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-11-05",
+   "word": "Supportive",
+   "meaning": "Giving help, approval, or encouragement.",
+   "example": "A supportive teacher can change a child’s whole year.",
+   "form": "supportive",
+   "antonyms": [],
+   "synonyms": [
+    "encouraging"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-06",
+   "word": "Motivation",
+   "meaning": "The reason that makes someone want to act.",
+   "example": "Without motivation, even talented people drift.",
+   "form": "motivation",
+   "antonyms": [],
+   "synonyms": [
+    "drive"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-07",
+   "word": "Motivated",
+   "meaning": "Driven by a reason or desire to act.",
+   "example": "Workers motivated by purpose tend to do better.",
+   "form": "motivated",
+   "antonyms": [],
+   "synonyms": [
+    "driven"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-08",
+   "word": "Imperative for",
+   "meaning": "Absolutely necessary for a purpose.",
+   "example": "Cold storage is imperative for these vaccines.",
+   "form": "imperative for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-11-09",
+   "word": "Disregard",
+   "meaning": "To pay no attention to something.",
+   "example": "The captain chose to disregard the storm warning.",
+   "form": "disregard",
+   "antonyms": [],
+   "synonyms": [
+    "ignore"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-10",
+   "word": "Appeal to",
+   "meaning": "To make a serious request to a person or principle.",
+   "example": "A good argument should appeal to evidence, not status.",
+   "form": "appeal to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-11-11",
+   "word": "Appeal (to)",
+   "meaning": "To attract or interest someone.",
+   "example": "Plain design tends to appeal to buyers who value space.",
+   "form": "appeal",
+   "antonyms": [],
+   "synonyms": [
+    "attract"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-12",
+   "word": "Abate",
+   "meaning": "To become less strong or intense.",
+   "example": "The storm showed no sign of abating.",
+   "form": "abating",
+   "antonyms": [],
+   "synonyms": [
+    "lessen"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-13",
+   "word": "Critical",
+   "meaning": "Extremely important; essential.",
+   "example": "Sleep is critical to how the brain stores memory.",
+   "form": "critical",
+   "antonyms": [],
+   "synonyms": [
+    "vital"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-14",
+   "word": "Debatable",
+   "meaning": "Open to argument; not settled.",
+   "example": "Whether the policy helped is still debatable.",
+   "form": "debatable",
+   "antonyms": [],
+   "synonyms": [
+    "arguable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-15",
+   "word": "Elicit",
+   "meaning": "To draw out a response or answer from someone.",
+   "example": "A skilled interviewer can elicit a great deal.",
+   "form": "elicit",
+   "antonyms": [],
+   "synonyms": [
+    "draw out"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-16",
+   "word": "Exploit",
+   "meaning": "To use someone or something in an unfair way for gain.",
+   "example": "The firm moved abroad to exploit cheaper labour.",
+   "form": "exploit",
+   "antonyms": [],
+   "synonyms": [
+    "take advantage of"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-17",
+   "word": "Habitable",
+   "meaning": "Safe and fit to live in.",
+   "example": "Scientists search for planets that may be habitable.",
+   "form": "habitable",
+   "antonyms": [],
+   "synonyms": [
+    "liveable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-18",
+   "word": "Hallmark",
+   "meaning": "A feature strongly linked to something.",
+   "example": "Results that can be repeated are the hallmark of good science.",
+   "form": "hallmark",
+   "antonyms": [],
+   "synonyms": [
+    "sign"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-19",
+   "word": "Immense",
+   "meaning": "Extremely large or great.",
+   "example": "The pressure at the sea floor is immense.",
+   "form": "immense",
+   "antonyms": [],
+   "synonyms": [
+    "enormous",
+    "vast"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-20",
+   "word": "Impractical",
+   "meaning": "Not realistic or suitable for real use.",
+   "example": "The plan was elegant but impractical.",
+   "form": "impractical",
+   "antonyms": [],
+   "synonyms": [
+    "unworkable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-11-21",
+   "word": "Intercede",
+   "meaning": "To step in to help settle a dispute.",
+   "example": "A neutral country agreed to intercede in the talks.",
+   "form": "intercede",
+   "antonyms": [],
+   "synonyms": [
+    "intervene"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-22",
+   "word": "Opportune for",
+   "meaning": "Happening at a good or welltimed moment for.",
+   "example": "The break was opportune for the aid trucks at the border.",
+   "form": "opportune for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-11-23",
+   "word": "Perfunctory",
+   "meaning": "Done with little care, as a routine.",
+   "example": "The safety check was perfunctory and missed the fault.",
+   "form": "perfunctory",
+   "antonyms": [],
+   "synonyms": [
+    "cursory"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-24",
+   "word": "Punitive",
+   "meaning": "Meant to punish; very harsh.",
+   "example": "The fines were openly punitive.",
+   "form": "punitive",
+   "antonyms": [],
+   "synonyms": [
+    "harsh"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-11-25",
+   "word": "Reception of",
+   "meaning": "The way something is received by others.",
+   "example": "The cool reception of the report surprised the author.",
+   "form": "reception of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "How an Idea Catches On",
+  "subtitle": "Persuasion, motivation, and the spread of belief",
+  "paragraphs": [
+   "Why does one idea spread while another, just as good, goes nowhere? The history of thought is full of correct ideas ignored for decades and weak ones that swept through a population in a season. An idea does not travel on its truth alone; it travels on its ability to *persuade*, and persuasion follows rules of its own.",
+   "The first is that ideas spread through people, not on their own. An idea catches on when it can *sway* those who encounter it, moving them to adopt it and pass it on. This depends less on proof than *on appeal*: an idea that speaks to what people already want, that offers some *inducement to* believe it, will outrun a colder idea that asks more and offers less. The most successful ideas give people a *motivation* to spread them, so that each person *motivated* by the idea becomes a carrier of it. Timing matters as much as content. An idea that arrives at *an opportune* moment, when people are ready for it, spreads with ease, while the same idea offered too early is simply ignored. Whether a new idea meets a warm or *cold reception* depends heavily on the ground it lands on, and the cleverest argument will *elicit* nothing from an audience not ready to hear it.",
+   "There is a darker side to this. The forces that spread good ideas spread bad ones too, and a skilled persuader can *exploit* people’s hopes and fears to push an idea that does not deserve to win. An idea can become *pervasive*, present everywhere in a society, without being true; popularity is not evidence. That an idea has caught on tells you it was persuasive, not that it was right. This is why the spread of an idea and its truth are two separate questions, and why a careful thinker keeps them apart. It is a mistake to *disregard* a true idea because it is unpopular, and an equal mistake to accept a popular one because everyone around you already has. The *hallmark* of independent thought is the ability to judge an idea on its merits, apart from how many people happen to hold it, and to notice that the loudest idea in the room is not always the soundest."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The anxiety was ___ — felt on every floor of the building at once.",
+   "options": [
+    "critical",
+    "pervasive",
+    "supportive",
+    "immense"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Admitting mistakes openly became the ___ of her leadership.",
+   "options": [
+    "hallmark",
+    "disregard",
+    "motivation",
+    "sway"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The survey was designed to ___ honest opinions, not yes/no answers.",
+   "options": [
+    "exploit",
+    "sway",
+    "persuade",
+    "elicit"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The fine was so ___ that even rivals called it excessive.",
+   "options": [
+    "impractical",
+    "opportune",
+    "punitive",
+    "habitable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The plan was visionary but ___, needing money no one had.",
+   "options": [
+    "impractical",
+    "debatable",
+    "pervasive",
+    "critical"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The only way to calm the dispute was to find someone to ___.",
+   "options": [
+    "disregard",
+    "persuade",
+    "exploit",
+    "intercede"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The crews could not move in until the wind began to ___.",
+   "options": [
+    "elicit",
+    "abate",
+    "persuade",
+    "disregard"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Whether the cuts helped the economy is still ___ among experts.",
+   "options": [
+    "debatable",
+    "critical",
+    "pervasive",
+    "habitable"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The board chose to ___ the risk report entirely.",
+   "options": [
+    "elicit",
+    "persuade",
+    "disregard",
+    "sway"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Without a clear ___ to perform, even gifted players look flat.",
+   "options": [
+    "sway",
+    "motivation",
+    "hallmark",
+    "disregard"
+   ],
+   "answer": 1
+  }
+ ]
+}

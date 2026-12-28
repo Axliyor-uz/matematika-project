@@ -1,0 +1,403 @@
+{
+ "id": "st-29",
+ "part": "sat-words",
+ "set": 29,
+ "title": "Same, Different, and in Between",
+ "words": [
+  {
+   "id": "st-29-01",
+   "word": "Homogeneous",
+   "meaning": "All of the same kind throughout.",
+   "example": "The class was homogeneous, all of a similar age.",
+   "form": "homogeneous",
+   "antonyms": [],
+   "synonyms": [
+    "uniform"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-29-02",
+   "word": "Comparison",
+   "meaning": "The act of looking at how things are alike or differ.",
+   "example": "A quick comparison showed the two plans were close.",
+   "form": "comparison",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-29-03",
+   "word": "Similarities with",
+   "meaning": "Points of likeness with something.",
+   "example": "The new law shares similarities with an older one.",
+   "form": "similarities with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-29-04",
+   "word": "Resemble",
+   "meaning": "To look or be like something.",
+   "example": "The twins resemble each other closely.",
+   "form": "resemble",
+   "antonyms": [],
+   "synonyms": [
+    "look like"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-05",
+   "word": "Resemblance",
+   "meaning": "A likeness between two things.",
+   "example": "There is a clear resemblance between father and son.",
+   "form": "resemblance",
+   "antonyms": [],
+   "synonyms": [
+    "likeness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-06",
+   "word": "Identical",
+   "meaning": "Exactly the same.",
+   "example": "The two copies were identical.",
+   "form": "identical",
+   "antonyms": [],
+   "synonyms": [
+    "the same"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-07",
+   "word": "Discrepancy",
+   "meaning": "A difference where two things should match.",
+   "example": "There was a discrepancy between the two accounts.",
+   "form": "discrepancy",
+   "antonyms": [],
+   "synonyms": [
+    "mismatch"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-08",
+   "word": "Corresponded to",
+   "meaning": "Matched or lined up with.",
+   "example": "The marks on the map corresponded to real hills.",
+   "form": "corresponded to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-29-09",
+   "word": "Comparable",
+   "meaning": "Similar enough to be measured against.",
+   "example": "The two cities are comparable in size.",
+   "form": "comparable",
+   "antonyms": [],
+   "synonyms": [
+    "similar"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-10",
+   "word": "Analogous",
+   "meaning": "Alike in some useful way; parallel.",
+   "example": "The heart is analogous to a pump.",
+   "form": "analogous",
+   "antonyms": [],
+   "synonyms": [
+    "similar"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-29-11",
+   "word": "Analogical",
+   "meaning": "Based on drawing a comparison.",
+   "example": "He made an analogical argument from an earlier case.",
+   "form": "analogical",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-29-12",
+   "word": "Varies from",
+   "meaning": "Differs from in some way.",
+   "example": "The price varies from shop to shop.",
+   "form": "varies from",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-29-13",
+   "word": "Varied",
+   "meaning": "Showing a range of different kinds.",
+   "example": "The menu was varied and full of choices.",
+   "form": "varied",
+   "antonyms": [],
+   "synonyms": [
+    "diverse"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-14",
+   "word": "Unequal",
+   "meaning": "Not the same in size, amount, or value.",
+   "example": "The shares were unequal, and that caused anger.",
+   "form": "unequal",
+   "antonyms": [],
+   "synonyms": [
+    "uneven"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-15",
+   "word": "Tantamount to",
+   "meaning": "Equal in effect to.",
+   "example": "His silence was tantamount to agreement.",
+   "form": "tantamount to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-29-16",
+   "word": "Pretexts for",
+   "meaning": "False reasons given to cover the real one.",
+   "example": "The complaints were pretexts for getting rid of her.",
+   "form": "pretexts for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-29-17",
+   "word": "Omnipresent",
+   "meaning": "Present everywhere at once.",
+   "example": "Phones are now omnipresent in daily life.",
+   "form": "omnipresent",
+   "antonyms": [],
+   "synonyms": [
+    "ubiquitous"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-18",
+   "word": "Nominal",
+   "meaning": "In name only; or very small in amount.",
+   "example": "He was the nominal head, but others held the power.",
+   "form": "nominal",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-29-19",
+   "word": "Multifaceted",
+   "meaning": "Having many sides or features.",
+   "example": "The problem was multifaceted, not simple.",
+   "form": "multifaceted",
+   "antonyms": [],
+   "synonyms": [
+    "many-sided"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-20",
+   "word": "Interchangeable",
+   "meaning": "Able to be swapped without any difference.",
+   "example": "The parts are interchangeable between models.",
+   "form": "interchangeable",
+   "antonyms": [],
+   "synonyms": [
+    "swappable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-21",
+   "word": "Heterogeneous",
+   "meaning": "Made of many different kinds.",
+   "example": "The crowd was heterogeneous, drawn from all walks of life.",
+   "form": "heterogeneous",
+   "antonyms": [],
+   "synonyms": [
+    "diverse"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-29-22",
+   "word": "Disparity",
+   "meaning": "A large, often unfair difference.",
+   "example": "The disparity in pay angered the workers.",
+   "form": "disparity",
+   "antonyms": [],
+   "synonyms": [
+    "inequality"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-29-23",
+   "word": "Continuity",
+   "meaning": "The state of carrying on without a break.",
+   "example": "The film lost continuity between two scenes.",
+   "form": "continuity",
+   "antonyms": [],
+   "synonyms": [
+    "consistency"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-29-24",
+   "word": "Contemporary with",
+   "meaning": "Happening at the same time as.",
+   "example": "He was contemporary with several great writers.",
+   "form": "contemporary with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-29-25",
+   "word": "Contemporary",
+   "meaning": "Living or happening now; modern.",
+   "example": "The gallery shows contemporary art.",
+   "form": "contemporary",
+   "antonyms": [],
+   "synonyms": [
+    "modern"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Same, Different, and in Between",
+  "subtitle": "Comparison as the engine of thought, and the danger of the easy analogy",
+  "paragraphs": [
+   "Almost all thinking is comparison. We understand a new thing by asking what it resembles, we judge a quantity by setting it beside another, and we reason about the unknown by treating it as *analogous* to something known. The vocabulary of sameness and difference is therefore the vocabulary of thought itself, and using it precisely matters more than it seems.",
+   "Start with sameness, which has degrees. Two things can be *identical*, exactly alike in every respect, though almost nothing in the real world truly is. More often things merely *resemble* one another, sharing a *resemblance* in some respects while differing in others. Things may be *comparable*, similar enough to be measured against each other, or *interchangeable*, so alike that one can stand in for the other. A group in which everything is alike is *homogeneous*; one full of variety is *heterogeneous*, and a great deal depends on which kind you are dealing with.",
+   "Difference has its own ladder. A small mismatch is a *discrepancy*, a place where two things that should agree do not. A large and troubling difference is a *disparity*, the word we reach for when an inequality seems unjust. To say a thing *varies from* another is to note that it differs; to call a set *varied* is to praise its range. The careful thinker measures these differences rather than merely feeling them, asking how unequal two things actually are rather than assuming.",
+   "The engine of all this is *comparison*, and its sharpest tool is analogy. An *analogical* argument says that because two things are alike in some respects, they are probably alike in others, and reasoning of this kind is everywhere, from science to law to daily judgement. It is powerful and dangerous at once, because two things alike in one way may be utterly different in another, and an analogy pushed too far misleads.",
+   "The discipline, then, is to compare honestly. It is easy to treat two situations as *tantamount to* each other when they merely share a surface, and easy to miss a real resemblance because the surfaces differ. Seeing clearly means holding both sameness and difference in view at once, noticing where two things genuinely *corresponded to* each other and where the likeness breaks down. Most errors of judgement are, at bottom, errors of comparison: the wrong things called alike, or the right things called different."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The two copies were ___, with no difference at all.",
+   "options": [
+    "varied",
+    "identical",
+    "unequal",
+    "comparable"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "There was a ___ between the two accounts of the night.",
+   "options": [
+    "discrepancy",
+    "resemblance",
+    "continuity",
+    "comparison"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The heart is ___ to a pump, working in a similar way.",
+   "options": [
+    "varied",
+    "unequal",
+    "identical",
+    "analogous"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His silence was ___ agreement, so they went ahead.",
+   "options": [
+    "varied from",
+    "tantamount to",
+    "comparable to",
+    "unequal to"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The two cities are ___ in size and population.",
+   "options": [
+    "comparable",
+    "identical",
+    "nominal",
+    "unequal"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Phones are now ___, found in almost every pocket.",
+   "options": [
+    "nominal",
+    "unequal",
+    "varied",
+    "omnipresent"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The ___ in pay between the two groups caused real anger.",
+   "options": [
+    "disparity",
+    "comparison",
+    "continuity",
+    "resemblance"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The parts are ___, so either one fits the machine.",
+   "options": [
+    "varied",
+    "unequal",
+    "interchangeable",
+    "nominal"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He was only the ___ leader; real power lay elsewhere.",
+   "options": [
+    "varied",
+    "nominal",
+    "identical",
+    "comparable"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The gallery is known for its ___ art by living artists.",
+   "options": [
+    "identical",
+    "unequal",
+    "contemporary",
+    "nominal"
+   ],
+   "answer": 2
+  }
+ ]
+}

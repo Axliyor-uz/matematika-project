@@ -1,0 +1,422 @@
+{
+ "id": "st-02",
+ "part": "sat-words",
+ "set": 2,
+ "title": "Spotting a False Claim",
+ "words": [
+  {
+   "id": "st-02-01",
+   "word": "Refute",
+   "meaning": "To prove that a claim is false.",
+   "example": "She used facts to refute the false rumour.",
+   "form": "refute",
+   "antonyms": [],
+   "synonyms": [
+    "disprove"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-02",
+   "word": "Irrefutable",
+   "meaning": "Impossible to prove wrong.",
+   "example": "The video was irrefutable proof that he was there.",
+   "form": "irrefutable",
+   "antonyms": [],
+   "synonyms": [
+    "undeniable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-03",
+   "word": "Debunked",
+   "meaning": "Shown to be false or fake.",
+   "example": "Scientists debunked the myth years ago.",
+   "form": "debunked",
+   "antonyms": [],
+   "synonyms": [
+    "disproved"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-04",
+   "word": "Spurious",
+   "meaning": "False; not based on truth.",
+   "example": "The website made spurious claims about the cure.",
+   "form": "spurious",
+   "antonyms": [],
+   "synonyms": [
+    "fake"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-05",
+   "word": "Fraudulent",
+   "meaning": "Meant to cheat or trick people.",
+   "example": "The bank found that the loan was fraudulent.",
+   "form": "fraudulent",
+   "antonyms": [],
+   "synonyms": [
+    "dishonest"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-06",
+   "word": "Falsehood",
+   "meaning": "A statement that is not true; a lie.",
+   "example": "He was caught telling a clear falsehood.",
+   "form": "falsehood",
+   "antonyms": [],
+   "synonyms": [
+    "lie"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-07",
+   "word": "Belie",
+   "meaning": "To give a false idea of something.",
+   "example": "Her calm face belied how scared she felt.",
+   "form": "belied",
+   "antonyms": [],
+   "synonyms": [
+    "contradict"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-08",
+   "word": "Unfounded",
+   "meaning": "Not based on facts or good reasons.",
+   "example": "The fear of the bridge falling was unfounded.",
+   "form": "unfounded",
+   "antonyms": [],
+   "synonyms": [
+    "baseless"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-09",
+   "word": "Trickery",
+   "meaning": "The use of tricks to fool people.",
+   "example": "He won the game through trickery, not skill.",
+   "form": "trickery",
+   "antonyms": [],
+   "synonyms": [
+    "deception"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-10",
+   "word": "Repudiate",
+   "meaning": "To reject a claim or belief as wrong.",
+   "example": "The scientist had to repudiate his earlier theory.",
+   "form": "repudiate",
+   "antonyms": [],
+   "synonyms": [
+    "reject"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-11",
+   "word": "Punished",
+   "meaning": "Made to suffer for doing wrong.",
+   "example": "The students who cheated were punished.",
+   "form": "punished",
+   "antonyms": [],
+   "synonyms": [
+    "penalised"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-12",
+   "word": "Pretending",
+   "meaning": "Acting as if something is true when it is not.",
+   "example": "The government was pretending the problem did not exist.",
+   "form": "pretending",
+   "antonyms": [],
+   "synonyms": [
+    "faking"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-13",
+   "word": "Misjudge",
+   "meaning": "To form a wrong opinion about something.",
+   "example": "It is easy to misjudge someone you have just met.",
+   "form": "misjudge",
+   "antonyms": [],
+   "synonyms": [
+    "misread"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-14",
+   "word": "Contradicted",
+   "meaning": "Said the opposite of; went against.",
+   "example": "The new evidence contradicted his story.",
+   "form": "contradicted",
+   "antonyms": [],
+   "synonyms": [
+    "denied"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-15",
+   "word": "Lament",
+   "meaning": "To feel or show deep sadness about something.",
+   "example": "Many people lament the loss of the old forest.",
+   "form": "lament",
+   "antonyms": [],
+   "synonyms": [
+    "mourn"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-16",
+   "word": "Entail",
+   "meaning": "To involve something as a necessary part.",
+   "example": "A new job can entail a lot of extra work.",
+   "form": "entail",
+   "antonyms": [],
+   "synonyms": [
+    "involve"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-17",
+   "word": "Nebulous",
+   "meaning": "Not clear; vague and hard to pin down.",
+   "example": "His plan was nebulous and hard to follow.",
+   "form": "nebulous",
+   "antonyms": [],
+   "synonyms": [
+    "vague"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-18",
+   "word": "Mitigate",
+   "meaning": "To make something bad less harmful.",
+   "example": "New rules were made to mitigate the damage.",
+   "form": "mitigate",
+   "antonyms": [],
+   "synonyms": [
+    "ease"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-19",
+   "word": "Accentuate",
+   "meaning": "To make something more noticeable.",
+   "example": "The bright light accentuated every small crack.",
+   "form": "accentuated",
+   "antonyms": [],
+   "synonyms": [
+    "highlight"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-20",
+   "word": "Ineluctable",
+   "meaning": "Impossible to avoid or escape.",
+   "example": "The end of the long match felt ineluctable.",
+   "form": "ineluctable",
+   "antonyms": [],
+   "synonyms": [
+    "unavoidable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-21",
+   "word": "Ameliorate",
+   "meaning": "To make a bad situation better.",
+   "example": "Better housing helped ameliorate the poor living conditions.",
+   "form": "ameliorate",
+   "antonyms": [],
+   "synonyms": [
+    "improve"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-22",
+   "word": "Unattainable",
+   "meaning": "Impossible to reach or achieve.",
+   "example": "For many, owning a home felt unattainable.",
+   "form": "unattainable",
+   "antonyms": [],
+   "synonyms": [
+    "unreachable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-23",
+   "word": "Superfluous",
+   "meaning": "More than is needed; not necessary.",
+   "example": "The editor cut three superfluous paragraphs.",
+   "form": "superfluous",
+   "antonyms": [],
+   "synonyms": [
+    "excess"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-02-24",
+   "word": "Equitable",
+   "meaning": "Fair to everyone involved.",
+   "example": "The new system gave everyone a more equitable share.",
+   "form": "equitable",
+   "antonyms": [],
+   "synonyms": [
+    "fair"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-02-25",
+   "word": "Synopsis",
+   "meaning": "A short summary of the main points.",
+   "example": "She wrote a one-page synopsis of the book.",
+   "form": "synopsis",
+   "antonyms": [],
+   "synonyms": [
+    "summary"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Spotting a False Claim",
+  "subtitle": "How to tell a sound claim from one only dressed up to look like one",
+  "paragraphs": [
+   "Not every claim that sounds confident is true, and learning to tell a sound claim from a *spurious* one is among the most useful skills a person can have. The world is full of statements dressed up to look like facts, and the ability to spot a *falsehood* before acting on it can save a great deal of trouble.",
+   "Start with the difference between two things that are often confused. To *contradict* a claim is simply to assert the opposite; to *refute* it is to show, with evidence or argument, that it is actually false. Anyone can contradict; refuting takes work. A claim that has been genuinely *debunked* is one that someone has taken apart and shown to rest on nothing, not merely one that someone happens to dislike.",
+   "How do you recognise a claim worth doubting? One sign is that it is *unfounded*: it offers no reason, no source, nothing to stand on beyond the confidence of the person making it. Another is that it is *nebulous*, so vague that it can never be pinned down or tested, sliding away whenever you try to check it. A claim that cannot in principle be shown false is not strong; it is empty.",
+   "Outright deception is different again. A *fraudulent* claim is not merely mistaken but designed to mislead, and it often relies on *trickery*, showing evidence that seems to support it while quietly hiding what does not. Such claims frequently *belie* themselves on close inspection: the confident surface gives a false impression of a foundation that is not there. The person making them may be *pretending* to a certainty they do not have.",
+   "Against all this, the strongest position is a claim that is *irrefutable*, supported so thoroughly that no honest examination can overturn it. Few everyday claims reach that level, which is why good thinkers hold most of their beliefs with some openness, ready to *repudiate* a position the moment it is shown wrong rather than defending it out of pride.",
+   "The danger runs both ways. It is as easy to *misjudge* a true claim as false as to swallow a false one as true, and a habit of reflexive doubt is no better than a habit of reflexive belief. The goal is not to disbelieve everything but to ask, of any claim that matters, a simple question: what would show this to be false, and has anyone checked? A claim that welcomes that question is usually worth trusting. A claim that cannot survive it rarely is."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The journalist worked for months to ___ the politician’s claim, proving it was false.",
+   "options": [
+    "refute",
+    "lament",
+    "mitigate",
+    "entail"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The evidence was so complete that the conclusion became ___; no one could deny it.",
+   "options": [
+    "nebulous",
+    "irrefutable",
+    "superfluous",
+    "spurious"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The salesman’s promises were entirely ___, meant only to deceive buyers.",
+   "options": [
+    "fraudulent",
+    "equitable",
+    "unfounded",
+    "superfluous"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Her calm expression seemed to ___ the panic she actually felt inside.",
+   "options": [
+    "ameliorate",
+    "belie",
+    "entail",
+    "accentuate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The theory was ___: too vague to be tested.",
+   "options": [
+    "irrefutable",
+    "equitable",
+    "unattainable",
+    "nebulous"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Once it could not be reproduced, the famous result was thoroughly ___.",
+   "options": [
+    "mitigated",
+    "lamented",
+    "debunked",
+    "accentuated"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His accusation was completely ___, with no evidence behind it.",
+   "options": [
+    "ineluctable",
+    "unfounded",
+    "superfluous",
+    "equitable"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "To merely ___ someone is to say the opposite; to refute is to prove them wrong.",
+   "options": [
+    "contradict",
+    "lament",
+    "ameliorate",
+    "mitigate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The con artist used clever ___ to make a worthless stock look safe.",
+   "options": [
+    "synopsis",
+    "lament",
+    "entail",
+    "trickery"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "A good scientist will ___ a cherished idea the moment the data turns against it.",
+   "options": [
+    "lament",
+    "accentuate",
+    "repudiate",
+    "entail"
+   ],
+   "answer": 2
+  }
+ ]
+}

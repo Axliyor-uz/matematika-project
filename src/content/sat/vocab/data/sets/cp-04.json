@@ -1,0 +1,450 @@
+{
+ "id": "cp-04",
+ "part": "college-panda",
+ "set": 4,
+ "title": "Adapting to Resistance: The Genetic Battle Against Antibiotics",
+ "words": [
+  {
+   "id": "cp-04-01",
+   "word": "Imprudent",
+   "meaning": "Foolish, reckless",
+   "example": "His imprudent decision to race a shopping cart down the hill ended exactly as you’d expect: with him in a bush.",
+   "form": "imprudent",
+   "antonyms": [
+    "Wise",
+    "Cautious"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-02",
+   "word": "Tenacity",
+   "meaning": "Persistence, determination",
+   "example": "His tenacity in building a treehouse was admirable, especially since he only had one hammer and an entire tree full of squirrels to deal with",
+   "form": "tenacity",
+   "antonyms": [
+    "Weakness",
+    "Indifference"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-03",
+   "word": "Venerable",
+   "meaning": "Respected",
+   "example": "The venerable professor was so respected that even the campus squirrels lined up to listen to his lectures",
+   "form": "venerable",
+   "antonyms": [
+    "Disrespected",
+    "Dishonorable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-04",
+   "word": "Authoritarian",
+   "meaning": "Enforcing strict obedience to authority",
+   "example": "The authoritarian teacher had such strict rules that even whispering in class felt like a major rebellion",
+   "form": "authoritarian",
+   "antonyms": [
+    "Democratic",
+    "Permissive"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-05",
+   "word": "Quarrel",
+   "meaning": "An angry argument or disagreement",
+   "example": "Their quarrel over the last slice of cake was so intense that it ended with forks in the air like swords",
+   "form": "quarrel",
+   "antonyms": [
+    "Agreement",
+    "Harmony"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-06",
+   "word": "Yield",
+   "meaning": "1) To produce or generate (a result) 2) To surrender",
+   "example": "His hard work yielded excellent results, but he still had to yield to his little brother in their pillow fight",
+   "form": "yielded",
+   "antonyms": [
+    "Resist",
+    "Defy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-07",
+   "word": "Ambivalent",
+   "meaning": "Having mixed feelings",
+   "example": "She felt ambivalent about the movie, loving the action scenes but hating the long romantic subplot",
+   "form": "ambivalent",
+   "antonyms": [
+    "Decisive",
+    "Certain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-08",
+   "word": "Endeavor",
+   "meaning": "To try hard to do something",
+   "example": "He endeavored to bake a perfect cake, but somehow it turned into a pancake instead",
+   "form": "endeavored",
+   "antonyms": [
+    "Give up",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-09",
+   "word": "Insurrection",
+   "meaning": "A violent uprising or rebellion",
+   "example": "The squirrels staged an insurrection in the park, stealing every picnic basket in sight",
+   "form": "insurrection",
+   "antonyms": [
+    "Peace",
+    "Submission"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-10",
+   "word": "Contemplate",
+   "meaning": "To think about for a long time",
+   "example": "He spent hours contemplating the meaning of life—or at least the meaning of why his pizza always arrived cold",
+   "form": "contemplating",
+   "antonyms": [
+    "Ignore",
+    "Dismiss"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-11",
+   "word": "Compel",
+   "meaning": "To force someone to do something",
+   "example": "His love for dessert compelled him to eat three slices of cake, even though he was already full",
+   "form": "compelled",
+   "antonyms": [
+    "Discourage",
+    "Dissuade"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-12",
+   "word": "Feasible",
+   "meaning": "Possible to do easily or conveniently",
+   "example": "It wasn’t exactly feasible to finish all his homework in one night, but a lot of snacks helped",
+   "form": "feasible",
+   "antonyms": [
+    "Impossible",
+    "Unworkable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-13",
+   "word": "Conjecture",
+   "meaning": "An opinion or conclusion that is unproven, a guess",
+   "example": "His conjecture that aliens stole his homework was a little far-fetched, but who’s to say for sure",
+   "form": "conjecture",
+   "antonyms": [
+    "Fact",
+    "Proof"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-14",
+   "word": "Arbitrary",
+   "meaning": "Based on random choice or personal impulse, rather than any reason or system",
+   "example": "His decision to wear a suit to the beach was completely arbitrary and confused everyone, including the lifeguard",
+   "form": "arbitrary",
+   "antonyms": [
+    "Reasoned",
+    "Logical"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-15",
+   "word": "Reinforce",
+   "meaning": "To make stronger",
+   "example": "He reinforced the pillow fort with extra blankets, ensuring it could survive even the fiercest of sibling attacks",
+   "form": "reinforced",
+   "antonyms": [
+    "Weaken",
+    "Undermine"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-16",
+   "word": "To Temper",
+   "meaning": "To serve as a neutralizing or counterbalancing force to something",
+   "example": "She tempered the spicy chili with a spoonful of sour cream, saving everyone’s taste buds from certain doom",
+   "form": "tempered",
+   "antonyms": [
+    "Intensify",
+    "Aggravate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-17",
+   "word": "Decree",
+   "meaning": "An official order or command",
+   "example": "The king issued a decree that all homework be completed before dessert, much to the children’s dismay",
+   "form": "decree",
+   "antonyms": [
+    "Suggestion",
+    "Request"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-18",
+   "word": "Brevity",
+   "meaning": "Concise use of words in writing or speech",
+   "example": "His brevity in giving directions was impressive, but it left everyone more confused than ever",
+   "form": "brevity",
+   "antonyms": [
+    "Verbosity",
+    "Lengthiness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-19",
+   "word": "Equivocal",
+   "meaning": "Open to more than one interpretation; unclear",
+   "example": "His equivocal answer about whether he ate the last cookie made it clear he was definitely guilty",
+   "form": "equivocal",
+   "antonyms": [
+    "Clear",
+    "Definite"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-20",
+   "word": "Stronghold",
+   "meaning": "A place that is strongly defended, a fortress",
+   "example": "The treehouse became their stronghold during the epic neighborhood water balloon fight",
+   "form": "stronghold",
+   "antonyms": [
+    "Weakness",
+    "Vulnerability"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-21",
+   "word": "Conceive",
+   "meaning": "To form or create a plan or idea",
+   "example": "He conceived a brilliant plan to sneak snacks into the movie theater using his oversized jacket",
+   "form": "conceived",
+   "antonyms": [
+    "Destroy",
+    "Neglect"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-22",
+   "word": "Vanity",
+   "meaning": "Excessive pride in one’s own appearance or achievements",
+   "example": "His vanity was so intense that he carried a mirror in his pocket just to check his reflection every five minutes",
+   "form": "vanity",
+   "antonyms": [
+    "Humility",
+    "Modesty"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-23",
+   "word": "Sluggish",
+   "meaning": "Slow-moving",
+   "example": "He was so sluggish after Thanksgiving dinner that even his attempt to get off the couch felt like an Olympic event",
+   "form": "sluggish",
+   "antonyms": [
+    "Energetic",
+    "Quick"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-24",
+   "word": "Intuition",
+   "meaning": "Instinct, the ability to understand something immediately",
+   "example": "Her intuition told her that the pie would be delicious, even though it looked slightly questionable",
+   "form": "intuition",
+   "antonyms": [
+    "Logic",
+    "Reason"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-04-25",
+   "word": "Inexorable",
+   "meaning": "Impossible to stop or prevent",
+   "example": "The inexorable march of time eventually led him to the sad realization that all the ice cream was gone",
+   "form": "inexorable",
+   "antonyms": [
+    "Flexible",
+    "Stoppable"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Adapting to Resistance: The Genetic Battle Against Antibiotics",
+  "subtitle": null,
+  "paragraphs": [
+   "The burgeoning crisis of antibiotic resistance represents one of the most *inexorable* challenges in modern medicine. As bacteria evolve to *yield* resistance mechanisms, the medical community must *contemplate* the genetic basis of this phenomenon and its profound implications for future treatments.",
+   "This issue stems from what some may deem *imprudent* prescribing practices—overuse and misuse of antibiotics have accelerated the pace at which resistant strains develop. Such practices not only *compel* bacteria to adapt but also create a *stronghold* of resistance that becomes increasingly difficult to penetrate with existing drugs.",
+   "The genetic mechanisms behind this resistance are not merely a matter of *conjecture*, but are well-documented in scientific research. Bacteria can acquire resistance through mutations or by swapping genes with other bacteria, a process that *reinforces* their ability to survive even the most potent antimicrobial agents. This adaptation is not a result of *arbitrary* changes but a direct response to the selective pressure exerted by antibiotic use.",
+   "Addressing this issue requires a multifaceted approach. It is *feasible* to develop new antibiotics, but such an *endeavor* is costly and time-consuming. Moreover, the *tenacity* of bacterial adaptation suggests that simply creating new drugs is not a sustainable solution. Instead, medical practices must include more judicious use of antibiotics to *temper* the development of resistance.",
+   "The *venerable* institutions that lead our healthcare systems often face *quarrels* about the best path forward. Some advocate for stricter regulations on antibiotic use, a somewhat *authoritarian* approach that could help mitigate the problem. Others suggest that the focus should be on *sluggish* but steady educational campaigns that promote responsible prescribing practices.",
+   "In the midst of these discussions, one thing remains clear: the need for new strategies is compelling. One such strategy could be the use of bacteriophages—viruses that infect and kill bacteria—which may offer a *feasible* alternative to traditional antibiotics. While the use of bacteriophages in treatment carries its own set of challenges and *ambivalent* results, it is an area ripe for exploration.",
+   "The battle against antibiotic resistance is also a fight against *vanity*—the belief that human ingenuity can always outpace bacterial evolution. As such, it is essential to *reinforce* research into genetic factors of resistance and to support policies that *conceive* more sustainable practices in antibiotic use.",
+   "In conclusion, the rise of antibiotic resistance is a poignant reminder of the dynamic nature of biology and the need for a respectful and cautious approach to antibiotic use. As we move forward, our strategies must be informed by a deep *intuition* of microbial genetics and an understanding that this is not a battle to be won, but a balance to be maintained. The *decree* for future medical treatments will likely hinge on our ability to integrate knowledge with prudence, ensuring that our responses are as adaptive and resilient as the bacteria we aim to control.",
+   "The potential for an *insurrection* within the microbial world, where bacteria rise up against the mechanisms of current drugs, underscores the need for clarity and urgency in our responses. The *brevity* of effective antibiotic lifespan due to rapid bacterial adaptation requires that our strategies be both swift and unequivocal. However, the path forward often appears *equivocal*, marked by debates over the use of aggressive drug therapies versus more conservative approaches. This ambiguity complicates decision-making processes at a time when decisive action is critical."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "His decision to drive through the storm was incredibly ___, as the weather conditions were dangerous and the roads were slippery. This reckless choice could have easily led to an accident.",
+   "options": [
+    "venerable",
+    "feasible",
+    "imprudent",
+    "sluggish"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Despite facing many challenges, her ___ kept her pushing forward toward her goals. Her persistence was the reason she eventually succeeded.",
+   "options": [
+    "vanity",
+    "tenacity",
+    "insurrection",
+    "intuition"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The professor was considered ___ by his peers because of his decades of contributions to the field. His wisdom and experience earned him great respect.",
+   "options": [
+    "venerable",
+    "imprudent",
+    "arbitrary",
+    "equivocal"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The government’s ___ policies left little room for personal freedom, as citizens were expected to obey without question. Strict obedience was demanded in all aspects of life.",
+   "options": [
+    "feasible",
+    "arbitrary",
+    "ambivalent",
+    "authoritarian"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Their friendship ended after a heated ___ over politics, with both sides refusing to back down. The angry disagreement damaged their relationship beyond repair.",
+   "options": [
+    "yield",
+    "endeavor",
+    "quarrel",
+    "decree"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "After hours of debate, one side finally decided to ___, allowing the other party to win the argument. Their willingness to surrender helped resolve the situation.",
+   "options": [
+    "endeavor",
+    "reinforce",
+    "yield",
+    "insurrection"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "She felt ___ about accepting the job offer, excited about the opportunity but unsure if it was the right fit for her long-term career goals. Her mixed feelings left her hesitant to decide.",
+   "options": [
+    "equivocal",
+    "inexorable",
+    "ambivalent",
+    "feasible"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The team’s latest ___ to develop a more efficient process was met with both challenges and successes. Despite the difficulties, they continued to try hard to achieve their goals.",
+   "options": [
+    "decree",
+    "endeavor",
+    "vanity",
+    "insurrection"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The government feared that the growing protests could lead to an ___, threatening the stability of the country. Citizens were becoming more vocal in their opposition, and violence seemed likely.",
+   "options": [
+    "insurrection",
+    "stronghold",
+    "contemplation",
+    "brevity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Before making such an important decision, he needed time to ___ the consequences carefully. He spent hours thinking deeply about the possible outcomes.",
+   "options": [
+    "reinforce",
+    "decree",
+    "contemplate",
+    "compel"
+   ],
+   "answer": 2
+  }
+ ]
+}

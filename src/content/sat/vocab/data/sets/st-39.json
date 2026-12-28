@@ -1,0 +1,413 @@
+{
+ "id": "st-39",
+ "part": "sat-words",
+ "set": 39,
+ "title": "The Patterns of Samarkand",
+ "words": [
+  {
+   "id": "st-39-01",
+   "word": "Organized",
+   "meaning": "Arranged in a neat, orderly way.",
+   "example": "The files were organized by date.",
+   "form": "organized",
+   "antonyms": [],
+   "synonyms": [
+    "ordered"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-02",
+   "word": "Symmetrical",
+   "meaning": "Having matching halves on each side.",
+   "example": "The garden had a symmetrical design.",
+   "form": "symmetrical",
+   "antonyms": [],
+   "synonyms": [
+    "balanced"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-03",
+   "word": "Random",
+   "meaning": "Having no fixed pattern or order.",
+   "example": "The numbers were drawn at random.",
+   "form": "random",
+   "antonyms": [],
+   "synonyms": [
+    "chance"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-04",
+   "word": "Erratic",
+   "meaning": "Changing in a way you cannot predict.",
+   "example": "His erratic driving worried the others.",
+   "form": "erratic",
+   "antonyms": [],
+   "synonyms": [
+    "unpredictable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-05",
+   "word": "Unity",
+   "meaning": "The state of being one whole.",
+   "example": "The team played with real unity.",
+   "form": "unity",
+   "antonyms": [],
+   "synonyms": [
+    "oneness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-06",
+   "word": "Terraced",
+   "meaning": "Built in a row or in steps on a slope.",
+   "example": "The hillside was terraced for farming.",
+   "form": "terraced",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-39-07",
+   "word": "Supplement",
+   "meaning": "To add something extra to improve.",
+   "example": "She took vitamins to supplement her diet.",
+   "form": "supplement",
+   "antonyms": [],
+   "synonyms": [
+    "add to"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-08",
+   "word": "Sporadically",
+   "meaning": "Now and then, with no set pattern.",
+   "example": "Rain fell sporadically through the day.",
+   "form": "sporadically",
+   "antonyms": [],
+   "synonyms": [
+    "occasionally"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-09",
+   "word": "Sporadic",
+   "meaning": "Happening now and then, not steadily.",
+   "example": "There were sporadic bursts of clapping.",
+   "form": "sporadic",
+   "antonyms": [],
+   "synonyms": [
+    "occasional"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-10",
+   "word": "Reverberate",
+   "meaning": "To echo again and again.",
+   "example": "The drum made the whole hall reverberate.",
+   "form": "reverberate",
+   "antonyms": [],
+   "synonyms": [
+    "echo"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-11",
+   "word": "Resonance",
+   "meaning": "A deep, lasting sound or feeling.",
+   "example": "The old story still has resonance today.",
+   "form": "resonance",
+   "antonyms": [],
+   "synonyms": [
+    "depth"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-12",
+   "word": "Recur",
+   "meaning": "To happen again.",
+   "example": "The same fault began to recur.",
+   "form": "recur",
+   "antonyms": [],
+   "synonyms": [
+    "repeat"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-13",
+   "word": "Provisional",
+   "meaning": "Set up for now, likely to change.",
+   "example": "They reached a provisional deal.",
+   "form": "provisional",
+   "antonyms": [],
+   "synonyms": [
+    "temporary"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-14",
+   "word": "Preceded",
+   "meaning": "Came before in time or order.",
+   "example": "A long silence preceded her answer.",
+   "form": "preceded",
+   "antonyms": [],
+   "synonyms": [
+    "came before"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-15",
+   "word": "Paradigm",
+   "meaning": "A clear model or example.",
+   "example": "The case became a paradigm for others.",
+   "form": "paradigm",
+   "antonyms": [],
+   "synonyms": [
+    "model"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-16",
+   "word": "Musical",
+   "meaning": "Having to do with music.",
+   "example": "She came from a very musical family.",
+   "form": "musical",
+   "antonyms": [],
+   "synonyms": [
+    "tuneful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-17",
+   "word": "Monitor",
+   "meaning": "To watch and check over time.",
+   "example": "Nurses monitor the patient’s heart.",
+   "form": "monitor",
+   "antonyms": [],
+   "synonyms": [
+    "track"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-18",
+   "word": "Iterative",
+   "meaning": "Repeating steps to get closer to a goal.",
+   "example": "Design is an iterative process of trial and fix.",
+   "form": "iterative",
+   "antonyms": [],
+   "synonyms": [
+    "repeating"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-19",
+   "word": "Instruct",
+   "meaning": "To teach or give orders to.",
+   "example": "She was asked to instruct the new staff.",
+   "form": "instruct",
+   "antonyms": [],
+   "synonyms": [
+    "direct"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-20",
+   "word": "Inconsistency",
+   "meaning": "A lack of matching or order.",
+   "example": "There was an inconsistency between the two reports.",
+   "form": "inconsistency",
+   "antonyms": [],
+   "synonyms": [
+    "unevenness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-21",
+   "word": "Incongruous with",
+   "meaning": "Not fitting or in harmony with.",
+   "example": "The loud tie was incongruous with his quiet manner.",
+   "form": "incongruous with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-39-22",
+   "word": "Incongruous",
+   "meaning": "Out of place; not fitting.",
+   "example": "A modern chair looked incongruous in the old room.",
+   "form": "incongruous",
+   "antonyms": [],
+   "synonyms": [
+    "out of place"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-39-23",
+   "word": "Incongruity",
+   "meaning": "Something out of place or not fitting.",
+   "example": "The incongruity of the scene made people stare.",
+   "form": "incongruity",
+   "antonyms": [],
+   "synonyms": [
+    "mismatch"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-39-24",
+   "word": "Habituated to",
+   "meaning": "Made used to through repeated exposure.",
+   "example": "The deer grew habituated to the cars.",
+   "form": "habituated to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-39-25",
+   "word": "Fluctuate with",
+   "meaning": "To rise and fall along with.",
+   "example": "Prices fluctuate with the seasons.",
+   "form": "fluctuate with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "The Patterns of Samarkand",
+  "subtitle": "The geometry behind the tilework, and why the patterns repeat",
+  "paragraphs": [
+   "Stand in front of one of the great buildings of Samarkand, the Registan or the tomb of Timur, and the first thing that strikes you is the tilework: vast surfaces covered in colour, every inch filled with pattern. Look closer and you see that almost nothing is *random*. The shapes are *organized* with great care, repeating and interlocking by rule, and the beauty of the whole comes precisely from that order.",
+   "Islamic art turned away from picturing living figures in its sacred spaces, and the effect of that choice was to push artists toward geometry. Denied the human face, they explored shape, and they did so with a mathematician’s eye. The patterns on a Samarkand wall are built from a small number of figures, stars, polygons, interlaced lines, repeated across the surface so that a motif which appears once will *recur* again and again without ever quite ending. The work is *iterative* in the truest sense: a single rule applied over and over to fill a space.",
+   "The heart of these designs is *symmetrical* arrangement. A shape is reflected, rotated, and repeated so that the two halves of a panel answer each other exactly, and the eye reads the whole as a *unity* rather than a collection of parts. Where a Western painting might draw the eye to one point, a tiled Samarkand wall spreads attention evenly across a field of repeating order, an unbroken *paradigm* of balance. Nothing is allowed to sit *incongruous* with the rest; a single shape out of place, one *incongruity* in the grid, would break the spell.",
+   "This is harder than it looks. To cover a curved dome with a pattern that meets itself at every edge, with no *inconsistency* where the panels join, demands real mathematics. The craftsmen were working out by hand and eye the rules of how shapes can tile a surface without gaps and without overlaps, the same rules mathematicians would later study formally. A pattern that seems merely decorative is in fact a solved problem in geometry.",
+   "Why does such order please us? Part of it may be that the mind takes pleasure in pattern the way the ear takes pleasure in a tune that returns to its theme. A design whose elements *recur* in a steady rhythm has something *musical* about it, a visual *resonance* that a chaotic surface never achieves. The patterns of Samarkand satisfy for the same reason a piece of music does: they set up an expectation and then meet it, again and again, so that order itself becomes the thing of beauty. Six hundred years on, the tiles have faded and many have fallen, and restorers work to replace them. But the geometry underneath has not aged at all. The rules that govern how a star can be repeated across a wall are exactly what they were when the first craftsman laid them out, and a pattern *organized* with such care holds its order still, long after the hands that made it are gone."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The whole design was ___, the left side mirroring the right.",
+   "options": [
+    "erratic",
+    "sporadic",
+    "symmetrical",
+    "random"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The numbers were drawn at ___, with no pattern at all.",
+   "options": [
+    "iterative",
+    "random",
+    "provisional",
+    "symmetrical"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The same small fault began to ___ every few days.",
+   "options": [
+    "recur",
+    "monitor",
+    "supplement",
+    "instruct"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "They reached only a ___ deal, open to change later.",
+   "options": [
+    "musical",
+    "provisional",
+    "symmetrical",
+    "erratic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A modern chair looked ___ in the grand old hall.",
+   "options": [
+    "incongruous",
+    "symmetrical",
+    "organized",
+    "musical"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Design is an ___ process, repeating until it is right.",
+   "options": [
+    "erratic",
+    "iterative",
+    "random",
+    "sporadic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Rain fell only ___, in short bursts through the day.",
+   "options": [
+    "symmetrically",
+    "provisionally",
+    "musically",
+    "sporadically"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The old tale still holds deep ___ for readers today.",
+   "options": [
+    "unity",
+    "paradigm",
+    "resonance",
+    "inconsistency"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The case became a ___ that later courts followed.",
+   "options": [
+    "unity",
+    "resonance",
+    "inconsistency",
+    "paradigm"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Prices tend to ___ the seasons, rising in summer.",
+   "options": [
+    "fluctuate with",
+    "precede",
+    "monitor",
+    "supplement"
+   ],
+   "answer": 0
+  }
+ ]
+}

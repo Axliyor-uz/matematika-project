@@ -1,0 +1,409 @@
+{
+ "id": "st-38",
+ "part": "sat-words",
+ "set": 38,
+ "title": "Signs and Warnings",
+ "words": [
+  {
+   "id": "st-38-01",
+   "word": "Omen",
+   "meaning": "A sign seen as a warning of what is to come.",
+   "example": "Dark clouds were taken as an omen of trouble.",
+   "form": "omen",
+   "antonyms": [],
+   "synonyms": [
+    "sign"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-02",
+   "word": "Portend",
+   "meaning": "To be a sign or warning of something coming.",
+   "example": "The small tremor may portend a quake.",
+   "form": "portend",
+   "antonyms": [],
+   "synonyms": [
+    "foreshadow"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-03",
+   "word": "Prefigure",
+   "meaning": "To be an early sign or model of.",
+   "example": "The early sketches prefigure his later style.",
+   "form": "prefigure",
+   "antonyms": [],
+   "synonyms": [
+    "foreshadow"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-04",
+   "word": "Precursor",
+   "meaning": "Something that comes before and points to what follows.",
+   "example": "The cold morning was a precursor of winter.",
+   "form": "precursor",
+   "antonyms": [],
+   "synonyms": [
+    "forerunner"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-05",
+   "word": "Momentous",
+   "meaning": "Of great importance.",
+   "example": "It was a momentous day for the whole country.",
+   "form": "momentous",
+   "antonyms": [],
+   "synonyms": [
+    "major"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-06",
+   "word": "Indices of",
+   "meaning": "Signs that show the state of something.",
+   "example": "Falling sales are indices of a weak market.",
+   "form": "indices of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-07",
+   "word": "Indicative of",
+   "meaning": "Serving as a sign of.",
+   "example": "His tone was indicative of deep worry.",
+   "form": "indicative of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-08",
+   "word": "Indication of",
+   "meaning": "A sign that something exists or is coming.",
+   "example": "There was no indication of any problem.",
+   "form": "indication of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-09",
+   "word": "Harbinger",
+   "meaning": "A sign that announces something on its way.",
+   "example": "The first swallow is a harbinger of spring.",
+   "form": "harbinger",
+   "antonyms": [],
+   "synonyms": [
+    "herald"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-10",
+   "word": "Denote",
+   "meaning": "To be a sign of; to mean.",
+   "example": "A red light denotes danger.",
+   "form": "denotes",
+   "antonyms": [],
+   "synonyms": [
+    "signify"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-11",
+   "word": "Unprecedented",
+   "meaning": "Never done or seen before.",
+   "example": "The storm caused unprecedented damage.",
+   "form": "unprecedented",
+   "antonyms": [],
+   "synonyms": [
+    "unheard-of"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-12",
+   "word": "Trivial",
+   "meaning": "Of little value or importance.",
+   "example": "They argued over a trivial point.",
+   "form": "trivial",
+   "antonyms": [],
+   "synonyms": [
+    "minor"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-13",
+   "word": "Tenuous",
+   "meaning": "Thin and weak; easily broken.",
+   "example": "The link between the two was tenuous at best.",
+   "form": "tenuous",
+   "antonyms": [],
+   "synonyms": [
+    "flimsy"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-14",
+   "word": "Revelations",
+   "meaning": "Surprising facts that are made known.",
+   "example": "The revelations shocked the whole town.",
+   "form": "revelations",
+   "antonyms": [],
+   "synonyms": [
+    "disclosures"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-15",
+   "word": "Material to",
+   "meaning": "Important and relevant to.",
+   "example": "The new fact was material to the case.",
+   "form": "material to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-16",
+   "word": "Lifts",
+   "meaning": "Raises upward.",
+   "example": "The crane lifts the heavy beams.",
+   "form": "lifts",
+   "antonyms": [],
+   "synonyms": [
+    "raises"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-17",
+   "word": "Inconsequential",
+   "meaning": "Of no real importance.",
+   "example": "The error was small and inconsequential.",
+   "form": "inconsequential",
+   "antonyms": [],
+   "synonyms": [
+    "unimportant"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-18",
+   "word": "Foment",
+   "meaning": "To stir up trouble.",
+   "example": "A few people tried to foment unrest.",
+   "form": "foment",
+   "antonyms": [],
+   "synonyms": [
+    "incite"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-19",
+   "word": "Entrusted",
+   "meaning": "Given as a responsibility to a trusted person.",
+   "example": "She was entrusted with the keys to the safe.",
+   "form": "entrusted",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-20",
+   "word": "Diminish",
+   "meaning": "To make or become smaller or weaker.",
+   "example": "The pain began to diminish after an hour.",
+   "form": "diminish",
+   "antonyms": [],
+   "synonyms": [
+    "lessen"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-21",
+   "word": "Assigned",
+   "meaning": "Given as a task or meaning.",
+   "example": "Each student was assigned a topic.",
+   "form": "assigned",
+   "antonyms": [],
+   "synonyms": [
+    "allotted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-22",
+   "word": "Ascribed",
+   "meaning": "Said to be caused by or belonging to.",
+   "example": "The win was ascribed to careful planning.",
+   "form": "ascribed",
+   "antonyms": [],
+   "synonyms": [
+    "attributed"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-38-23",
+   "word": "Allocated to",
+   "meaning": "Set aside or given for.",
+   "example": "Funds were allocated to the new school.",
+   "form": "allocated to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-38-24",
+   "word": "Peripheral",
+   "meaning": "On the edge; not central.",
+   "example": "The issue was peripheral to the main debate.",
+   "form": "peripheral",
+   "antonyms": [],
+   "synonyms": [
+    "minor"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-38-25",
+   "word": "Milieu",
+   "meaning": "The setting one lives or works in.",
+   "example": "She thrived in the busy milieu of the newsroom.",
+   "form": "milieu",
+   "antonyms": [],
+   "synonyms": [
+    "environment"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Signs and Warnings",
+  "subtitle": "Reading what comes before an event, and telling real signs from noise",
+  "paragraphs": [
+   "Long before an event arrives, the world is usually giving signs of it, and learning to read those signs is one of the oldest human skills. A *precursor* is something that comes before and points to what follows, the first cold morning that warns of winter, the small tremor that may *portend* an earthquake. The art of foresight is largely the art of reading such signs correctly.",
+   "The vocabulary here is rich because the act is so common. A *harbinger* is a sign that announces the approach of something, often something large; an *omen* is a sign read as a warning, usually of trouble to come. To say one thing is *indicative of* another is to say it serves as a sign of it, and to *prefigure* an event is to be an early model or foreshadowing of it. When a small thing reliably *denotes* a larger one, it becomes worth watching closely.",
+   "The hard part is telling real signs from false ones. Not everything that comes before an event is a sign of it; the world is full of coincidence, and the link between a supposed warning and what follows is often *tenuous*, too thin to bear the weight people put on it. A great deal of superstition is exactly this error: treating a *trivial* or *inconsequential* event as a meaningful warning when it carries no information at all. The skill is to find the signs genuinely *material to* what is coming and to ignore the far larger number that are merely *peripheral*.",
+   "There is also the opposite failure: missing a real warning because it seemed small. Many *momentous* events were preceded by clear signs no one read in time, warnings dismissed as unimportant until the thing they foretold arrived. The early indicators of a crisis are often quiet, and the people closest to them frequently the least willing to see them.",
+   "The discipline of reading signs well, then, has two halves. One is sensitivity: noticing the small *indices of* change that others overlook, taking early warnings seriously rather than waiting for certainty. The other is skepticism: refusing to read meaning into noise, holding back from the leap of treating every odd or *unprecedented* event as a portent. The good forecaster lives between these, alert to genuine signs and deaf to false ones, and the difference between the two is rarely obvious until afterward."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Dark clouds on the hill were taken as an ___ of trouble.",
+   "options": [
+    "revelation",
+    "omen",
+    "indication",
+    "milieu"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The small tremor may ___ a much larger quake.",
+   "options": [
+    "portend",
+    "foment",
+    "diminish",
+    "denote"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The first swallow is a ___ of spring.",
+   "options": [
+    "precursor",
+    "revelation",
+    "harbinger",
+    "milieu"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The storm caused ___ damage, worse than any on record.",
+   "options": [
+    "peripheral",
+    "unprecedented",
+    "tenuous",
+    "trivial"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "They wasted an hour arguing over a ___ point.",
+   "options": [
+    "trivial",
+    "momentous",
+    "unprecedented",
+    "material"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The link between the two events was ___ at best.",
+   "options": [
+    "material",
+    "tenuous",
+    "unprecedented",
+    "momentous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A few people tried to ___ unrest in the crowd.",
+   "options": [
+    "foment",
+    "diminish",
+    "portend",
+    "denote"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After the pill, the pain began to ___.",
+   "options": [
+    "denote",
+    "portend",
+    "foment",
+    "diminish"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The new fact was ___ the case and changed the verdict.",
+   "options": [
+    "trivial to",
+    "tenuous to",
+    "material to",
+    "peripheral to"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "She was ___ with the keys to the safe.",
+   "options": [
+    "diminished",
+    "denoted",
+    "fomented",
+    "entrusted"
+   ],
+   "answer": 3
+  }
+ ]
+}

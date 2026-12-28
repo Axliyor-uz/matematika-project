@@ -1,0 +1,416 @@
+{
+ "id": "st-07",
+ "part": "sat-words",
+ "set": 7,
+ "title": "Secret Messages and How to Crack Them",
+ "words": [
+  {
+   "id": "st-07-01",
+   "word": "Revealed",
+   "meaning": "Made known something that was hidden.",
+   "example": "The investigation revealed where the money had gone.",
+   "form": "revealed",
+   "antonyms": [],
+   "synonyms": [
+    "exposed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-02",
+   "word": "Concealed from",
+   "meaning": "Kept hidden or secret from.",
+   "example": "The true cost had been concealed from the public.",
+   "form": "concealed from",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-07-03",
+   "word": "Surreptitious",
+   "meaning": "Done quietly and secretly to avoid notice.",
+   "example": "She took a surreptitious look at her phone.",
+   "form": "surreptitious",
+   "antonyms": [],
+   "synonyms": [
+    "furtive"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-04",
+   "word": "Secretive",
+   "meaning": "Tending to hide your thoughts or plans.",
+   "example": "He was very secretive about his new project.",
+   "form": "secretive",
+   "antonyms": [],
+   "synonyms": [
+    "guarded"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-05",
+   "word": "Reveal",
+   "meaning": "To make known something that was hidden.",
+   "example": "The last page reveals who sent the letters.",
+   "form": "reveals",
+   "antonyms": [],
+   "synonyms": [
+    "uncover"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-06",
+   "word": "Disguise",
+   "meaning": "To change how something looks so it is not known.",
+   "example": "He disguised his voice on the phone.",
+   "form": "disguised",
+   "antonyms": [],
+   "synonyms": [
+    "mask"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-07",
+   "word": "Cryptic",
+   "meaning": "Having a hidden or unclear meaning.",
+   "example": "She left a cryptic note that no one could read.",
+   "form": "cryptic",
+   "antonyms": [],
+   "synonyms": [
+    "mysterious"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-08",
+   "word": "Clandestine",
+   "meaning": "Done in secret, often because it is not allowed.",
+   "example": "The two firms held clandestine meetings before the deal.",
+   "form": "clandestine",
+   "antonyms": [],
+   "synonyms": [
+    "covert"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-09",
+   "word": "Unfold",
+   "meaning": "To slowly become clear over time.",
+   "example": "The full story began to unfold over weeks.",
+   "form": "unfold",
+   "antonyms": [],
+   "synonyms": [
+    "develop"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-10",
+   "word": "Undermine",
+   "meaning": "To slowly weaken something.",
+   "example": "Small failures can undermine a team’s confidence.",
+   "form": "undermine",
+   "antonyms": [],
+   "synonyms": [
+    "weaken"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-11",
+   "word": "Paradox",
+   "meaning": "Something that seems to contradict itself but may be true.",
+   "example": "It is a paradox that more choice can make us less happy.",
+   "form": "paradox",
+   "antonyms": [],
+   "synonyms": [
+    "contradiction"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-12",
+   "word": "Erase",
+   "meaning": "To remove something completely.",
+   "example": "She tried to erase the marks from the wall.",
+   "form": "erase",
+   "antonyms": [],
+   "synonyms": [
+    "wipe out"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-13",
+   "word": "Efface",
+   "meaning": "To slowly wear away until it cannot be seen.",
+   "example": "Years of rain had effaced the writing on the stone.",
+   "form": "effaced",
+   "antonyms": [],
+   "synonyms": [
+    "erase"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-14",
+   "word": "Collude with",
+   "meaning": "To work secretly with someone to do wrong.",
+   "example": "The two sellers colluded with each other to fix prices.",
+   "form": "colluded with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-07-15",
+   "word": "Arcane",
+   "meaning": "Known or understood by very few people.",
+   "example": "The rules were so arcane that only two people knew them.",
+   "form": "arcane",
+   "antonyms": [],
+   "synonyms": [
+    "obscure"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-16",
+   "word": "Coincided with",
+   "meaning": "Happened at the same time as.",
+   "example": "The power cut coincided with the end of the match.",
+   "form": "coincided with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-07-17",
+   "word": "Deliberation",
+   "meaning": "Long, careful thought before deciding.",
+   "example": "After much deliberation, they chose a date.",
+   "form": "deliberation",
+   "antonyms": [],
+   "synonyms": [
+    "consideration"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-18",
+   "word": "Decisive",
+   "meaning": "Having a clear effect on the final result.",
+   "example": "The late goal proved decisive.",
+   "form": "decisive",
+   "antonyms": [],
+   "synonyms": [
+    "critical"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-19",
+   "word": "Fled",
+   "meaning": "Ran away quickly from danger.",
+   "example": "Everyone fled the building when the alarm rang.",
+   "form": "fled",
+   "antonyms": [],
+   "synonyms": [
+    "escaped"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-20",
+   "word": "Imperative",
+   "meaning": "Absolutely necessary.",
+   "example": "It is imperative that you arrive on time.",
+   "form": "imperative",
+   "antonyms": [],
+   "synonyms": [
+    "essential",
+    "vital"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-21",
+   "word": "Intrinsic",
+   "meaning": "Belonging naturally to something.",
+   "example": "There is no intrinsic reason for the meeting to be on Monday.",
+   "form": "intrinsic",
+   "antonyms": [],
+   "synonyms": [
+    "inherent"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-07-22",
+   "word": "Invaluable",
+   "meaning": "So useful that its worth is hard to measure.",
+   "example": "His experience proved invaluable when things got hard.",
+   "form": "invaluable",
+   "antonyms": [],
+   "synonyms": [
+    "priceless"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-23",
+   "word": "Discount",
+   "meaning": "A cut in the usual price.",
+   "example": "The shop offered a discount on all items.",
+   "form": "discount",
+   "antonyms": [],
+   "synonyms": [
+    "reduction"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-24",
+   "word": "Magnify",
+   "meaning": "To make something look larger than it is.",
+   "example": "The glass magnified the small print.",
+   "form": "magnified",
+   "antonyms": [],
+   "synonyms": [
+    "enlarge"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-07-25",
+   "word": "Assuage",
+   "meaning": "To make an unpleasant feeling less strong.",
+   "example": "Her kind words did little to assuage his worry.",
+   "form": "assuage",
+   "antonyms": [],
+   "synonyms": [
+    "ease"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "Secret Messages and How to Crack Them",
+  "subtitle": "Hiding meaning, revealing it, and the work in between",
+  "paragraphs": [
+   "For as long as people have written things down, they have wanted some of those things kept secret. A message anyone can read is fine for most purposes, but a general moving an army, a merchant guarding a price, or a ruler writing to an ally needs a way to make words that only the right reader can understand. The history of how messages are hidden, and how they are uncovered, is one of the oldest contests in the world.",
+   "The simplest way to keep a message secret is to *disguise* it: replace each letter with another by some rule, so that the words on the page look like nonsense to anyone who does not know the rule. A message written this way is *cryptic* by design, its meaning *concealed from* every reader but one. The oldest such methods were *surreptitious* agreements between two people: shift every letter three places along the alphabet, and only someone who knows the shift can read what you wrote.",
+   "For a long time these methods seemed safe, and rulers used them freely for *clandestine* letters and *secretive* affairs of state. The writing looked *arcane*, impossible to penetrate, and those who used it trusted that a hidden message would stay hidden. They were wrong, and the man who showed why was a scholar of the Islamic Golden Age.",
+   "In ninth-century Baghdad, al-Kindi noticed something that broke the whole game open. In any language some letters appear far more often than others. If a coded message simply swaps each letter for another, then the most common symbol in the code almost certainly stands for the most common letter in the language. By counting how often each symbol appears, a reader can work out which is which and slowly *unfold* the hidden text, with no need to know the secret rule at all. What had been *concealed from* everyone could now be *revealed* by patient counting.",
+   "This was the birth of code-breaking, and it changed the contest forever. Hiding a message was no longer enough; you had to hide it so that it left no such pattern for a counter to find. Each new method of concealment provoked a new method of attack, and each attack forced a cleverer concealment. To *erase* every trace of the underlying language from a coded message, to *efface* the very fingerprints that gave it away, turned out to be far harder than anyone had thought. That contest has never ended. The codes that protect a bank transfer or a private message today are the distant descendants of the letter-shifting tricks of the ancient world, and the people who break them are the descendants of al-Kindi. The tools are now mathematical and run on machines, but the shape of the problem is exactly the same: one side works to hide, the other to *reveal*, and the balance between them shifts with every advance on either side."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The two leaders held ___ talks, meeting privately while denying any contact.",
+   "options": [
+    "clandestine",
+    "decisive",
+    "arcane",
+    "surreptitious"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "It is a strange ___ that the stronger a weapon is, the less it gets used.",
+   "options": [
+    "intrinsic",
+    "discount",
+    "paradox",
+    "deliberation"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The manager wrote a long email to ___ the team’s fears, but it failed.",
+   "options": [
+    "erase",
+    "magnify",
+    "undermine",
+    "assuage"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The late change of plan proved ___, giving them the edge all season.",
+   "options": [
+    "intrinsic",
+    "invaluable",
+    "decisive",
+    "imperative"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "A single public failure can ___ years of careful work.",
+   "options": [
+    "efface",
+    "undermine",
+    "erase",
+    "assuage"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Getting help quickly is ___; the treatment only works within the first hour.",
+   "options": [
+    "imperative",
+    "decisive",
+    "invaluable",
+    "intrinsic"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The note was so ___ that four readers found four different meanings.",
+   "options": [
+    "secretive",
+    "arcane",
+    "clandestine",
+    "cryptic"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The photos proved ___ to historians with no other record of the city.",
+   "options": [
+    "imperative",
+    "invaluable",
+    "decisive",
+    "intrinsic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She cast a ___ glance at the paper, not wanting him to see her look.",
+   "options": [
+    "surreptitious",
+    "arcane",
+    "secretive",
+    "clandestine"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "No one knew how the situation would ___, but it would take months.",
+   "options": [
+    "erase",
+    "unfold",
+    "undermine",
+    "efface"
+   ],
+   "answer": 1
+  }
+ ]
+}

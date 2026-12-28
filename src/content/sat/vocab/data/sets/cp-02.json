@@ -1,0 +1,448 @@
+{
+ "id": "cp-02",
+ "part": "college-panda",
+ "set": 2,
+ "title": "The Silent Invaders: Microplastics and Their Pernicious Impact on Marine Life",
+ "words": [
+  {
+   "id": "cp-02-01",
+   "word": "Eloquent",
+   "meaning": "Fluent or persuasive in speaking or writing",
+   "example": "His speech was so eloquent that even his dog stopped barking just to listen",
+   "form": "eloquent",
+   "antonyms": [
+    "Inarticulate",
+    "dullness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-02",
+   "word": "Austere",
+   "meaning": "Plain and without decoration, comforts, or anything extra",
+   "example": "Her living room was so austere that the only decoration was a single chair—perfect for minimalist extreme sports.",
+   "form": "austere",
+   "antonyms": [
+    "Ornate",
+    "Luxurious"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-03",
+   "word": "Dread",
+   "meaning": "To fear, be afraid of",
+   "example": "He dreaded his mom’s reaction to the broken vase, but he blamed the wind—inside the house.",
+   "form": "dreaded",
+   "antonyms": [
+    "Welcome",
+    "Anticipate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-04",
+   "word": "Inevitable",
+   "meaning": "Unavoidable",
+   "example": "It was inevitable that he would trip while texting and walking, as everyone saw it coming—except him",
+   "form": "inevitable",
+   "antonyms": [
+    "Avoidable",
+    "Uncertain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-05",
+   "word": "To Stress",
+   "meaning": "To emphasize",
+   "example": "She stressed the importance of cleaning the room, but it still looked like a tornado had moved in.",
+   "form": "stressed",
+   "antonyms": [
+    "Downplay",
+    "Minimize"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-06",
+   "word": "Spawn",
+   "meaning": "To produce, generate, or create",
+   "example": "The idea for his movie spawned after a dream where penguins took over the world with dance battles",
+   "form": "spawned",
+   "antonyms": [
+    "Destroy",
+    "Terminate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-07",
+   "word": "Renounce",
+   "meaning": "To give up, deny, or surrender something",
+   "example": "He renounced his superhero cape after one too many failed attempts at flying off the couch.",
+   "form": "renounced",
+   "antonyms": [
+    "Accept",
+    "Embrace"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-08",
+   "word": "Unprecedented",
+   "meaning": "Never done or known before",
+   "example": "His unprecedented move to start a cheese museum in his basement had the neighbors curiously excited.",
+   "form": "unprecedented",
+   "antonyms": [
+    "Common",
+    "Routine"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-09",
+   "word": "Broach",
+   "meaning": "To bring up a difficult subject for discussion",
+   "example": "He broached the subject of missing rent with his landlord, who thankfully had a sense of humor—about everything except rent.",
+   "form": "broached",
+   "antonyms": [
+    "Avoid",
+    "Suppress"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-10",
+   "word": "Proxy",
+   "meaning": "A person authorized to act on behalf of another; substitute",
+   "example": "He sent his dog as a proxy to the meeting, but all they got was a bowl of snacks and a nap under the table",
+   "form": "proxy",
+   "antonyms": [
+    "Principal",
+    "Original"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-11",
+   "word": "Detrimental",
+   "meaning": "Harmful, damaging",
+   "example": "Eating 10 donuts for breakfast might be detrimental to your health, but it’s great for your mood—temporarily.",
+   "form": "detrimental",
+   "antonyms": [
+    "Beneficial",
+    "Constructive"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-12",
+   "word": "Secular",
+   "meaning": "Having no religious or spiritual basis",
+   "example": "The concert was entirely secular, except for the part where the lead singer thanked “the universe” for his fans",
+   "form": "secular",
+   "antonyms": [
+    "Sacred",
+    "Religious"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-13",
+   "word": "Innovative",
+   "meaning": "New and different",
+   "example": "His innovative way of organizing his closet involved attaching his shirts to a ceiling fan—one quick spin, and he was dressed",
+   "form": "innovative",
+   "antonyms": [
+    "Unoriginal",
+    "Traditional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-14",
+   "word": "Tangible",
+   "meaning": "Real and able to be shown or touched",
+   "example": "The excitement in the room was so tangible, you could practically high-five it.",
+   "form": "tangible",
+   "antonyms": [
+    "Intangible",
+    "Abstract"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-15",
+   "word": "Disseminate",
+   "meaning": "To spread widely (particularly information)",
+   "example": "He tried to disseminate the news about the school trip, but it somehow turned into a rumor about a school-wide pizza party",
+   "form": "disseminate",
+   "antonyms": [
+    "Conceal",
+    "Contain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-16",
+   "word": "Delegate (verb)",
+   "meaning": "To assign a task to another person",
+   "example": "He delegated the dishwashing duty to his little brother, but somehow the dishes were still dirty, and the brother was missing",
+   "form": "delegated",
+   "antonyms": [
+    "Retain",
+    "Withhold"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-17",
+   "word": "Apparent",
+   "meaning": "Clearly visible or understood; obvious",
+   "example": "It became apparent that he had no idea how to assemble the furniture when the bookshelf started resembling a chair",
+   "form": "apparent",
+   "antonyms": [
+    "Hidden",
+    "Obscure"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-18",
+   "word": "Postulate",
+   "meaning": "To suggest or propose something",
+   "example": "He postulated that pizza should be considered a vegetable, which earned him both laughs and several high-fives",
+   "form": "postulated",
+   "antonyms": [
+    "Reject",
+    "Deny"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-19",
+   "word": "Speculate",
+   "meaning": "To guess, to form a theory without firm evidence",
+   "example": "He speculated that his lost sock had fallen into a black hole because where else could it have gone?",
+   "form": "speculated",
+   "antonyms": [
+    "Prove",
+    "Verify"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-20",
+   "word": "Bazaar",
+   "meaning": "A market selling a large variety of goods",
+   "example": "The bazaar had everything from handmade rugs to pet unicorn horns—for cats, of course.",
+   "form": "bazaar",
+   "antonyms": [
+    "Boutique",
+    "Supermarket"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-21",
+   "word": "Sporadic",
+   "meaning": "Scattered, irregular, unpredictable",
+   "example": "His sporadic attempts to clean his room usually started strong and ended with him watching TV in the mess",
+   "form": "sporadic",
+   "antonyms": [
+    "Consistent",
+    "Regular"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-22",
+   "word": "Suffrage",
+   "meaning": "The right to vote",
+   "example": "She celebrated when women gained suffrage by voting for the cutest puppy in the election for “Pet of the Year.”",
+   "form": "suffrage",
+   "antonyms": [
+    "Disenfranchisement",
+    "Disqualification"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-23",
+   "word": "Incredulous",
+   "meaning": "Unwilling or unable to believe something",
+   "example": "He was incredulous when his cat finally learned how to fetch. “Next up,” he said, “playing the piano.”",
+   "form": "incredulous",
+   "antonyms": [
+    "Believing",
+    "Gullible"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-24",
+   "word": "Idealistic",
+   "meaning": "Unrealistically aiming for perfection",
+   "example": "His idealistic goal of becoming a world-class chef in a week ended when he burned toast—three times in a row",
+   "form": "idealistic",
+   "antonyms": [
+    "Realistic",
+    "Pragmatic"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-02-25",
+   "word": "Conflate",
+   "meaning": "To mix or combine into one (typically ideas)",
+   "example": "He conflated his birthday party with Halloween, so everyone showed up in costumes to celebrate his “vampire cake.”",
+   "form": "conflated",
+   "antonyms": [
+    "Separate",
+    "Divide"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Silent Invaders: Microplastics and Their Pernicious Impact on Marine Life",
+  "subtitle": null,
+  "paragraphs": [
+   "In the vast, *austere* expanse of the world’s oceans, a *tangible* yet often overlooked threat looms. Microplastics, those tiny particles less than five millimeters in diameter, have acquired a *detrimental* presence in marine environments, their effects both *apparent* and insidious. As these synthetic fragments *disseminate* through water currents, they *spawn* a multitude of ecological crises, undermining the health and diversity of marine life.",
+   "The proliferation of microplastics is indeed an *unprecedented* environmental issue, and it forces scientists and policymakers to *speculate* on the long-term impacts these particles may have on aquatic ecosystems. Studies have shown that microplastics *conflate* with organic pollutants, creating complex mixtures that are *detrimental* to marine organisms. Fish and seabirds, *incredulous* to the danger, ingest these particles, mistaking them for food. This not only impairs their health but can also disrupt reproductive systems and *delegate* harmful chemicals up the food chain, a process that has *inevitable* repercussions for human health.",
+   "Environmentalists, acting as a *proxy* for the voiceless marine life, *stress* the need for global cooperation in addressing this crisis. They *broach* the difficult subject of plastic pollution at international forums, hoping to *renounce* practices that exacerbate this issue. Their arguments are often *eloquent* and *idealistic*, yet they underscore an *inevitable* truth: without significant reductions in plastic waste, the biodiversity of our oceans will continue to suffer. The global market, often likened to a vast *bazaar* of ideas and innovations, must rally to forge solutions that are both environmentally sustainable and economically viable.",
+   "*Dread* permeates the conversations among marine biologists who observe the escalating ingress of microplastics into the marine food web. This *Dread* stems from the recognition that the damage might soon reach a point of irreversibility, compelling a reassessment of our dependency on plastic.",
+   "The introduction of *innovative* technologies and materials that do not yield microplastics could be a radical shift needed to protect marine environments. As some nations *postulate* new methods for capturing and recycling plastics from the ocean, others remain *sporadic* in their efforts, leading to a *secular* approach devoid of unified spiritual or moral undertones.",
+   "It is *inevitable* that the microplastics issue will *spawn* further study and discussion as its impacts are too significant to ignore. Researchers must remain skeptical of quick fixes and *speculate* on the efficacy of proposed solutions, which are often radical and yet unproven. As awareness grows, it is hoped that a more *idealistic* vision for a plastic-free ocean is not just a dream but a future reality.",
+   "In summary, the challenge of microplastics is as vexing as it is critical. It presents a clear call to action for all stakeholders involved to reevaluate and reconcile their roles in contributing to and solving this global issue. The right to a clean environment, much like *suffrage*, must be defended with vigilance and determination, lest we risk the health of our planet for future generations."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The lawyer’s closing statement was so ___ that the jury couldn’t help but be persuaded by his arguments. His ability to speak fluently and convincingly made him a formidable opponent in the courtroom.",
+   "options": [
+    "austere",
+    "eloquent",
+    "inevitable",
+    "tangible"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The monk’s room was ___, containing only a bed and a desk without any decorations. His simple lifestyle reflected his focus on spiritual matters rather than material comforts.",
+   "options": [
+    "austere",
+    "secular",
+    "innovative",
+    "tangible"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Many people ___ the thought of speaking in front of a large crowd, their anxiety increasing as the event gets closer. This fear often prevents them from participating in important occasions.",
+   "options": [
+    "spawn",
+    "speculate",
+    "broach",
+    "dread"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "With the storm approaching fast, evacuating the town seemed ___. The authorities knew there was no way to avoid the oncoming danger.",
+   "options": [
+    "detrimental",
+    "sporadic",
+    "inevitable",
+    "unprecedented"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "During the meeting, the manager made sure to ___ the importance of meeting deadlines. He repeated his point several times to ensure that everyone understood its significance.",
+   "options": [
+    "stress",
+    "postulate",
+    "conflate",
+    "spawn"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The sudden influx of customers helped to ___ the small business, giving it the opportunity to expand. Without this unexpected boost, the shop might have closed.",
+   "options": [
+    "broach",
+    "dread",
+    "renounce",
+    "spawn"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The politician shocked the public when he chose to ___ his previous stance on healthcare, admitting that his earlier views were wrong. His decision to abandon his former beliefs surprised many of his supporters.",
+   "options": [
+    "spawn",
+    "renounce",
+    "postulate",
+    "delegate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The company’s decision to release a fully electric car was considered ___ at the time, as no other major automaker had attempted such a bold move. This groundbreaking strategy attracted attention from all over the industry.",
+   "options": [
+    "sporadic",
+    "inevitable",
+    "unprecedented",
+    "tangible"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The manager decided to ___ the sensitive issue of budget cuts in the next meeting. Even though the conversation would be uncomfortable, it was necessary to address the concerns of the staff.",
+   "options": [
+    "broach",
+    "delegate",
+    "conflate",
+    "spawn"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Since the CEO was unable to attend the conference, he sent his most trusted ___ to represent him. The substitute was given full authority to make decisions on the CEO’s behalf.",
+   "options": [
+    "delegate",
+    "proxy",
+    "bazaar",
+    "dread"
+   ],
+   "answer": 1
+  }
+ ]
+}

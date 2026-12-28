@@ -1,0 +1,414 @@
+{
+ "id": "st-37",
+ "part": "sat-words",
+ "set": 37,
+ "title": "Seeing It Coming",
+ "words": [
+  {
+   "id": "st-37-01",
+   "word": "Predictable",
+   "meaning": "Able to be guessed before it happens.",
+   "example": "His reply was predictable; we all knew what he would say.",
+   "form": "predictable",
+   "antonyms": [],
+   "synonyms": [
+    "foreseeable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-02",
+   "word": "Unanticipated",
+   "meaning": "Not expected beforehand.",
+   "example": "An unanticipated delay held up the whole trip.",
+   "form": "unanticipated",
+   "antonyms": [],
+   "synonyms": [
+    "unforeseen"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-03",
+   "word": "Anticipate",
+   "meaning": "To expect something and get ready for it.",
+   "example": "Good planning means you anticipate problems.",
+   "form": "anticipate",
+   "antonyms": [],
+   "synonyms": [
+    "expect"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-04",
+   "word": "Prescient",
+   "meaning": "Knowing what will happen before it does.",
+   "example": "Her prescient warning saved the firm.",
+   "form": "prescient",
+   "antonyms": [],
+   "synonyms": [
+    "far-sighted"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-05",
+   "word": "Predictive of",
+   "meaning": "Serving as a sign of what will come.",
+   "example": "Early sales were predictive of a big year.",
+   "form": "predictive of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-37-06",
+   "word": "Foretell",
+   "meaning": "To say what will happen before it does.",
+   "example": "No one could foretell how the war would end.",
+   "form": "foretell",
+   "antonyms": [],
+   "synonyms": [
+    "predict"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-07",
+   "word": "Foresight",
+   "meaning": "The ability to see what is coming.",
+   "example": "It took foresight to save for the lean years.",
+   "form": "foresight",
+   "antonyms": [],
+   "synonyms": [
+    "vision"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-08",
+   "word": "Forecast",
+   "meaning": "A guess about the future based on data.",
+   "example": "The weather forecast warned of heavy rain.",
+   "form": "forecast",
+   "antonyms": [],
+   "synonyms": [
+    "prediction"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-09",
+   "word": "Unusual",
+   "meaning": "Not common; out of the ordinary.",
+   "example": "It was unusual for him to be late.",
+   "form": "unusual",
+   "antonyms": [],
+   "synonyms": [
+    "uncommon"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-10",
+   "word": "Serendipitous",
+   "meaning": "Happening by happy chance.",
+   "example": "Their meeting was serendipitous and changed both lives.",
+   "form": "serendipitous",
+   "antonyms": [],
+   "synonyms": [
+    "lucky"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-11",
+   "word": "Satisfy",
+   "meaning": "To meet a need or expectation.",
+   "example": "The answer did not satisfy the judge.",
+   "form": "satisfy",
+   "antonyms": [],
+   "synonyms": [
+    "meet"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-12",
+   "word": "Protracted",
+   "meaning": "Lasting longer than expected.",
+   "example": "The protracted talks dragged on for months.",
+   "form": "protracted",
+   "antonyms": [],
+   "synonyms": [
+    "drawn-out"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-13",
+   "word": "Prepared",
+   "meaning": "Made ready in advance.",
+   "example": "They were well prepared for the storm.",
+   "form": "prepared",
+   "antonyms": [],
+   "synonyms": [
+    "ready"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-14",
+   "word": "Prepare",
+   "meaning": "To make ready for something.",
+   "example": "She took weeks to prepare for the exam.",
+   "form": "prepare",
+   "antonyms": [],
+   "synonyms": [
+    "get ready"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-15",
+   "word": "Peculiar",
+   "meaning": "Strange or unusual.",
+   "example": "There was a peculiar smell in the room.",
+   "form": "peculiar",
+   "antonyms": [],
+   "synonyms": [
+    "odd"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-16",
+   "word": "Extrapolate",
+   "meaning": "To guess the future from present facts.",
+   "example": "We can extrapolate next year’s sales from this trend.",
+   "form": "extrapolate",
+   "antonyms": [],
+   "synonyms": [
+    "project"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-17",
+   "word": "Exorbitant",
+   "meaning": "Far too high or costly.",
+   "example": "The hotel charged an exorbitant price.",
+   "form": "exorbitant",
+   "antonyms": [],
+   "synonyms": [
+    "excessive"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-18",
+   "word": "Confound",
+   "meaning": "To surprise and confuse.",
+   "example": "The result confounded every expert.",
+   "form": "confounded",
+   "antonyms": [],
+   "synonyms": [
+    "baffle"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-19",
+   "word": "Anomaly",
+   "meaning": "Something that breaks the normal pattern.",
+   "example": "The reading was an anomaly no one could explain.",
+   "form": "anomaly",
+   "antonyms": [],
+   "synonyms": [
+    "oddity"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-20",
+   "word": "Anomalous",
+   "meaning": "Not fitting the usual pattern.",
+   "example": "The anomalous data was checked twice.",
+   "form": "anomalous",
+   "antonyms": [],
+   "synonyms": [
+    "abnormal"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-21",
+   "word": "Mentorship",
+   "meaning": "Guidance from an experienced person.",
+   "example": "Her mentorship shaped a whole group of young writers.",
+   "form": "mentorship",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-37-22",
+   "word": "Indispensable to",
+   "meaning": "Absolutely necessary for.",
+   "example": "Clean water is indispensable to health.",
+   "form": "indispensable to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-37-23",
+   "word": "Resolute",
+   "meaning": "Firmly determined.",
+   "example": "She was resolute and would not back down.",
+   "form": "resolute",
+   "antonyms": [],
+   "synonyms": [
+    "determined"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-37-24",
+   "word": "Anachronistic",
+   "meaning": "Out of its proper time.",
+   "example": "The film had an anachronistic clock in a Roman scene.",
+   "form": "anachronistic",
+   "antonyms": [],
+   "synonyms": [
+    "out of date"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-37-25",
+   "word": "Discontinuous",
+   "meaning": "Having gaps; not unbroken.",
+   "example": "The record was discontinuous, with years missing.",
+   "form": "discontinuous",
+   "antonyms": [],
+   "synonyms": [
+    "broken"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Seeing It Coming",
+  "subtitle": "The value and the hard limits of foresight, and why preparation beats prediction",
+  "paragraphs": [
+   "The ability to see what is coming is one of the most valuable a mind can have, and one of the most limited. We spend enormous effort trying to *anticipate* what will happen so that we can get ready, and we are right to, because the person who sees a thing coming has an advantage over the one it surprises. But foresight has hard limits, and knowing them is part of using it well. Some of the future is genuinely *predictable*. Where a pattern is steady, we can *extrapolate* from what has happened to what will, projecting the line forward, and a good *forecast* of this kind, of weather, of harvests, of a season’s trade, is among the most useful things knowledge produces. To *foretell* an event correctly is to give people time to act, and the *foresight* to see trouble while it is still distant is what separates the prepared from the overwhelmed.",
+   "The person who shows real *prescient* judgement, who reads the early signs of a change others miss, can seem almost magical. Usually they are not seeing the future so much as reading the present more carefully, noticing what is *predictive of* what is to come. Much of what passes for prophecy is simply close attention to causes already in motion.",
+   "But a great deal of the future is not predictable at all. Some events are *anomalous*, breaking every pattern we would extrapolate from; a true *anomaly* is precisely the thing no forecast saw coming. The world is full of the *unanticipated*, and even our best predictions are regularly *confounded* by events no one imagined. Not all surprises are bad: some are *serendipitous*, happy accidents no foresight could have arranged.",
+   "This is why foresight and preparation are not the same thing, and why the second matters more. Since we cannot reliably predict which surprise will come, the wise response is not to bet everything on a single forecast but to *prepare* for a range of outcomes, to be *prepared* for the unexpected rather than confident about the expected. The goal is not the impossible one of seeing the future clearly, but the achievable one of being ready when it arrives in a shape we did not foresee. The bestprepared people are not those who predicted correctly, but those who built enough slack to survive predicting wrong."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Good planning means you ___ problems before they arise.",
+   "options": [
+    "satisfy",
+    "anticipate",
+    "prepare",
+    "confound"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Her ___ warning, given months early, saved the firm.",
+   "options": [
+    "prescient",
+    "peculiar",
+    "predictable",
+    "unusual"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ talks dragged on for months with no end.",
+   "options": [
+    "serendipitous",
+    "protracted",
+    "resolute",
+    "anomalous"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The strange result ___ every expert in the room.",
+   "options": [
+    "confounded",
+    "prepared",
+    "anticipated",
+    "satisfied"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Their meeting was ___, a happy chance that changed both lives.",
+   "options": [
+    "resolute",
+    "serendipitous",
+    "predictable",
+    "protracted"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The hotel charged an ___ price for a small room.",
+   "options": [
+    "exorbitant",
+    "resolute",
+    "predictable",
+    "serendipitous"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The reading was an ___ that no one could explain.",
+   "options": [
+    "forecast",
+    "omen",
+    "anomaly",
+    "mentorship"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "We can ___ next year’s figures from this clear trend.",
+   "options": [
+    "prepare",
+    "satisfy",
+    "confound",
+    "extrapolate"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She stayed ___ and would not back down from her stand.",
+   "options": [
+    "predictable",
+    "peculiar",
+    "resolute",
+    "unusual"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Clean water is ___ good health.",
+   "options": [
+    "resolute for",
+    "material to",
+    "predictive of",
+    "indispensable to"
+   ],
+   "answer": 3
+  }
+ ]
+}

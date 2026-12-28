@@ -1,0 +1,448 @@
+{
+ "id": "cp-07",
+ "part": "college-panda",
+ "set": 7,
+ "title": "Warming World: The Empirical Dance of the Greenhouse Effect",
+ "words": [
+  {
+   "id": "cp-07-01",
+   "word": "Demur",
+   "meaning": "To raise doubts or to protest",
+   "example": "He demurred when his friends suggested going on a rollercoaster, citing his “strong preference for solid ground.",
+   "form": "demurred",
+   "antonyms": [
+    "Agree",
+    "Accept"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-02",
+   "word": "Novel",
+   "meaning": "New or unusual in an interesting way",
+   "example": "His novel idea to combine pizza and sushi was met with skepticism, but surprisingly, it worked",
+   "form": "novel",
+   "antonyms": [
+    "Common",
+    "Traditional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-03",
+   "word": "Abstract",
+   "meaning": "Existing in thought or as an idea but not having a physical or concrete existence; conceptual",
+   "example": "His abstract painting looked like a mix of colors thrown together, but he insisted it represented “the chaos of the universe",
+   "form": "abstract",
+   "antonyms": [
+    "Concrete",
+    "Tangible"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-04",
+   "word": "Vestigial",
+   "meaning": "Undeveloped, nonfunctional",
+   "example": "The vestigial tail of the ancient creature was still visible in the fossil, though it no longer served any purpose",
+   "form": "vestigial",
+   "antonyms": [
+    "Developed",
+    "Functional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-05",
+   "word": "Preoccupied with",
+   "meaning": "Obsessed with something",
+   "example": "He was so preoccupied with beating his high score that he didn’t notice the cat sitting on the keyboard",
+   "form": "preoccupied with",
+   "antonyms": [
+    "Indifferent",
+    "Unconcerned"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-06",
+   "word": "Optimistic",
+   "meaning": "Hopeful and confident about the future",
+   "example": "Despite the dark clouds, he remained optimistic that the picnic wouldn’t be rained out—he even packed sunglasses",
+   "form": "optimistic",
+   "antonyms": [
+    "Pessimistic",
+    "Hopeless"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-07",
+   "word": "Remembrance",
+   "meaning": "The act of remembering something; a memory",
+   "example": "The old photo album brought back vivid remembrances of summer vacations and ice cream on the beach",
+   "form": "remembrances",
+   "antonyms": [
+    "Forgetfulness",
+    "Amnesia"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-08",
+   "word": "Retain",
+   "meaning": "To keep, to hold on to",
+   "example": "He tried to retain his composure during the surprise quiz, but the panic was evident in his wide eyes",
+   "form": "retain",
+   "antonyms": [
+    "Lose",
+    "Release"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-09",
+   "word": "Susceptible",
+   "meaning": "Easily influenced or harmed by something; vulnerable",
+   "example": "He was susceptible to flattery, so his friends always told him he was the best to get him to pay for lunch",
+   "form": "susceptible",
+   "antonyms": [
+    "Resistant",
+    "Immune"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-10",
+   "word": "Strenuous",
+   "meaning": "Difficult, exhausting",
+   "example": "Climbing the mountain was so strenuous that by the end, he felt like his legs were made of jelly",
+   "form": "strenuous",
+   "antonyms": [
+    "Easy",
+    "Effortless"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-11",
+   "word": "Enchantment",
+   "meaning": "Magic, charm, fascination",
+   "example": "The forest was filled with such enchantment that it felt like stepping into a fairy tale, with birds singing in harmony",
+   "form": "enchantment",
+   "antonyms": [
+    "Repulsion",
+    "Dullness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-12",
+   "word": "Subservient",
+   "meaning": "Prepared to obey others, submissive, less important",
+   "example": "The butler’s subservient attitude was clear as he quietly followed every command without question",
+   "form": "subservient",
+   "antonyms": [
+    "Dominant",
+    "Independent"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-13",
+   "word": "Empirical",
+   "meaning": "Based on experience rather than theory or pure logic",
+   "example": "The scientist’s empirical data, gathered through years of experiments, spoke louder than any theory could",
+   "form": "empirical",
+   "antonyms": [
+    "Theoretical",
+    "Hypothetical"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-14",
+   "word": "Hostile",
+   "meaning": "Unfriendly, threatening",
+   "example": "The normally peaceful cat became hostile when someone tried to steal her favorite toy—she hissed like a lion",
+   "form": "hostile",
+   "antonyms": [
+    "Friendly",
+    "Welcoming"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-15",
+   "word": "Promulgate",
+   "meaning": "To make widely known, to publicize",
+   "example": "The new company policy was promulgated so thoroughly that even the janitor knew about the email etiquette rules",
+   "form": "promulgated",
+   "antonyms": [
+    "Suppress",
+    "Conceal"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-16",
+   "word": "Enact",
+   "meaning": "To make law, to put into practice (a belief, idea, or suggestion)",
+   "example": "The government enacted new laws to protect the endangered species, ensuring they wouldn’t disappear",
+   "form": "enacted",
+   "antonyms": [
+    "Repeal",
+    "Abolish"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-17",
+   "word": "Abject",
+   "meaning": "Miserable, hopeless, awful",
+   "example": "The conditions in the abandoned building were abject, with broken windows and crumbling walls",
+   "form": "abject",
+   "antonyms": [
+    "Thriving",
+    "Prosperous"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-18",
+   "word": "Expend",
+   "meaning": "To use up, to consume",
+   "example": "After expending all his energy running the marathon, he collapsed at the finish line and refused to move for an hour",
+   "form": "expending",
+   "antonyms": [
+    "Conserve",
+    "Save"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-19",
+   "word": "Yielding",
+   "meaning": "Giving in to or complying with the requests of others",
+   "example": "After hours of begging, she finally became yielding and allowed her little brother to play video games first.",
+   "form": "yielding",
+   "antonyms": [
+    "Stubborn",
+    "Resistant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-20",
+   "word": "Ignominious",
+   "meaning": "Embarrassing, shameful",
+   "example": "His ignominious fall during the talent show was caught on camera and played on repeat for days",
+   "form": "ignominious",
+   "antonyms": [
+    "Glorious",
+    "Honorable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-21",
+   "word": "Naive",
+   "meaning": "Showing a lack of experience, wisdom, or judgment",
+   "example": "His naive belief that he could fix his car with just duct tape and optimism didn’t last long",
+   "form": "naive",
+   "antonyms": [
+    "Worldly",
+    "Experienced"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-22",
+   "word": "Acquisition",
+   "meaning": "Something that is bought or obtained, an act of purchase",
+   "example": "His latest acquisition, a rare comic book, quickly became the prized possession of his collection",
+   "form": "acquisition",
+   "antonyms": [
+    "Loss",
+    "Forfeiture"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-23",
+   "word": "Affluent",
+   "meaning": "Wealthy",
+   "example": "The affluent neighborhood was full of large mansions, each with perfectly manicured lawns and luxury cars in the driveway",
+   "form": "affluent",
+   "antonyms": [
+    "Poor",
+    "Impoverished"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-24",
+   "word": "Consolidate",
+   "meaning": "1) Strengthen 2) Combine or unite",
+   "example": "The company decided to consolidate its departments, combining marketing and sales into one powerhouse team",
+   "form": "consolidate",
+   "antonyms": [
+    "Separate",
+    "Weaken"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-07-25",
+   "word": "Pious",
+   "meaning": "Very religious or spiritual",
+   "example": "The pious monk spent his days in quiet prayer, finding peace in his simple, devoted life.",
+   "form": "pious",
+   "antonyms": [
+    "Irreligious",
+    "Secular"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Warming World: The Empirical Dance of the Greenhouse Effect",
+  "subtitle": null,
+  "paragraphs": [
+   "In the complex world of climate science, the fundamental principles of the greenhouse effect and global warming are not just *abstract* concepts but are underpinned by *empirical* evidence that continues to *consolidate* as research progresses. Understanding this mechanism requires a blend of physics, chemistry, and atmospheric science, each contributing to a *novel* understanding of how human activities impact our planet's climate systems.",
+   "At the heart of this scientific inquiry is the study of greenhouse gases—how they *retain* heat and create a warming *enchantment* that is anything but magical. It is a *strenuous* and sometimes *hostile* debate, as the implications of this knowledge can be both politically and economically charged. Yet, scientists remain *optimistic* that through increased understanding, humanity can *enact* changes to mitigate these effects.",
+   "The term 'greenhouse effect' itself might seem *naive* to the untrained ear, suggesting something benign, even protective. However, this natural process, when amplified by human activities, leads to an *abject* increase in global temperatures, resulting in environmental changes that are far from benign. The *susceptible* nature of our environment means that even slight increases in temperature can have drastic effects on weather patterns, ecosystems, and sea levels.",
+   "Environmentalists and policy-makers *promulgate* the need for a reduction in carbon emissions, urging industries and individuals alike to reconsider their energy consumption. The resistance from *affluent* sectors that are *preoccupied with* profit margins rather than environmental sustainability has been a significant barrier. Yet, the *yielding* attitudes are beginning to change as the effects of climate change become more apparent and irrefutably linked to human actions.",
+   "*Rememberance* of past climates, studied through ice cores and sediment, shows us that the current rate of change is unprecedented. This historical perspective is crucial, not for *pious* reflection but for understanding the scope and scale of human impact. Each data point and climate model serves to *demur* against the often *ignominious* dismissal of science in political discourse.",
+   "In efforts to combat climate change, technological and regulatory solutions must be both creative and effective. The *acquisition* of renewable energy sources and technologies is a vital step forward. Transitioning to these alternatives requires a *vestigial* shift in how societies value and interact with their natural environments, moving away from *subservient* attitudes toward nature to ones of stewardship and respect.",
+   "As the world becomes more aware of the critical condition of its climate, the collective mindset shifts from indifference to action. The task is monumental, requiring a *consolidate* effort across all sectors of society. By *expend* resources wisely and fostering an inclusive dialogue about sustainable practices, humanity can hope to address the challenges posed by a warming world, turning *optimistic* theories into actionable strategies."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "She did not ___ when asked to present her findings to the board, confidently explaining her ideas despite the opposition she faced. Her ability to stand her ground impressed everyone in the room.",
+   "options": [
+    "consolidate",
+    "demur",
+    "enact",
+    "abject"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The new product design was considered ___ for its unique and creative features. It stood out from the competition because of its unusual approach.",
+   "options": [
+    "novel",
+    "subservient",
+    "abstract",
+    "affluent"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "His theories were largely ___, lacking any tangible evidence to support them. The ideas were more conceptual than grounded in real-world applications.",
+   "options": [
+    "pious",
+    "hostile",
+    "abstract",
+    "empirical"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Scientists discovered that the wings of certain birds were ___, no longer used for flying due to evolutionary changes. These underdeveloped features provided clues about the species’ past.",
+   "options": [
+    "affluent",
+    "empirical",
+    "ignominious",
+    "vestigial"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She was so ___ her research that she often forgot to eat or sleep. Her obsession with the project consumed all her time and energy.",
+   "options": [
+    "subservient to",
+    "preoccupied with",
+    "optimistic about",
+    "hostile toward"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Despite the challenges they faced, the team remained ___, believing they could overcome any obstacles in their way. Their hopefulness motivated them to keep pushing forward.",
+   "options": [
+    "pious",
+    "susceptible",
+    "optimistic",
+    "abject"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The old photo brought back a flood of ___ from her childhood, reminding her of family gatherings and summer vacations. She cherished these memories deeply.",
+   "options": [
+    "remembrance",
+    "acquisition",
+    "enchantment",
+    "abject"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The school sought to ___ as much of the original architecture as possible during the renovations. They wanted to keep the building’s historical charm intact.",
+   "options": [
+    "promulgate",
+    "retain",
+    "expend",
+    "demur"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Young children are often more ___ to illness because their immune systems are still developing. This vulnerability means they need extra care and protection.",
+   "options": [
+    "hostile",
+    "empirical",
+    "affluent",
+    "susceptible"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The long hike through the mountains proved to be ___, leaving the group exhausted by the end of the day. The physically demanding trek tested their endurance.",
+   "options": [
+    "yielding",
+    "strenuous",
+    "ignominious",
+    "subservient"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "id": "cp-12",
+ "part": "college-panda",
+ "set": 12,
+ "title": "The Nuclear Dilemma: Managing Waste for a Sustainable Future",
+ "words": [
+  {
+   "id": "cp-12-01",
+   "word": "Proclaim",
+   "meaning": "To announce officially or publicly",
+   "example": "The mayor proclaimed that every Friday would be Free Ice Cream Day, and the entire town cheered",
+   "form": "proclaimed",
+   "antonyms": [
+    "Conceal",
+    "Suppress"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-02",
+   "word": "Obeisance",
+   "meaning": "Deep respect",
+   "example": "The knight showed obeisance to the queen by kneeling before her and swearing loyalty",
+   "form": "obeisance",
+   "antonyms": [
+    "Disrespect",
+    "Scorn"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-03",
+   "word": "Modest",
+   "meaning": "1) Humble, not showy 2) Not large in size or amount",
+   "example": "Despite his success, he remained modest, never boasting about his achievements.",
+   "form": "modest",
+   "antonyms": [
+    "Arrogant",
+    "Showy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-04",
+   "word": "Adorn",
+   "meaning": "To decorate",
+   "example": "They adorned the Christmas tree with lights, ornaments, and a star on top",
+   "form": "adorned",
+   "antonyms": [
+    "Disfigure",
+    "Deface"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-05",
+   "word": "Solitude",
+   "meaning": "The state or situation of being alone",
+   "example": "She found peace in the solitude of the forest, far away from the noise of the city.",
+   "form": "solitude",
+   "antonyms": [
+    "Company",
+    "Togetherness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-06",
+   "word": "Deplete",
+   "meaning": "To use up the supply or resources of",
+   "example": "The long hike quickly depleted their water supply, leaving them thirsty and tired.",
+   "form": "depleted",
+   "antonyms": [
+    "Replenish",
+    "Restore"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-07",
+   "word": "Solemn",
+   "meaning": "Having or showing serious purpose and determination; formal",
+   "example": "The graduation ceremony was solemn, with speeches about the future and a few tears.",
+   "form": "solemn",
+   "antonyms": [
+    "Joyful",
+    "Lighthearted"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-08",
+   "word": "Proponent",
+   "meaning": "A person who supports an idea, plan, or cause",
+   "example": "He was a strong proponent of renewable energy, always promoting solar and wind power",
+   "form": "proponent",
+   "antonyms": [
+    "Opponent",
+    "Critic"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-09",
+   "word": "Keen",
+   "meaning": "Sharp; highly developed (usually the senses)",
+   "example": "Her keen sense of smell allowed her to detect the faintest hint of cookies baking.",
+   "form": "keen",
+   "antonyms": [
+    "Dull",
+    "Blunt"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-10",
+   "word": "Engulf",
+   "meaning": "To surround and cover completely",
+   "example": "The waves engulfed the small boat, leaving it barely visible beneath the water.",
+   "form": "engulfed",
+   "antonyms": [
+    "Release",
+    "Free"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-11",
+   "word": "Diverge",
+   "meaning": "To go in different directions from the same point, to become different",
+   "example": "The paths diverged in the woods, and they had to choose which one to follow.",
+   "form": "diverged",
+   "antonyms": [
+    "Converge",
+    "Unite"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-12",
+   "word": "Squalid",
+   "meaning": "Extremely dirty, poor, and unpleasant",
+   "example": "The abandoned house was squalid, with broken windows and garbage everywhere.",
+   "form": "squalid",
+   "antonyms": [
+    "Clean",
+    "Pristine"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-13",
+   "word": "Hypothetical",
+   "meaning": "Imagined or suggested but not necessarily real or true",
+   "example": "The professor posed a hypothetical question about time travel, sparking a lively debate.",
+   "form": "hypothetical",
+   "antonyms": [
+    "Actual",
+    "Real"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-14",
+   "word": "Pressing",
+   "meaning": "Urgent or needing to be dealt with immediately",
+   "example": "The pressing deadline forced him to work late into the night",
+   "form": "pressing",
+   "antonyms": [
+    "Minor",
+    "Unimportant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-15",
+   "word": "Solicitation",
+   "meaning": "A request for money, information, or help",
+   "example": "The charity sent out a solicitation for donations to help families in need",
+   "form": "solicitation",
+   "antonyms": [
+    "Refusal",
+    "Denial"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-16",
+   "word": "Meddle",
+   "meaning": "Interfere in something that is not one’s concern",
+   "example": "His little brother loved to meddle in his business, always snooping around and asking too many questions",
+   "form": "meddle",
+   "antonyms": [
+    "Ignore",
+    "Overlook"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-17",
+   "word": "Coarse",
+   "meaning": "1) Rough, not smooth 2) Rude or offensive in manner or speech",
+   "example": "The sandpaper was coarse to the touch, perfect for smoothing out the rough wood.",
+   "form": "coarse",
+   "antonyms": [
+    "Smooth",
+    "Refined"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-18",
+   "word": "Reproach",
+   "meaning": "To criticize or express disapproval with someone",
+   "example": "His mother reproached him for not finishing his homework before going out with friends.",
+   "form": "reproached",
+   "antonyms": [
+    "Praise",
+    "Approve"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-19",
+   "word": "Immerse",
+   "meaning": "1) To put something completely under a liquid 2) To involve someone completely in an activity",
+   "example": "She immersed herself in the book, losing track of time as she read for hours.",
+   "form": "immersed",
+   "antonyms": [
+    "Remove",
+    "Withdraw"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-20",
+   "word": "Clout",
+   "meaning": "Power and influence (especially in politics or business)",
+   "example": "The CEO’s clout in the industry meant that everyone listened when he spoke.",
+   "form": "clout",
+   "antonyms": [
+    "Weakness",
+    "Powerlessness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-21",
+   "word": "Exacerbate",
+   "meaning": "To make something that is already bad worse",
+   "example": "His decision to skip studying only exacerbated his stress when the exam arrived.",
+   "form": "exacerbated",
+   "antonyms": [
+    "Alleviate",
+    "Improve"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-22",
+   "word": "Dubious",
+   "meaning": "Doubtful",
+   "example": "He was dubious about the claim that eating chocolate could help you lose weight.",
+   "form": "dubious",
+   "antonyms": [
+    "Certain",
+    "Sure"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-23",
+   "word": "Plausible",
+   "meaning": "Possibly true, able to be believed, reasonable",
+   "example": "His explanation for why he was late was plausible, though still a bit suspicious.",
+   "form": "plausible",
+   "antonyms": [
+    "Implausible",
+    "Unlikely"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-24",
+   "word": "Notion",
+   "meaning": "A belief or idea",
+   "example": "The notion that he could finish the entire pizza by himself seemed ambitious but possible.",
+   "form": "notion",
+   "antonyms": [
+    "Reality",
+    "Fact"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-12-25",
+   "word": "Impartial",
+   "meaning": "Able to judge something fairly",
+   "example": "The judge was impartial, weighing both sides of the argument equally before making a decision",
+   "form": "impartial",
+   "antonyms": [
+    "Biased",
+    "Prejudiced"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Nuclear Dilemma: Managing Waste for a Sustainable Future",
+  "subtitle": null,
+  "paragraphs": [
+   "The management of nuclear waste presents a *solemn* challenge that has *engulfed* the scientific and environmental communities for decades. This issue, characterized by its complexity and long-term implications, continues to *proclaim* the urgent need for sustainable and safe solutions.",
+   "Historically, the development of nuclear energy was seen as a *modest* answer to the burgeoning demand for electricity. However, as nuclear reactors began to *adorn* the landscapes, the byproducts of this energy source—the highly radioactive waste—started to *deplete* the initial enthusiasm. The environmental impacts of nuclear waste are severe, with the potential to *exacerbate* existing ecological damage and pose a significant risk to public health.",
+   "Nuclear waste management strategies have traditionally *diverged* between those who advocate for deep geological storage and those who support reprocessing and recycling of spent fuel. Each approach carries its own set of risks and benefits, a *notion* that remains *dubious* among experts and laypeople alike. The *proponent* of geological storage argue that isolating the waste deep within the Earth can prevent contamination of water sources and ecosystems, a *plausible* strategy but one that does not completely eliminate the risks of leakage or long-term containment failure.",
+   "The challenges are not just technical but also political, involving a great deal of *solicitation* from various stakeholders. Communities located near proposed storage sites often express their *reproach* through strong opposition, fueled by concerns over safety and environmental justice. Their resistance is not without cause, as the history of nuclear waste management is *squalid* with instances of poor oversight and accidents that have led to environmental degradation.",
+   "Amid these debates, the need for *impartial* and scientifically sound decision-making has never been more *pressing*. The nuclear industry must not *meddle* in short-term fixes but rather invest in long-term solutions that consider both technological feasibility and ethical implications. The *clout* of nuclear energy providers can either be a force for good, driving innovation in waste management, or a source of *coarse* manipulation, prioritizing profit over safety.",
+   "As researchers and policymakers continue to *immerse* themselves in the study and development of safer waste management practices, it becomes clear that a *keen* understanding of both the scientific and social dimensions of this issue is essential. The *hypothetical* scenarios often discussed in academic circles need to be translated into actionable strategies that conform to the highest standards of environmental protection.",
+   "In conclusion, the management of nuclear waste is a *solemn* task that requires a balanced approach, informed by science and responsive to public concerns. As we move forward, the global community must remain vigilant, ensuring that the decisions made today do not *adorn* our future with irreversible damage. The *notion* of nuclear energy as a clean alternative hinges significantly on our ability to manage its byproducts effectively, a challenge that will continue to test the ingenuity and integrity of our society.",
+   "While the bustling conferences and heated debates on nuclear waste policy continue, there exists a *solitude* within the laboratories and offices where scientists laboriously examine data and model outcomes. In these quiet corners, a form of *obeisance* is paid to the rigorous demands of scientific inquiry, reflecting a deep respect for the methodical processes that underpin all credible research in this field. Here, away from the clamor, the true magnitude of the nuclear waste challenge is both confronted and contemplated."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The mayor stood in front of the crowd to ___ the opening of the new community center. The official announcement marked a major milestone for the town.",
+   "options": [
+    "deplete",
+    "adorn",
+    "proclaim",
+    "diverge"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The knight bowed in ___ before the queen, showing deep respect for her authority. His gesture of submission demonstrated his loyalty.",
+   "options": [
+    "reproach",
+    "clout",
+    "obeisance",
+    "immersion"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Despite his many accomplishments, the scientist remained ___, never boasting about his achievements. His humble attitude made him well-liked by his peers.",
+   "options": [
+    "dubious",
+    "modest",
+    "coarse",
+    "pressing"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She decided to ___ the room with flowers and candles, creating a warm and inviting atmosphere. The decorations added a festive touch to the celebration.",
+   "options": [
+    "adorn",
+    "reproach",
+    "meddle",
+    "immerse"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The sailor found peace in ___, enjoying the quiet solitude of the open sea. Being alone in nature allowed him to reflect on life.",
+   "options": [
+    "clout",
+    "solitude",
+    "solicitation",
+    "notion"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The excessive use of the air conditioner began to ___ the building’s electricity, leaving only a limited amount of power for the rest of the day. The dwindling resources became a problem for the office staff.",
+   "options": [
+    "diverge",
+    "engulf",
+    "deplete",
+    "immerse"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His ___ expression showed how seriously he took the ceremony. His formal demeanor conveyed the importance of the event.",
+   "options": [
+    "solemn",
+    "coarse",
+    "dubious",
+    "plausible"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She was a strong ___ of renewable energy, often speaking out in favor of solar and wind power. Her support for the cause was well-known in the community.",
+   "options": [
+    "proponent",
+    "solicitation",
+    "reproach",
+    "immersion"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The smell of smoke quickly began to ___ the room, covering everything and making it hard to breathe. Within minutes, the entire space was engulfed by thick fumes.",
+   "options": [
+    "diverge",
+    "engulf",
+    "proclaim",
+    "deplete"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "His actions began to ___ the already tense situation, making it even harder for the team to reach a solution. The added stress worsened the conflict.",
+   "options": [
+    "exacerbate",
+    "diverge",
+    "reproach",
+    "immerse"
+   ],
+   "answer": 0
+  }
+ ]
+}

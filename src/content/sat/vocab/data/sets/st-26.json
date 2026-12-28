@@ -1,0 +1,420 @@
+{
+ "id": "st-26",
+ "part": "sat-words",
+ "set": 26,
+ "title": "Reining Things In",
+ "words": [
+  {
+   "id": "st-26-01",
+   "word": "Inhibited",
+   "meaning": "Held back from acting freely.",
+   "example": "He felt inhibited and could not speak up.",
+   "form": "inhibited",
+   "antonyms": [],
+   "synonyms": [
+    "restrained"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-02",
+   "word": "Constraint",
+   "meaning": "A limit or restriction.",
+   "example": "Time was the main constraint on the project.",
+   "form": "constraint",
+   "antonyms": [],
+   "synonyms": [
+    "limit"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-03",
+   "word": "Constrain",
+   "meaning": "To hold within tight limits.",
+   "example": "A small budget constrained their plans.",
+   "form": "constrained",
+   "antonyms": [],
+   "synonyms": [
+    "restrict"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-04",
+   "word": "Circumscribed",
+   "meaning": "Kept within set limits or boundaries.",
+   "example": "His power was tightly circumscribed by law.",
+   "form": "circumscribed",
+   "antonyms": [],
+   "synonyms": [
+    "limited"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-05",
+   "word": "Restraint",
+   "meaning": "A limit; or self-control.",
+   "example": "He showed great restraint and stayed calm.",
+   "form": "restraint",
+   "antonyms": [],
+   "synonyms": [
+    "self-control"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-06",
+   "word": "Restrain",
+   "meaning": "To hold back or keep under control.",
+   "example": "She had to restrain her anger.",
+   "form": "restrain",
+   "antonyms": [],
+   "synonyms": [
+    "hold back"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-07",
+   "word": "Demarcation",
+   "meaning": "The act of fixing a clear boundary.",
+   "example": "The fence marked a clear demarcation between the farms.",
+   "form": "demarcation",
+   "antonyms": [],
+   "synonyms": [
+    "boundary"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-08",
+   "word": "Demarcate",
+   "meaning": "To set the limits or boundaries of something.",
+   "example": "A line was drawn to demarcate the two zones.",
+   "form": "demarcate",
+   "antonyms": [],
+   "synonyms": [
+    "mark off"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-09",
+   "word": "Contain",
+   "meaning": "To hold within limits; to keep under control.",
+   "example": "Banks were built to contain the river.",
+   "form": "contain",
+   "antonyms": [],
+   "synonyms": [
+    "hold"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-10",
+   "word": "Suppress",
+   "meaning": "To put a forceful stop to something.",
+   "example": "The state tried to suppress the protest.",
+   "form": "suppress",
+   "antonyms": [],
+   "synonyms": [
+    "crush"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-11",
+   "word": "Localized",
+   "meaning": "Limited to a particular area.",
+   "example": "The damage was localized to one floor.",
+   "form": "localized",
+   "antonyms": [],
+   "synonyms": [
+    "confined"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-12",
+   "word": "Informal",
+   "meaning": "Relaxed and unofficial.",
+   "example": "They reached an informal deal over lunch.",
+   "form": "informal",
+   "antonyms": [],
+   "synonyms": [
+    "casual"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-13",
+   "word": "Forbearance",
+   "meaning": "Patient self-control; holding back.",
+   "example": "She answered with calm forbearance.",
+   "form": "forbearance",
+   "antonyms": [],
+   "synonyms": [
+    "patience"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-14",
+   "word": "Escape",
+   "meaning": "To break free or get away.",
+   "example": "The bird found a gap and made its escape.",
+   "form": "escape",
+   "antonyms": [],
+   "synonyms": [
+    "flee"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-15",
+   "word": "Encapsulate",
+   "meaning": "To capture the key features of something briefly.",
+   "example": "One line encapsulated the whole argument.",
+   "form": "encapsulated",
+   "antonyms": [],
+   "synonyms": [
+    "sum up"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-16",
+   "word": "Empty",
+   "meaning": "Holding nothing; without meaning.",
+   "example": "His promise turned out to be empty.",
+   "form": "empty",
+   "antonyms": [],
+   "synonyms": [
+    "hollow"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-17",
+   "word": "Curtail",
+   "meaning": "To cut down or limit something.",
+   "example": "The drought forced them to curtail water use.",
+   "form": "curtail",
+   "antonyms": [],
+   "synonyms": [
+    "cut back"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-18",
+   "word": "Constrict",
+   "meaning": "To make narrower, often by pressure.",
+   "example": "Tight rules constrict free thought.",
+   "form": "constrict",
+   "antonyms": [],
+   "synonyms": [
+    "squeeze"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-19",
+   "word": "Capacious",
+   "meaning": "Having a lot of space inside.",
+   "example": "The capacious hall held a thousand people.",
+   "form": "capacious",
+   "antonyms": [],
+   "synonyms": [
+    "spacious",
+    "large"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-26-20",
+   "word": "Brightest",
+   "meaning": "Having the most light; or most clever.",
+   "example": "She was the brightest student in the class.",
+   "form": "brightest",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-26-21",
+   "word": "Characterizes",
+   "meaning": "Describes the typical features of something.",
+   "example": "Bold colour characterizes his early work.",
+   "form": "characterizes",
+   "antonyms": [],
+   "synonyms": [
+    "defines"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-22",
+   "word": "Complexity",
+   "meaning": "The state of having many linked parts.",
+   "example": "The complexity of the system made it hard to fix.",
+   "form": "complexity",
+   "antonyms": [],
+   "synonyms": [
+    "intricacy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-23",
+   "word": "Decide",
+   "meaning": "To make a choice between options.",
+   "example": "They had to decide between two good plans.",
+   "form": "decide",
+   "antonyms": [],
+   "synonyms": [
+    "choose"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-24",
+   "word": "Detected",
+   "meaning": "Found or noticed something hidden.",
+   "example": "The alarm detected the smoke at once.",
+   "form": "detected",
+   "antonyms": [],
+   "synonyms": [
+    "spotted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-26-25",
+   "word": "Employed",
+   "meaning": "Used for a purpose; or hired for work.",
+   "example": "A clever trick was employed to solve it.",
+   "form": "employed",
+   "antonyms": [],
+   "synonyms": [
+    "used"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Reining Things In",
+  "subtitle": "Why limits, set well, are what give a thing its shape",
+  "paragraphs": [
+   "Freedom without limit is not actually freedom; it is chaos. Every workable system, from a body to a state to a sentence, depends on things being held within bounds, and much of order is really the art of the right constraint. To understand how things are kept in check is to understand a great deal about how they work at all.",
+   "The basic act is to *constrain*, to hold something within limits, and the limit itself is a *constraint*. Constraints have a bad name, as though they were always the enemy of what they restrict, but this is usually wrong. A river without banks is a swamp; the *restraint* of the banks is what makes it a river. Most of what we value, in art as in law, exists because something has been *circumscribed*, drawn within a boundary that gives it shape.",
+   "To set such a boundary is to *demarcate*, to fix where one thing ends and another begins. Much conflict comes from a missing or disputed *demarcation*, an unclear line between what is allowed and what is not, between my responsibility and yours. Clear limits, far from being oppressive, are often what allow people to act freely within them, knowing where the edges lie.",
+   "Constraint also works inwardly, as self-control. To *restrain* oneself, to *suppress* an impulse that would do harm, to show the *forbearance* that holds back a deserved retort, is a kind of strength, and a person wholly without it is at the mercy of every passing urge. There is a cost, of course: a life too tightly held, too *inhibited*, loses something vital, and the art is to *contain* what needs containing without crushing what should run free.",
+   "The same balance appears everywhere. A power that is not *curtailed* expands until it does harm; a desire never *constricted* consumes its owner; a system with no limits tears itself apart. But limits set too tightly are their own failure, strangling the thing they were meant to protect. Wisdom in constraint is not the love of limits for their own sake but the judgement of exactly how much rein a given thing needs, enough to hold it, not so much as to choke it."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Time was the main ___ on what the team could finish.",
+   "options": [
+    "constraint",
+    "restraint",
+    "escape",
+    "complexity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "His power was tightly ___ by the new law.",
+   "options": [
+    "employed",
+    "detected",
+    "characterized",
+    "circumscribed"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She had to ___ her anger and stay calm.",
+   "options": [
+    "encapsulate",
+    "restrain",
+    "escape",
+    "demarcate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The state tried to ___ the protest by force.",
+   "options": [
+    "suppress",
+    "detect",
+    "contain",
+    "decide"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The damage was ___ to a single floor of the building.",
+   "options": [
+    "informal",
+    "localized",
+    "empty",
+    "capacious"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The drought forced the town to ___ its water use.",
+   "options": [
+    "demarcate",
+    "detect",
+    "curtail",
+    "encapsulate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "One short line ___ the whole argument perfectly.",
+   "options": [
+    "detected",
+    "encapsulated",
+    "constrained",
+    "employed"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ___ hall easily held a thousand people.",
+   "options": [
+    "capacious",
+    "localized",
+    "empty",
+    "informal"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ of the system made it very hard to fix.",
+   "options": [
+    "restraint",
+    "escape",
+    "complexity",
+    "demarcation"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The alarm ___ the smoke the moment it appeared.",
+   "options": [
+    "escaped",
+    "decided",
+    "employed",
+    "detected"
+   ],
+   "answer": 3
+  }
+ ]
+}

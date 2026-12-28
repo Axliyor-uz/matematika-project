@@ -1,0 +1,401 @@
+{
+ "id": "st-31",
+ "part": "sat-words",
+ "set": 31,
+ "title": "Whose River Is It?",
+ "words": [
+  {
+   "id": "st-31-01",
+   "word": "Consensus",
+   "meaning": "General agreement among a group.",
+   "example": "They reached a consensus after a long talk.",
+   "form": "consensus",
+   "antonyms": [],
+   "synonyms": [
+    "agreement"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-31-02",
+   "word": "Jointly",
+   "meaning": "Together, in cooperation.",
+   "example": "The two firms jointly ran the project.",
+   "form": "jointly",
+   "antonyms": [],
+   "synonyms": [
+    "together"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-03",
+   "word": "Coordinated",
+   "meaning": "Organised so parts work well together.",
+   "example": "The teams ran a well-coordinated rescue.",
+   "form": "coordinated",
+   "antonyms": [],
+   "synonyms": [
+    "organised"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-04",
+   "word": "Collaboration with",
+   "meaning": "The act of working together with.",
+   "example": "The book was written in collaboration with experts.",
+   "form": "collaboration with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-05",
+   "word": "Uncontroversial",
+   "meaning": "Not likely to cause disagreement.",
+   "example": "The choice was safe and uncontroversial.",
+   "form": "uncontroversial",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-06",
+   "word": "Stipulation about",
+   "meaning": "A condition set as part of an agreement.",
+   "example": "There was a stipulation about who would pay.",
+   "form": "stipulation about",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-07",
+   "word": "Stipulate",
+   "meaning": "To state a firm condition.",
+   "example": "The contract stipulates a clear deadline.",
+   "form": "stipulates",
+   "antonyms": [],
+   "synonyms": [
+    "specify"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-31-08",
+   "word": "Reject",
+   "meaning": "To refuse to accept.",
+   "example": "The board may reject the offer.",
+   "form": "reject",
+   "antonyms": [],
+   "synonyms": [
+    "refuse"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-09",
+   "word": "Negotiations",
+   "meaning": "Talks aimed at reaching a deal.",
+   "example": "The negotiations lasted three days.",
+   "form": "negotiations",
+   "antonyms": [],
+   "synonyms": [
+    "talks"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-10",
+   "word": "Juxtapose",
+   "meaning": "To place side by side to compare.",
+   "example": "The film juxtaposes wealth and poverty.",
+   "form": "juxtaposes",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-31-11",
+   "word": "Interconnected",
+   "meaning": "Linked so each part depends on the others.",
+   "example": "The world’s markets are deeply interconnected.",
+   "form": "interconnected",
+   "antonyms": [],
+   "synonyms": [
+    "linked"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-12",
+   "word": "Incompatibility",
+   "meaning": "The state of being unable to work together.",
+   "example": "An incompatibility in their goals ended the deal.",
+   "form": "incompatibility",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-31-13",
+   "word": "Gather",
+   "meaning": "To collect or bring together.",
+   "example": "They gathered the papers into one pile.",
+   "form": "gathered",
+   "antonyms": [],
+   "synonyms": [
+    "collect"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-14",
+   "word": "Divisive",
+   "meaning": "Causing strong disagreement.",
+   "example": "The plan proved divisive and split the group.",
+   "form": "divisive",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-15",
+   "word": "Diverge",
+   "meaning": "To separate and go different ways.",
+   "example": "Their views began to diverge sharply.",
+   "form": "diverge",
+   "antonyms": [],
+   "synonyms": [
+    "split"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-31-16",
+   "word": "Convergence",
+   "meaning": "The act of coming together at a point.",
+   "example": "There was a slow convergence of the two ideas.",
+   "form": "convergence",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-31-17",
+   "word": "Convened",
+   "meaning": "Called together for a meeting.",
+   "example": "The council convened to discuss the crisis.",
+   "form": "convened",
+   "antonyms": [],
+   "synonyms": [
+    "gathered"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-18",
+   "word": "Convene",
+   "meaning": "To come together for a formal meeting.",
+   "example": "The leaders will convene next week.",
+   "form": "convene",
+   "antonyms": [],
+   "synonyms": [
+    "assemble"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-19",
+   "word": "Controversy over",
+   "meaning": "Long public disagreement about.",
+   "example": "There was controversy over the new tax.",
+   "form": "controversy over",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-20",
+   "word": "Controversial",
+   "meaning": "Causing strong disagreement.",
+   "example": "The decision was highly controversial.",
+   "form": "controversial",
+   "antonyms": [],
+   "synonyms": [
+    "disputed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-21",
+   "word": "Congruence",
+   "meaning": "Agreement or fit between things.",
+   "example": "There was a clear congruence between word and deed.",
+   "form": "congruence",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-31-22",
+   "word": "Concur with",
+   "meaning": "To agree with.",
+   "example": "I concur with your view on this.",
+   "form": "concur with",
+   "antonyms": [],
+   "synonyms": [
+    "agree"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-23",
+   "word": "Composing",
+   "meaning": "The act of putting parts together to make a whole.",
+   "example": "Composing a fair plan took many drafts.",
+   "form": "Composing",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-31-24",
+   "word": "Components",
+   "meaning": "Parts that make up a whole.",
+   "example": "The engine has hundreds of components.",
+   "form": "components",
+   "antonyms": [],
+   "synonyms": [
+    "parts"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-31-25",
+   "word": "Cohesion",
+   "meaning": "The state of holding together as one.",
+   "example": "Trust gives a team its cohesion.",
+   "form": "cohesion",
+   "antonyms": [],
+   "synonyms": [
+    "unity"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Whose River Is It?",
+  "subtitle": "The shared water of Central Asia, and the problem of dividing it",
+  "paragraphs": [
+   "A river belongs to no one, and that is exactly the problem. The two great rivers of Central Asia begin as snow high in the mountains and travel hundreds of miles across several countries before they reach the lowlands. Every country they pass through needs them, and the question of how to share them has been one of the most *divisive* in the region.",
+   "The difficulty is built into the geography. The water collects in the high mountains of the upstream countries, where there is little farming, and is needed most in the hot lowlands downstream, where the great farms are. Upstream and downstream also want it at different times: one to make electricity in winter, the other to water crops in summer. Those two needs come close to an *incompatibility*. The same river cannot easily serve both, and so the interests of neighbouring countries *diverge* sharply.",
+   "For most of the last century the problem stayed hidden, because the whole system was *coordinated* from a single centre. Under one state, the upstream regions released water in summer for the farms below and received fuel in winter in return, an arrangement that needed no *negotiations* between equals because it was simply *stipulated* from above. When the countries became independent, that central plan was gone. What had been one country’s internal schedule became a matter to settle by *collaboration with* sovereign neighbours, each free to *reject* terms it disliked.",
+   "This is far harder, and at times the *controversy over* the rivers has been sharp. A dam built upstream is rarely *uncontroversial*: what looks like fair use to one country can look *controversial*, even hostile, to another. Yet the alternative to agreement is worse for all, because the countries are *interconnected* by the rivers whether they like it or not. The Aral Sea, fed by these same waters, is the warning of what follows when no one shares: a resource used up because each took only what suited itself.",
+   "The encouraging part is that the region has increasingly chosen *convergence* over conflict. States *convene* to discuss the rivers, seek *consensus* on how much each may draw, and look for the points where their interests show some *congruence* rather than only their differences. When the relevant ministers *concur with* a shared plan and act *jointly*, the arrangement holds. The reason is simple arithmetic. The water is shared whether they agree or not, and a shared resource has only one workable answer: a shared one, held together by the slow *cohesion* of countries that have understood they cannot solve it alone."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "After hours of talk, the group reached a ___ everyone accepted.",
+   "options": [
+    "entanglement",
+    "controversy",
+    "consensus",
+    "incompatibility"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The two countries ran the dam ___, sharing both work and cost.",
+   "options": [
+    "divisive",
+    "jointly",
+    "controversial",
+    "uncontroversial"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The contract clearly ___ a deadline that both sides must meet.",
+   "options": [
+    "gathers",
+    "rejects",
+    "diverges",
+    "stipulates"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Their views began to ___, pulling the two sides apart.",
+   "options": [
+    "stipulate",
+    "diverge",
+    "gather",
+    "convene"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The plan proved ___, splitting the town into two camps.",
+   "options": [
+    "divisive",
+    "uncontroversial",
+    "interconnected",
+    "coordinated"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The world’s markets are deeply ___, so one shock spreads.",
+   "options": [
+    "controversial",
+    "interconnected",
+    "uncontroversial",
+    "divisive"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The leaders will ___ next week to settle the matter.",
+   "options": [
+    "convene",
+    "stipulate",
+    "diverge",
+    "reject"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "There was a clear ___ between what he said and what he did.",
+   "options": [
+    "entanglement",
+    "controversy",
+    "congruence",
+    "incompatibility"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The decision was highly ___ and argued about for months.",
+   "options": [
+    "coordinated",
+    "uncontroversial",
+    "interconnected",
+    "controversial"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Trust is what gives a team its ___ under pressure.",
+   "options": [
+    "cohesion",
+    "controversy",
+    "incompatibility",
+    "negotiation"
+   ],
+   "answer": 0
+  }
+ ]
+}

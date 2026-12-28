@@ -1,0 +1,410 @@
+{
+ "id": "st-22",
+ "part": "sat-words",
+ "set": 22,
+ "title": "The Money That Comes Home",
+ "words": [
+  {
+   "id": "st-22-01",
+   "word": "Interdependent",
+   "meaning": "Each part relying on the others.",
+   "example": "Modern supply chains are deeply interdependent.",
+   "form": "interdependent",
+   "antonyms": [],
+   "synonyms": [
+    "linked"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-02",
+   "word": "Individualistic",
+   "meaning": "Stressing personal independence over the group.",
+   "example": "Individualistic cultures celebrate the lone inventor.",
+   "form": "Individualistic",
+   "antonyms": [],
+   "synonyms": [
+    "independent"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-03",
+   "word": "Reciprocal",
+   "meaning": "Given equally by both sides; mutual.",
+   "example": "The deal was reciprocal: each side gave what the other lacked.",
+   "form": "reciprocal",
+   "antonyms": [],
+   "synonyms": [
+    "mutual"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-22-04",
+   "word": "Dependent on",
+   "meaning": "Relying on something else for support.",
+   "example": "An economy too dependent on one export is fragile.",
+   "form": "dependent on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-22-05",
+   "word": "Dependent",
+   "meaning": "Relying on someone or something else.",
+   "example": "A single-crop farm is dangerously dependent.",
+   "form": "dependent",
+   "antonyms": [],
+   "synonyms": [
+    "reliant"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-06",
+   "word": "Decoupled from",
+   "meaning": "Separated from something it was tied to.",
+   "example": "The country’s emissions are now decoupled from its growth.",
+   "form": "decoupled from",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-22-07",
+   "word": "Contingent on",
+   "meaning": "Depending on a condition being met first.",
+   "example": "The merger was contingent on an approval that nearly failed.",
+   "form": "contingent on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-22-08",
+   "word": "Reliable",
+   "meaning": "Able to be trusted or depended on.",
+   "example": "In a clinic, a reliable power supply matters greatly.",
+   "form": "reliable",
+   "antonyms": [],
+   "synonyms": [
+    "dependable"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-09",
+   "word": "Rarely",
+   "meaning": "Not often.",
+   "example": "Major floods strike rarely, which leaves the area unprepared.",
+   "form": "rarely",
+   "antonyms": [],
+   "synonyms": [
+    "seldom"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-10",
+   "word": "Predicated on",
+   "meaning": "Based on a particular assumption.",
+   "example": "The whole plan was predicated on stable fuel costs.",
+   "form": "predicated on",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-22-11",
+   "word": "Interaction",
+   "meaning": "The way two things affect each other.",
+   "example": "One rare drug interaction made the safe pill dangerous.",
+   "form": "interaction",
+   "antonyms": [],
+   "synonyms": [
+    "interplay"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-12",
+   "word": "Cynical",
+   "meaning": "Believing that people act only for themselves.",
+   "example": "Years of broken promises left voters cynical.",
+   "form": "cynical",
+   "antonyms": [],
+   "synonyms": [
+    "skeptical"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-13",
+   "word": "Attain",
+   "meaning": "To reach or achieve something through effort.",
+   "example": "Few materials attain both heat resistance and flex.",
+   "form": "attain",
+   "antonyms": [],
+   "synonyms": [
+    "achieve"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-14",
+   "word": "Populated",
+   "meaning": "Filled with people or things.",
+   "example": "The island, once populated by fishers, now holds only gulls.",
+   "form": "populated",
+   "antonyms": [],
+   "synonyms": [
+    "inhabited"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-15",
+   "word": "Display",
+   "meaning": "To show something openly.",
+   "example": "Peacocks display their tails to attract mates.",
+   "form": "display",
+   "antonyms": [],
+   "synonyms": [
+    "show"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-16",
+   "word": "Deception",
+   "meaning": "The act of making someone believe a lie.",
+   "example": "Camouflage is a kind of deception.",
+   "form": "deception",
+   "antonyms": [],
+   "synonyms": [
+    "trickery"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-17",
+   "word": "Scope",
+   "meaning": "The range or extent of something.",
+   "example": "The inquiry’s narrow scope let a larger pattern escape.",
+   "form": "scope",
+   "antonyms": [],
+   "synonyms": [
+    "range"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-18",
+   "word": "Terseness",
+   "meaning": "The quality of using very few words.",
+   "example": "The telegram’s terseness came from the cost per word.",
+   "form": "terseness",
+   "antonyms": [],
+   "synonyms": [
+    "brevity"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-22-19",
+   "word": "Multifariousness",
+   "meaning": "The quality of being varied and diverse.",
+   "example": "The sheer multifariousness of life in soil amazes us.",
+   "form": "multifariousness",
+   "antonyms": [],
+   "synonyms": [
+    "variety"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-20",
+   "word": "Protested",
+   "meaning": "Objected strongly, often in public.",
+   "example": "Thousands protested the decision in the square.",
+   "form": "protested",
+   "antonyms": [],
+   "synonyms": [
+    "objected"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-21",
+   "word": "Intention for",
+   "meaning": "An aim directed toward a purpose.",
+   "example": "The architect’s intention for the hall was a place to linger.",
+   "form": "intention for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-22-22",
+   "word": "Revert",
+   "meaning": "To return to a former state.",
+   "example": "Without care the fields will revert to scrub.",
+   "form": "revert",
+   "antonyms": [],
+   "synonyms": [
+    "return"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-23",
+   "word": "Compensate",
+   "meaning": "To make up for a loss or weakness.",
+   "example": "The airline offered vouchers to compensate the passengers.",
+   "form": "compensate",
+   "antonyms": [],
+   "synonyms": [
+    "balance"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-24",
+   "word": "Consideration",
+   "meaning": "Careful thought; or care for others’ needs.",
+   "example": "After long consideration, they chose the safer supplier.",
+   "form": "consideration",
+   "antonyms": [],
+   "synonyms": [
+    "thought"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-22-25",
+   "word": "Indecision",
+   "meaning": "An inability to decide.",
+   "example": "The general’s indecision cost a full day.",
+   "form": "indecision",
+   "antonyms": [],
+   "synonyms": [
+    "hesitation"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Money That Comes Home",
+  "subtitle": "Remittances, and what it means to depend on wages earned far away",
+  "paragraphs": [
+   "Drive through almost any town in Uzbekistan and you will see what the money built: new houses, a wedding paid for in full, school fees and medical bills covered without strain. Often the money was earned far away, sent home by someone working abroad who wires part of each month’s wages back to the family. Money like this has a name in economics: remittances. For Uzbekistan it is one of the largest forces in the whole economy, and it has made many families deeply *dependent* on it. A household that relies on a son or daughter abroad is *dependent on* a wage earned in another country, under rules it cannot control. The arrangement is *contingent to* conditions far away: the health of the host economy, the exchange rate, the laws on foreign workers. When those conditions are good the money is *reliable* and steady, often the most dependable income a household has. When they turn, the money home shrinks within weeks, and a family’s plans, *predicated on* that income, have to change.",
+   "This is the double face of remittances. They lift families directly, in a way little else does. But they also tie a household’s fortunes to a place it does not live, so that its wellbeing is never fully *decoupled from* events abroad. A village and a distant city become quietly *interdependent*, joined by a flow of money and the people who earn it.",
+   "The *scope* of this is hard to overstate for Uzbekistan, where the sums sent home reach a very large share of the country’s income. Behind the figure is a constant *interaction* between two economies and millions of *reciprocal* ties: money moving one way and the hope of a better life moving back the other. Migration here is less an *individualistic* act than a family strategy, one person leaving so that several may *attain* what they could not at home.",
+   "None of this makes remittances a problem to be solved. They are, first, a sign of a population willing to work hard and travel far for its families. The longer task, for Uzbekistan as for every country that has stood where it stands, is for opportunities at home to grow until they can *compensate* for the wages that draw people away, until leaving becomes a choice rather than the obvious answer."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Modern economies are so ___ that one shock ripples everywhere.",
+   "options": [
+    "cynical",
+    "interdependent",
+    "reliable",
+    "individualistic"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A decade of broken promises left the public deeply ___.",
+   "options": [
+    "populated",
+    "reciprocal",
+    "cynical",
+    "reliable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The whole pricing plan was ___ assumptions that proved wrong.",
+   "options": [
+    "predicated on",
+    "dependent on",
+    "decoupled from",
+    "contingent to"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The inquiry was criticised for the narrowness of its ___.",
+   "options": [
+    "consideration",
+    "interaction",
+    "indecision",
+    "scope"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The general’s ___ at the key moment cost a full day’s advance.",
+   "options": [
+    "terseness",
+    "indecision",
+    "multifariousness",
+    "deception"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The partnership worked because it was truly ___, each side giving.",
+   "options": [
+    "interdependent",
+    "reliable",
+    "individualistic",
+    "reciprocal"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Without care, the managed grassland will ___ to scrub.",
+   "options": [
+    "revert",
+    "attain",
+    "display",
+    "compensate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "A ___ power supply matters as much as any device in a remote clinic.",
+   "options": [
+    "cynical",
+    "reliable",
+    "decoupled",
+    "populated"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The insect’s likeness to a leaf is not planned ___ but selection.",
+   "options": [
+    "consideration",
+    "scope",
+    "deception",
+    "terseness"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Few materials ___ both the lightness and the strength engineers want.",
+   "options": [
+    "attain",
+    "display",
+    "compensate",
+    "revert"
+   ],
+   "answer": 0
+  }
+ ]
+}

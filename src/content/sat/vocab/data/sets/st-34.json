@@ -1,0 +1,416 @@
+{
+ "id": "st-34",
+ "part": "sat-words",
+ "set": 34,
+ "title": "Three Languages at Once",
+ "words": [
+  {
+   "id": "st-34-01",
+   "word": "Visualize",
+   "meaning": "To form a picture of something in the mind.",
+   "example": "Try to visualize the room before you build it.",
+   "form": "visualize",
+   "antonyms": [],
+   "synonyms": [
+    "picture"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-02",
+   "word": "Rewards",
+   "meaning": "Things given for effort or success.",
+   "example": "Hard work brings its own rewards.",
+   "form": "rewards",
+   "antonyms": [],
+   "synonyms": [
+    "prizes"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-03",
+   "word": "Discern",
+   "meaning": "To make out or notice something with effort.",
+   "example": "In the fog she could just discern the path.",
+   "form": "discern",
+   "antonyms": [],
+   "synonyms": [
+    "make out"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-34-04",
+   "word": "Apprehend",
+   "meaning": "To grasp or understand; or to catch.",
+   "example": "It is hard to apprehend such a huge number.",
+   "form": "apprehend",
+   "antonyms": [],
+   "synonyms": [
+    "grasp"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-34-05",
+   "word": "Visionary",
+   "meaning": "Able to plan boldly for the future.",
+   "example": "The visionary leader changed the whole city.",
+   "form": "visionary",
+   "antonyms": [],
+   "synonyms": [
+    "forward-looking"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-06",
+   "word": "Underscore",
+   "meaning": "To stress or draw attention to.",
+   "example": "The report underscored the need for change.",
+   "form": "underscored",
+   "antonyms": [],
+   "synonyms": [
+    "stress"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-34-07",
+   "word": "Unaware of",
+   "meaning": "Not knowing about.",
+   "example": "He was unaware of the danger ahead.",
+   "form": "unaware of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-34-08",
+   "word": "Unappreciated",
+   "meaning": "Not valued as much as deserved.",
+   "example": "Her hard work went unappreciated for years.",
+   "form": "unappreciated",
+   "antonyms": [],
+   "synonyms": [
+    "undervalued"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-09",
+   "word": "Spectacle",
+   "meaning": "A striking sight or event.",
+   "example": "The festival was a grand spectacle.",
+   "form": "spectacle",
+   "antonyms": [],
+   "synonyms": [
+    "display"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-10",
+   "word": "Retaliate",
+   "meaning": "To strike back for a wrong.",
+   "example": "He chose not to retaliate after the insult.",
+   "form": "retaliate",
+   "antonyms": [],
+   "synonyms": [
+    "hit back"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-11",
+   "word": "Reminiscent of",
+   "meaning": "Calling to mind something similar.",
+   "example": "The smell was reminiscent of her childhood.",
+   "form": "reminiscent of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-34-12",
+   "word": "Register",
+   "meaning": "To formally record; or to notice.",
+   "example": "The shock did not register at first.",
+   "form": "register",
+   "antonyms": [],
+   "synonyms": [
+    "record"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-13",
+   "word": "Regard",
+   "meaning": "To consider or view in a certain way.",
+   "example": "They regard him as the best in his field.",
+   "form": "regard",
+   "antonyms": [],
+   "synonyms": [
+    "consider"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-14",
+   "word": "Referred",
+   "meaning": "Mentioned or pointed to.",
+   "example": "She referred to an earlier study.",
+   "form": "referred",
+   "antonyms": [],
+   "synonyms": [
+    "mentioned"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-15",
+   "word": "Recognized",
+   "meaning": "Known or accepted as true or valid.",
+   "example": "He is a recognized expert in the field.",
+   "form": "recognized",
+   "antonyms": [],
+   "synonyms": [
+    "acknowledged"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-16",
+   "word": "Perceptible",
+   "meaning": "Noticeable to the senses.",
+   "example": "There was a perceptible drop in the room’s mood.",
+   "form": "perceptible",
+   "antonyms": [],
+   "synonyms": [
+    "noticeable"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-34-17",
+   "word": "Palpable",
+   "meaning": "So strong it can almost be felt.",
+   "example": "The tension in the room was palpable.",
+   "form": "palpable",
+   "antonyms": [],
+   "synonyms": [
+    "tangible"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-34-18",
+   "word": "Overlook",
+   "meaning": "To fail to notice; or to look out over.",
+   "example": "It is easy to overlook a small error.",
+   "form": "overlook",
+   "antonyms": [],
+   "synonyms": [
+    "miss"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-19",
+   "word": "Observe",
+   "meaning": "To watch or notice; or to follow a rule.",
+   "example": "Scientists observe the birds for months.",
+   "form": "observe",
+   "antonyms": [],
+   "synonyms": [
+    "watch"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-20",
+   "word": "Nostalgic",
+   "meaning": "Fondly longing for the past.",
+   "example": "Old songs make her feel nostalgic.",
+   "form": "nostalgic",
+   "antonyms": [],
+   "synonyms": [
+    "wistful"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-21",
+   "word": "Neglect",
+   "meaning": "To give too little care or attention to.",
+   "example": "Do not neglect your health while working hard.",
+   "form": "neglect",
+   "antonyms": [],
+   "synonyms": [
+    "ignore"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-22",
+   "word": "Inspiration for",
+   "meaning": "Something that sparks an idea or effort.",
+   "example": "The river was the inspiration for the poem.",
+   "form": "inspiration for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-34-23",
+   "word": "Inconspicuous",
+   "meaning": "Not easily noticed.",
+   "example": "He stood in an inconspicuous corner.",
+   "form": "inconspicuous",
+   "antonyms": [],
+   "synonyms": [
+    "unnoticed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-24",
+   "word": "Inattentive",
+   "meaning": "Not paying attention.",
+   "example": "The inattentive driver missed the sign.",
+   "form": "inattentive",
+   "antonyms": [],
+   "synonyms": [
+    "distracted"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-34-25",
+   "word": "Ignore",
+   "meaning": "To deliberately pay no attention to.",
+   "example": "She chose to ignore the rude comment.",
+   "form": "ignore",
+   "antonyms": [],
+   "synonyms": [
+    "disregard"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Three Languages at Once",
+  "subtitle": "How living among several languages sharpens the way you notice them",
+  "paragraphs": [
+   "Many people in Uzbekistan grow up speaking more than one language without thinking much about it. Uzbek at home, Russian in the city, perhaps Tajik with relatives or English at school, switched between so easily that the switching itself goes unnoticed. But living among several languages does something quiet and lasting to the mind. It changes what a person is able to *observe* about language itself.",
+   "A speaker of only one language tends to treat it as simply the way things are. The words feel transparent, like clean glass: you look through them at the world and *overlook* the glass entirely. Most of what a language does, its choices and its limits, stays *inconspicuous* to someone who has never known another, because there is nothing to set it against. You cannot easily *discern* the shape of the only language you have.",
+   "Put a second language beside the first and the glass becomes visible. A bilingual person starts to *register* that the same thought takes a different shape in each tongue, that a word in one has no exact match in the other, that each language makes some things easy to say and others almost impossible. These differences, barely *perceptible* to the speaker of one language, become *palpable* to someone who lives across the boundary between two. They learn to *apprehend* a sentence not only for its meaning but for its machinery.",
+   "This awareness is a real cognitive gift, though it often goes *unappreciated*. The constant, low-level work of choosing the right language for the moment, holding the others back, and *regarding* each situation for what it calls for trains a kind of mental flexibility. Multilingual people are, on average, quicker to *recognize* when a rule has changed and to shift with it, because they have been doing exactly that with language all their lives. What looks like the simple fact of speaking several tongues is, underneath, a steady exercise in attention.",
+   "There is a richness here that is easy to *neglect*. To hold several languages is to hold several ways of seeing, each with its own habits and its own memory. A phrase in a childhood language can be *reminiscent of* a whole world the other languages cannot reach, which is why people who lose a mother tongue often feel they have lost something they cannot name. Each language a person keeps is a window kept open.",
+   "The danger is only that the gift goes *unaware of* and untended. A child who grows up multilingual but is taught to be a little ashamed of one of their languages, or who comes to *ignore* it as less useful, loses part of that inheritance. The wiser course is to *underscore* what such children already have: not a confusion of tongues to be tidied away, but several instruments to keep in tune, each one a different way of holding the same world."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "In the thick fog she could just ___ the path ahead.",
+   "options": [
+    "discern",
+    "visualize",
+    "neglect",
+    "retaliate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The report ___ the urgent need for change.",
+   "options": [
+    "retaliated",
+    "underscored",
+    "visualized",
+    "neglected"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The smell of bread was ___ her grandmother’s kitchen.",
+   "options": [
+    "reminiscent of",
+    "unaware of",
+    "reminiscent for",
+    "inspiration for"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The tension in the room was ___, almost something you could touch.",
+   "options": [
+    "inattentive",
+    "unappreciated",
+    "inconspicuous",
+    "palpable"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Her years of hard work went ___ by the new manager.",
+   "options": [
+    "reminiscent",
+    "unappreciated",
+    "palpable",
+    "perceptible"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He chose not to ___ after the insult, and walked away.",
+   "options": [
+    "underscore",
+    "visualize",
+    "retaliate",
+    "discern"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "There was a ___ drop in the mood once the news came.",
+   "options": [
+    "inconspicuous",
+    "reminiscent",
+    "inattentive",
+    "perceptible"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The ___ driver did not see the warning sign.",
+   "options": [
+    "perceptible",
+    "recognized",
+    "inattentive",
+    "palpable"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He stood in an ___ corner, hoping no one would see him.",
+   "options": [
+    "recognized",
+    "inconspicuous",
+    "palpable",
+    "perceptible"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She chose to ___ the rude remark and carry on.",
+   "options": [
+    "ignore",
+    "retaliate",
+    "discern",
+    "underscore"
+   ],
+   "answer": 0
+  }
+ ]
+}

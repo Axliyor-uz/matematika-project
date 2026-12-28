@@ -1,0 +1,445 @@
+{
+ "id": "cp-11",
+ "part": "college-panda",
+ "set": 11,
+ "title": "Nature's Crucible: The Role of Natural Selection in Shaping Biodiversity",
+ "words": [
+  {
+   "id": "cp-11-01",
+   "word": "Endow",
+   "meaning": "To provide, to supply",
+   "example": "The school was endowed with state-of-the-art computers, making every student feel like a tech genius",
+   "form": "endowed",
+   "antonyms": [
+    "Deprive",
+    "Withdraw"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-02",
+   "word": "Confound",
+   "meaning": "To cause surprise or confusion in someone",
+   "example": "His ability to solve the Rubik’s Cube in seconds confounded his friends, who were still stuck on step one",
+   "form": "confounded",
+   "antonyms": [
+    "Clarify",
+    "Enlighten"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-03",
+   "word": "Assert",
+   "meaning": "To state a fact or belief confidently and forcefully",
+   "example": "She asserted her right to the last piece of cake, declaring it with such conviction that no one dared challenge her",
+   "form": "asserted",
+   "antonyms": [
+    "Deny",
+    "Question"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-04",
+   "word": "Undermine",
+   "meaning": "To gradually damage or weaken someone or something",
+   "example": "The constant criticism slowly undermined his confidence, making him doubt even his best work",
+   "form": "undermined",
+   "antonyms": [
+    "Strengthen",
+    "Support"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-05",
+   "word": "Paradox",
+   "meaning": "A statement or situation that may be true but seems impossible or difficult to understand because it contains two opposite facts or characteristics",
+   "example": "It’s a paradox that the more you sleep, the more tired you sometimes feel",
+   "form": "paradox",
+   "antonyms": [
+    "Consistency",
+    "Certainty"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-06",
+   "word": "Apt",
+   "meaning": "Appropriate or suitable in the circumstances",
+   "example": "His joke about the rain was apt, especially since everyone had just arrived soaking wet.",
+   "form": "apt",
+   "antonyms": [
+    "Inappropriate",
+    "Unsuitable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-07",
+   "word": "Competent",
+   "meaning": "Having the necessary ability, knowledge, or skill to do something successfully",
+   "example": "He was a competent mechanic, able to fix anything from a car engine to a squeaky door",
+   "form": "competent",
+   "antonyms": [
+    "Incompetent",
+    "Inept"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-08",
+   "word": "Severity",
+   "meaning": "The quality of being very unpleasant, unkind, or difficult",
+   "example": "The severity of the storm forced everyone to stay indoors and cancel all weekend plans",
+   "form": "severity",
+   "antonyms": [
+    "Gentleness",
+    "Softness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-09",
+   "word": "Dismay",
+   "meaning": "A feeling of shock and unhappiness",
+   "example": "His dismay was evident when he realized the ice cream shop had just run out of his favorite flavor",
+   "form": "dismay",
+   "antonyms": [
+    "Joy",
+    "Delight"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-10",
+   "word": "Usurp",
+   "meaning": "To take power or control of something by force or without the right to do so",
+   "example": "The knight attempted to usurp the throne, but his plan was foiled by the clever princess",
+   "form": "usurp",
+   "antonyms": [
+    "Relinquish",
+    "Surrender"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-11",
+   "word": "Nostalgic",
+   "meaning": "Feeling happy and also slightly sad when you think about things that happened in the past",
+   "example": "Listening to his old favorite songs made him feel nostalgic for his high school days.",
+   "form": "nostalgic",
+   "antonyms": [
+    "Unsentimental",
+    "Forgetful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-12",
+   "word": "Ornate",
+   "meaning": "Having a lot of complex patterns or decoration",
+   "example": "The ornate chandelier sparkled so much it looked like a piece of art hanging from the ceiling",
+   "form": "ornate",
+   "antonyms": [
+    "Simple",
+    "Plain"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-13",
+   "word": "Hierarchy",
+   "meaning": "A system in which people or things are put at various levels or ranks according to their importance",
+   "example": "The office hierarchy was clear, with the boss at the top and the interns scrambling at the bottom",
+   "form": "hierarchy",
+   "antonyms": [
+    "Equality",
+    "Disorder"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-14",
+   "word": "Irrational",
+   "meaning": "Not logical or reasonable",
+   "example": "His irrational fear of flying made vacations complicated, especially since he lived on an island",
+   "form": "irrational",
+   "antonyms": [
+    "Rational",
+    "Logical"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-15",
+   "word": "Bluster",
+   "meaning": "Talk intended to seem important or threatening but which is not taken seriously and has little effect",
+   "example": "His bluster about quitting his job was ignored by everyone—he said it at least once a week",
+   "form": "bluster",
+   "antonyms": [
+    "Calmness",
+    "Quietness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-16",
+   "word": "Subordinate",
+   "meaning": "Having a lower or less important position",
+   "example": "In the company, the interns were seen as subordinate to the full-time staff, even though they worked just as hard",
+   "form": "subordinate",
+   "antonyms": [
+    "Superior",
+    "Leader"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-17",
+   "word": "Malicious",
+   "meaning": "Intending to cause harm; evil",
+   "example": "The malicious hacker tried to steal everyone’s data, but was stopped by a strong firewall.",
+   "form": "malicious",
+   "antonyms": [
+    "Benevolent",
+    "Kind"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-18",
+   "word": "Amend",
+   "meaning": "To revise, to make changes",
+   "example": "They had to amend the report several times before it was finally approved by the boss.",
+   "form": "amend",
+   "antonyms": [
+    "Worsen",
+    "Damage"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-19",
+   "word": "Conform",
+   "meaning": "To behave according to an expectation or rule",
+   "example": "He refused to conform to the office dress code, showing up in bright, mismatched outfits every day",
+   "form": "conform",
+   "antonyms": [
+    "Rebel",
+    "Deviate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-20",
+   "word": "Tout",
+   "meaning": "To advertise or praise something (often to sell it)",
+   "example": "The salesman touted the benefits of his product so much that it started to sound too good to be true",
+   "form": "touted",
+   "antonyms": [
+    "Criticize",
+    "Disparage"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-21",
+   "word": "Permeate",
+   "meaning": "To spread throughout something",
+   "example": "The smell of fresh popcorn permeated the theater, making everyone crave a snack.",
+   "form": "permeated",
+   "antonyms": [
+    "Contain",
+    "Block"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-22",
+   "word": "Incantation",
+   "meaning": "A series of words said as a magic spell or charm",
+   "example": "The wizard muttered an ancient incantation, and suddenly the broomstick started to fly on its own",
+   "form": "incantation",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-23",
+   "word": "Impervious",
+   "meaning": "Not able to be influenced, hurt, or damaged",
+   "example": "His thick winter coat made him impervious to the cold wind blowing across the mountain",
+   "form": "impervious",
+   "antonyms": [
+    "Vulnerable",
+    "Permeable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-24",
+   "word": "Actuate",
+   "meaning": "1) To cause (a machine or device) to operate 2) To cause (someone) to act in a particular way",
+   "example": "The switch actuated the alarm system, sending everyone into a panic",
+   "form": "actuated",
+   "antonyms": [
+    "Deactivate",
+    "Suppress"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-11-25",
+   "word": "Versatility",
+   "meaning": "Ability to adapt to many different functions or activities",
+   "example": "Her versatility as an athlete meant she excelled at everything from swimming to soccer.",
+   "form": "versatility",
+   "antonyms": [
+    "Rigidity",
+    "Inflexibility"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Nature's Crucible: The Role of Natural Selection in Shaping Biodiversity",
+  "subtitle": null,
+  "paragraphs": [
+   "Natural selection, a principle *endowed* with the profound ability to shape the biodiversity of our planet, operates through mechanisms both subtle and overt. This process, fundamental to evolutionary biology, continues to *confound* and fascinate scientists as they unravel the intricate dance between organisms and their environments.",
+   "At its core, natural selection *asserts* that individuals with traits most suited to their environment are more likely to survive and reproduce. These traits, which may range from *competent* camouflage to *versatile* dietary preferences, are not just advantageous but essential in the ruthless *hierarchy* of nature. The *severity* of environmental challenges—whether climatic extremes or predatory pressures—acts to *actuate* changes in gene frequencies within populations, thereby molding the genetic landscape over successive generations.",
+   "Yet, natural selection presents a *paradox* that continues to *permeate* biological discussions. It is both *impervious* to the individual desires of organisms and yet intricately tied to the very essence of life’s struggle for existence. The *orante* beauty observed in the natural world, from the vivid plumage of birds to the complex structures of orchids, can be seen as nature’s *incantations*, a way to *tout* the success of its endless experiments in survival and reproduction.",
+   "However, the process does not simply *conform* to a peaceful progression but often involves *malicious* competition. Species may *usurp* niches from one another, and within a single population, individuals vie fiercely for resources. This competitive drive can sometimes *undermine* the stability of ecosystems, leading to shifts that may cause *dismay* among those who study and strive to protect these environments.",
+   "Critics may find the concept *irrational*—how can nature be both so cruel and so creative? Yet, this is the very engine of evolution, its outcomes not always aligned with human *nostalgic* views of nature but always *apt* in their ecological context. Natural selection does not *amend* nature; it is the mechanism by which nature amends itself.",
+   "The ability of natural selection to shape life is further complicated by the increasing impact of human activities. As humans *bluster* their way through natural environments, the subtle yet profound forces of natural selection are often *undermined* or redirected. This has prompted conservationists to rethink how to preserve not just species but the dynamic processes that sustain biodiversity.",
+   "In conclusion, natural selection is a testament to the *versatility* of life on Earth. It is a process that, despite its *severity*, has created the astonishing variety of life that we are still working to fully understand and protect. The significance of natural selection extends beyond the scientific—it is a reminder of our place within a larger biological *hierarchy*, *subordinate* to the forces that drive the natural world."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The university was able to ___ its new research center with a generous grant from an anonymous donor. The funds provided crucial resources for the students and faculty.",
+   "options": [
+    "endow",
+    "usurp",
+    "undermine",
+    "tout"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The magician’s trick ___ the audience, leaving them wondering how he had managed to pull it off. His ability to confuse the crowd was part of the act’s appeal.",
+   "options": [
+    "bluster",
+    "confound",
+    "assert",
+    "permeate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "During the debate, the candidate didn’t hesitate to ___ her position on healthcare, confidently stating her belief in universal access. Her forceful declaration made her stance clear to everyone.",
+   "options": [
+    "tout",
+    "assert",
+    "confound",
+    "amend"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The constant criticism from his peers began to ___ his confidence, making him doubt his abilities over time. This slow erosion of self-esteem affected his performance.",
+   "options": [
+    "undermine",
+    "permeate",
+    "actuate",
+    "amend"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "It’s a ___ that the more you try to control a situation, the more out of control it can become. This contradiction is often difficult to understand but true in many cases.",
+   "options": [
+    "incantation",
+    "severity",
+    "paradox",
+    "dismay"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His comment about the weather was ___, given the rainy conditions outside. It was a fitting observation that everyone could relate to.",
+   "options": [
+    "apt",
+    "subordinate",
+    "ornate",
+    "impervious"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The hiring manager knew immediately that the candidate was ___, having all the necessary skills and qualifications for the job. Her competence was evident in the way she answered the questions.",
+   "options": [
+    "irrational",
+    "competent",
+    "malicious",
+    "subordinate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The ___ of the storm left the town in ruins, with homes destroyed and people struggling to recover. The extreme unpleasantness of the disaster shocked the community.",
+   "options": [
+    "bluster",
+    "severity",
+    "nostalgia",
+    "permeability"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She looked around the room in ___ as she realized the deadline had been moved up by a week. The shock and unhappiness of the situation caught her off guard.",
+   "options": [
+    "permeation",
+    "dismay",
+    "assertion",
+    "incantation"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The military leader attempted to ___ the throne, overthrowing the rightful king in a violent coup. His unauthorized seizure of power led to chaos in the kingdom.",
+   "options": [
+    "amend",
+    "usurp",
+    "tout",
+    "conform"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "id": "cp-14",
+ "part": "college-panda",
+ "set": 14,
+ "title": "The Heat of Progress: Thermodynamics in Modern Technology",
+ "words": [
+  {
+   "id": "cp-14-01",
+   "word": "Reminisce",
+   "meaning": "To talk about the past with pleasure",
+   "example": "They loved to reminisce about their childhood adventures, laughing at all the mischief they used to get into",
+   "form": "reminisce",
+   "antonyms": [
+    "Forget",
+    "Ignore"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-02",
+   "word": "Tranquil",
+   "meaning": "Calm, quiet, and peaceful",
+   "example": "The tranquil sound of the river made it the perfect spot to sit and relax with a good book.",
+   "form": "tranquil",
+   "antonyms": [
+    "Chaotic",
+    "Noisy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-03",
+   "word": "Cleave",
+   "meaning": "To cut or split into at least two parts",
+   "example": "The sword cleaved through the air, cutting the fruit cleanly in two",
+   "form": "cleaved",
+   "antonyms": [
+    "Unite",
+    "Combine"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-04",
+   "word": "Reluctance",
+   "meaning": "An unwillingness to do something",
+   "example": "His reluctance to speak in front of the class was clear, as he avoided making eye contact with the teacher.",
+   "form": "reluctance",
+   "antonyms": [
+    "Willingness",
+    "Eagerness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-05",
+   "word": "Misgiving",
+   "meaning": "A feeling of doubt, uncertainty, or worry about a future event",
+   "example": "She had misgivings about signing the contract, feeling uneasy about the terms.",
+   "form": "misgivings",
+   "antonyms": [
+    "Confidence",
+    "Assurance"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-06",
+   "word": "Sparse",
+   "meaning": "Small in number, often spread over a large area; scarce",
+   "example": "The sparse trees in the desert offered little shade from the blazing sun",
+   "form": "sparse",
+   "antonyms": [
+    "Dense",
+    "Abundant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-07",
+   "word": "Progenitor",
+   "meaning": "Originator, creator, founder",
+   "example": "He was the progenitor of the company, building it from the ground up with just an idea and hard work",
+   "form": "progenitor",
+   "antonyms": [
+    "Follower",
+    "Successor"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-08",
+   "word": "Absurd",
+   "meaning": "Ridiculous or completely unreasonable",
+   "example": "The idea that cats could rule the world seemed absurd, but it still made for a funny movie",
+   "form": "absurd",
+   "antonyms": [
+    "Reasonable",
+    "Rational"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-09",
+   "word": "Premise",
+   "meaning": "An idea or theory on which a statement or action is based; an assumption",
+   "example": "The movie’s premise was simple—a superhero who could only use their powers once a day",
+   "form": "premise",
+   "antonyms": [
+    "Conclusion",
+    "Reality"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-10",
+   "word": "Scrutinize",
+   "meaning": "To examine someone or something very carefully",
+   "example": "The jeweler scrutinized the diamond closely to ensure it was flawless.",
+   "form": "scrutinized",
+   "antonyms": [
+    "Overlook",
+    "Ignore"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-11",
+   "word": "Supplemental",
+   "meaning": "Added to something else in order to improve it or complete it",
+   "example": "The supplemental guide provided additional tips for studying that weren’t in the main textbook",
+   "form": "supplemental",
+   "antonyms": [
+    "Primary",
+    "Essential"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-12",
+   "word": "Poignant",
+   "meaning": "Causing a feeling of sadness",
+   "example": "The movie’s poignant ending left everyone in the theater wiping away tears.",
+   "form": "poignant",
+   "antonyms": [
+    "Cheerful",
+    "Unemotional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-13",
+   "word": "Obscure",
+   "meaning": "Not known to many people, difficult to understand",
+   "example": "The professor mentioned an obscure historical figure that none of the students had ever heard of.",
+   "form": "obscure",
+   "antonyms": [
+    "Famous",
+    "Clear"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-14",
+   "word": "Ancestral",
+   "meaning": "Belonging to or inherited from one’s ancestors",
+   "example": "The family’s ancestral home had been passed down through generations, filled with history and memories.",
+   "form": "ancestral",
+   "antonyms": [
+    "Modern",
+    "New"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-15",
+   "word": "Gregarious",
+   "meaning": "Fond of company; sociable",
+   "example": "His gregarious personality made him the life of every party, always surrounded by friends",
+   "form": "gregarious",
+   "antonyms": [
+    "Shy",
+    "Reserved"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-16",
+   "word": "Exert",
+   "meaning": "To use power or the ability to make something happen",
+   "example": "The athlete exerted all his strength in the final lap to win the race",
+   "form": "exerted",
+   "antonyms": [
+    "Refrain",
+    "Withhold"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-17",
+   "word": "Vigorous",
+   "meaning": "Strong, healthy, and full of energy",
+   "example": "After a vigorous workout, she felt energized and ready to take on the day",
+   "form": "vigorous",
+   "antonyms": [
+    "Weak",
+    "Lethargic"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-18",
+   "word": "Entreat",
+   "meaning": "To ask someone sincerely or anxiously to do something",
+   "example": "He entreated his friend to forgive him, apologizing over and over.",
+   "form": "entreated",
+   "antonyms": [
+    "Demand",
+    "Command"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-19",
+   "word": "Desolation",
+   "meaning": "A state of complete emptiness or destruction",
+   "example": "The desolation of the abandoned town was eerie, with empty streets and crumbling buildings.",
+   "form": "desolation",
+   "antonyms": [
+    "Liveliness",
+    "Joyfulness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-20",
+   "word": "Notorious",
+   "meaning": "Famous for something bad",
+   "example": "The notorious criminal was finally caught after years of evading the police",
+   "form": "notorious",
+   "antonyms": [
+    "Respected",
+    "Honored"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-21",
+   "word": "Induce",
+   "meaning": "1) To persuade someone to do something 2) To cause something to happen",
+   "example": "The doctor induced labor to help the baby be born safely.",
+   "form": "induced",
+   "antonyms": [
+    "Prevent",
+    "Dissuade"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-22",
+   "word": "Pompous",
+   "meaning": "Feeling that one is better or more important than other people",
+   "example": "His pompous speech made it clear he thought he was the most important person in the room.",
+   "form": "pompous",
+   "antonyms": [
+    "Humble",
+    "Modest"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-23",
+   "word": "Disparage",
+   "meaning": "To criticize someone or something in a way that shows a lack of respect",
+   "example": "He disparaged his coworker’s ideas during the meeting, making her feel embarrassed.",
+   "form": "disparaged",
+   "antonyms": [
+    "Praise",
+    "Compliment"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-24",
+   "word": "Intact",
+   "meaning": "Complete and in the original state; not damaged",
+   "example": "Despite the storm, the house remained intact, with not a single window broken.",
+   "form": "intact",
+   "antonyms": [
+    "Broken",
+    "Damaged"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-14-25",
+   "word": "Verdict",
+   "meaning": "An opinion or judgment",
+   "example": "The jury delivered a verdict of “not guilty,” much to the relief of the defendant.",
+   "form": "verdict",
+   "antonyms": [
+    "Mistrial",
+    "Uncertainty"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Heat of Progress: Thermodynamics in Modern Technology",
+  "subtitle": null,
+  "paragraphs": [
+   "The field of thermodynamics, the *progenitor* of much of our modern technological landscape, has had a profound influence on systems that manage temperature, such as refrigeration and heating. Understanding this science's impact is crucial, as it offers a *verdict* on the efficiency and innovation in these essential tools.",
+   "Thermodynamics operates on the *premise* that energy cannot be created or destroyed. This principle underpins the operation of all heating and cooling systems, which *exert* control over energy transfer to maintain desired temperature conditions. These systems, from *ancestral* wood-fired stoves to sophisticated central heating, have evolved to become both a *supplemental* and integral part of modern living.",
+   "Yet, the journey from rudimentary methods of heat control to today's advanced systems was not without its *misgivings*. Early critics held a *reminisce* for simpler times and showed a *reluctance* to adopt new technologies, often dismissing them as *absurd*. However, these innovations proved essential, as the *sparse* and *poignant* reality of energy needs became apparent, especially in regions marked by *desolation* or extreme climates.",
+   "Modern refrigeration systems *scrutinize* the laws of thermodynamics to cool homes and preserve food, transforming mundane tasks into seamless activities. This transition has not been *tranquil*, as the industry has had to constantly innovate to improve energy efficiency and reduce environmental impact. These efforts often involve *vigorous* research and development to refine and adapt technologies that can *cleave* through the complexities of thermal dynamics.",
+   "The *gregarious* nature of technology, spreading rapidly and being widely adopted, further underscores the community's reliance on effective thermal management. Yet, this dependence sometimes breeds *notorious* inefficiencies when outdated or poorly maintained systems continue to operate. To *entreat* these systems into the modern age, engineers *induce* changes that preserve the *intact* principles of thermodynamics while enhancing functionality.",
+   "As technologies advance, the tendency to *disparage* older, less efficient systems grows. However, these older systems lay the groundwork for today's innovations, serving as *obscure* reminders of our technological heritage. The challenge remains to ensure that upgrades and new designs do not merely *pompous* overtures but practical improvements that genuinely enhance performance and sustainability.",
+   "In conclusion, thermodynamics continues to shape the heating and cooling technologies that are so integral to modern life. The *verdict* is clear: as we understand and apply these principles more effectively, we not only improve our immediate environment but also contribute to the broader goals of energy efficiency and environmental responsibility. The future of refrigeration and heating systems, firmly rooted in the laws of thermodynamics, promises further integration of eco-friendly practices and innovative solutions to meet the global demands of comfort and sustainability."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "As the group sat around the campfire, they began to ___ about their high school days, sharing funny stories and happy memories. Talking about the past brought smiles to everyone’s faces.",
+   "options": [
+    "scrutinize",
+    "reminisce",
+    "disparage",
+    "induce"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The lake was perfectly ___, with no wind to disturb the surface. The peaceful atmosphere made it the ideal place for relaxation.",
+   "options": [
+    "vigorous",
+    "notorious",
+    "tranquil",
+    "sparse"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The chef used a sharp knife to ___ the large watermelon in half. With one swift motion, the fruit was split into two equal parts.",
+   "options": [
+    "scrutinize",
+    "entreat",
+    "exert",
+    "cleave"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His ___ to take on the extra project was clear, as he hesitated before agreeing. It was obvious he wasn’t eager to add more work to his plate.",
+   "options": [
+    "reluctance",
+    "gregariousness",
+    "desolation",
+    "premise"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She couldn’t shake her ___ about the upcoming trip, worried that something might go wrong. The feeling of uncertainty made her nervous about leaving.",
+   "options": [
+    "verdict",
+    "misgiving",
+    "desolation",
+    "reluctance"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The population in the rural village was ___, with only a few houses scattered across the vast farmland. The scarcity of people made the area feel empty.",
+   "options": [
+    "notorious",
+    "gregarious",
+    "tranquil",
+    "sparse"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "He is considered the ___ of modern physics, having laid the foundation for many of the theories used today. His discoveries set the stage for future scientists.",
+   "options": [
+    "progenitor",
+    "pompous",
+    "intact",
+    "verdict"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The idea of building a theme park in the middle of the desert seemed ___, but somehow the project was approved. Many people found the plan completely unreasonable.",
+   "options": [
+    "poignant",
+    "absurd",
+    "ancestral",
+    "obscure"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The detective had to ___ every piece of evidence to ensure that nothing was overlooked. His careful examination helped uncover the truth.",
+   "options": [
+    "disparage",
+    "induce",
+    "reminisce",
+    "scrutinize"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Her story was so ___ that everyone in the room was moved to tears. The sadness and emotion in her words touched everyone deeply.",
+   "options": [
+    "obscure",
+    "pompous",
+    "poignant",
+    "gregarious"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "id": "st-16",
+ "part": "sat-words",
+ "set": 16,
+ "title": "Fresh Ideas and Tired Ones",
+ "words": [
+  {
+   "id": "st-16-01",
+   "word": "Banal",
+   "meaning": "So ordinary that it has lost all interest.",
+   "example": "The speech was correct but banal, full of tired phrases.",
+   "form": "banal",
+   "antonyms": [],
+   "synonyms": [
+    "dull"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-02",
+   "word": "Novelty",
+   "meaning": "The quality of being new and unfamiliar.",
+   "example": "The toy’s novelty wore off within a week.",
+   "form": "novelty",
+   "antonyms": [],
+   "synonyms": [
+    "freshness"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-03",
+   "word": "Novel",
+   "meaning": "New and original; unlike anything before.",
+   "example": "The method was so novel that reviewers had nothing to compare.",
+   "form": "novel",
+   "antonyms": [],
+   "synonyms": [
+    "original"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-04",
+   "word": "Pristine",
+   "meaning": "In perfect, clean, original condition.",
+   "example": "The car was kept in pristine condition for years.",
+   "form": "pristine",
+   "antonyms": [],
+   "synonyms": [
+    "spotless"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-05",
+   "word": "Idiosyncratic",
+   "meaning": "Having habits special to one person.",
+   "example": "His idiosyncratic style puzzled players at first.",
+   "form": "idiosyncratic",
+   "antonyms": [],
+   "synonyms": [
+    "quirky"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-06",
+   "word": "Superseded",
+   "meaning": "Replaced by something newer or better.",
+   "example": "Printed schedules have been superseded by phone apps.",
+   "form": "superseded",
+   "antonyms": [],
+   "synonyms": [
+    "replaced"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-07",
+   "word": "Reconstituted",
+   "meaning": "Brought back to its original form.",
+   "example": "Dried milk can be reconstituted with water months later.",
+   "form": "reconstituted",
+   "antonyms": [],
+   "synonyms": [
+    "restored"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-08",
+   "word": "Ordinary",
+   "meaning": "With no special features; normal.",
+   "example": "What looked like an ordinary stone was a meteorite.",
+   "form": "ordinary",
+   "antonyms": [],
+   "synonyms": [
+    "plain"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-09",
+   "word": "Innovative",
+   "meaning": "Using new ideas or methods.",
+   "example": "The most innovative firms make their own products obsolete.",
+   "form": "innovative",
+   "antonyms": [],
+   "synonyms": [
+    "creative"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-10",
+   "word": "Innovation",
+   "meaning": "The introduction of something new.",
+   "example": "Real innovation is less common than the word suggests.",
+   "form": "innovation",
+   "antonyms": [],
+   "synonyms": [
+    "invention"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-11",
+   "word": "Dynamic",
+   "meaning": "Always changing and active.",
+   "example": "The coast is more dynamic than maps suggest, shifting each year.",
+   "form": "dynamic",
+   "antonyms": [],
+   "synonyms": [
+    "evolving"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-12",
+   "word": "Unbolt",
+   "meaning": "To open something by drawing back a bolt.",
+   "example": "It took three workers to unbolt the old hatch.",
+   "form": "unbolt",
+   "antonyms": [],
+   "synonyms": [
+    "unfasten"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-13",
+   "word": "Infinitesimal",
+   "meaning": "So small it can barely be measured.",
+   "example": "The chance in any one second is infinitesimal.",
+   "form": "infinitesimal",
+   "antonyms": [],
+   "synonyms": [
+    "tiny"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-14",
+   "word": "Intermediate",
+   "meaning": "At a middle level, between basic and advanced.",
+   "example": "The course suits intermediate learners with the basics.",
+   "form": "intermediate",
+   "antonyms": [],
+   "synonyms": [
+    "middle"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-15",
+   "word": "Compounding",
+   "meaning": "Making a problem worse by adding to it.",
+   "example": "Ignoring the leak proved costly, the damage compounding.",
+   "form": "compounding",
+   "antonyms": [],
+   "synonyms": [
+    "worsening"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-16",
+   "word": "Decisiveness",
+   "meaning": "Making decisions quickly and with confidence.",
+   "example": "In a crisis, decisiveness can matter more than being right.",
+   "form": "decisiveness",
+   "antonyms": [],
+   "synonyms": [
+    "resolve"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-17",
+   "word": "Discover",
+   "meaning": "To find something for the first time.",
+   "example": "Astronomers still discover moons that earlier surveys missed.",
+   "form": "discover",
+   "antonyms": [],
+   "synonyms": [
+    "find"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-18",
+   "word": "Concerning",
+   "meaning": "Causing worry.",
+   "example": "The trend was deeply concerning, moving the wrong way.",
+   "form": "concerning",
+   "antonyms": [],
+   "synonyms": [
+    "worrying"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-19",
+   "word": "Deliberate",
+   "meaning": "Done on purpose, with full thought.",
+   "example": "The pause before her answer was deliberate.",
+   "form": "deliberate",
+   "antonyms": [],
+   "synonyms": [
+    "intentional"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-20",
+   "word": "Myriad",
+   "meaning": "A very large number of things.",
+   "example": "A reef supports a myriad of species in a small space.",
+   "form": "myriad",
+   "antonyms": [],
+   "synonyms": [
+    "countless"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-21",
+   "word": "Necessitated",
+   "meaning": "Made something necessary.",
+   "example": "The recall necessitated a full redesign of the line.",
+   "form": "necessitated",
+   "antonyms": [],
+   "synonyms": [
+    "required"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-22",
+   "word": "Promised",
+   "meaning": "Gave a firm assurance about something.",
+   "example": "The deal promised more than either side could deliver.",
+   "form": "promised",
+   "antonyms": [],
+   "synonyms": [
+    "pledged"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-23",
+   "word": "Overtake",
+   "meaning": "To catch up with and move ahead of.",
+   "example": "Renewable power is on course to overtake coal.",
+   "form": "overtake",
+   "antonyms": [],
+   "synonyms": [
+    "surpass"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-16-24",
+   "word": "Alluded",
+   "meaning": "Referred to something without stating it.",
+   "example": "She alluded to the resignation without naming it.",
+   "form": "alluded",
+   "antonyms": [],
+   "synonyms": [
+    "hinted"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-16-25",
+   "word": "Retrieving",
+   "meaning": "Getting something back from where it was.",
+   "example": "Retrieving the recorder from the deep sea took weeks.",
+   "form": "Retrieving",
+   "antonyms": [],
+   "synonyms": [
+    "recovering"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Fresh Ideas and Tired Ones",
+  "subtitle": "Novelty, imitation, and what counts as new",
+  "paragraphs": [
+   "We are drawn to what is new and bored by what is familiar, and this simple fact shapes art, technology, fashion, and thought. A *novel* idea excites us; a *banal* one, however true, makes us yawn. But the relationship between newness and worth is more tangled than it first appears, and learning to see past the appeal of *novelty* is part of judging ideas well.",
+   "Start with what makes an idea feel fresh. An *innovative* idea offers a genuinely new way of seeing or doing something, and real *innovation* of this kind is rare and valuable; it can *supersede* an old approach entirely, making what came before look suddenly dated. Some freshness comes instead from being *idiosyncratic*, peculiar to one person’s way of thinking, which is why a strong individual voice can make even an old subject feel new.",
+   "Against this stands the banal, the *ordinary* idea we have heard a thousand times, expressed in the way it is always expressed. Banality is not falsehood; many banal statements are perfectly true. Their fault is only that they add nothing, that they sit exactly where the mind expected them to. A cliche is an idea that was once *novel* and has been repeated until all its life is gone.",
+   "Here is the complication. We tend to assume that new is better and old is worse, and this is often wrong. A great deal of what is sold as *innovation* is merely novelty for its own sake, change with no improvement behind it, while many old ideas are old precisely because they are good and have survived every attempt to replace them. The newest idea in a field is not the truest; it is just the newest, and it will in turn be *overtaken* by something newer still.",
+   "The wiser stance treats novelty as a quality to notice, not a virtue to worship. Some new ideas deserve to *supersede* the old, and some old ideas deserve to outlast every *dynamic*, fashionable challenger that comes along. The hard work is telling which is which, judging an idea by whether it is good rather than by whether it is new, and resisting both the worship of the latest thing and the lazy comfort of the familiar."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The conductor’s ___ reading divided critics but bored no one.",
+   "options": [
+    "idiosyncratic",
+    "ordinary",
+    "banal",
+    "intermediate"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "In a fast crisis, ___ often matters more than being completely right.",
+   "options": [
+    "novelty",
+    "decisiveness",
+    "compounding",
+    "innovation"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The script was ___ from start to finish, every twist predictable.",
+   "options": [
+    "banal",
+    "pristine",
+    "deliberate",
+    "novel"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The odds seemed ___ to most, so no one prepared for the event.",
+   "options": [
+    "ordinary",
+    "infinitesimal",
+    "dynamic",
+    "intermediate"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Electric cars are expected to ___ petrol cars in sales this decade.",
+   "options": [
+    "retrieve",
+    "supersede",
+    "discover",
+    "overtake"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Small delays were slowing the work; a supplier’s failure was ___ it.",
+   "options": [
+    "compounding",
+    "retrieving",
+    "discovering",
+    "alluding"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The approach was genuinely ___, with no prior study to compare it to.",
+   "options": [
+    "intermediate",
+    "ordinary",
+    "novel",
+    "banal"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "In her speech she ___ to the scandal without ever naming it.",
+   "options": [
+    "superseded",
+    "alluded",
+    "promised",
+    "necessitated"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The pattern in the data was deeply ___, drifting the wrong way each year.",
+   "options": [
+    "dynamic",
+    "deliberate",
+    "concerning",
+    "innovative"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His wording was entirely ___, tested against every possible misreading.",
+   "options": [
+    "banal",
+    "myriad",
+    "novel",
+    "deliberate"
+   ],
+   "answer": 3
+  }
+ ]
+}

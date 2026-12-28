@@ -1,0 +1,414 @@
+{
+ "id": "st-19",
+ "part": "sat-words",
+ "set": 19,
+ "title": "Saving Knowledge: the Islamic Golden Age",
+ "words": [
+  {
+   "id": "st-19-01",
+   "word": "Restore",
+   "meaning": "To bring something back to its original state.",
+   "example": "Experts spent two years working to restore the old painting.",
+   "form": "restore",
+   "antonyms": [],
+   "synonyms": [
+    "renew"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-02",
+   "word": "Repair",
+   "meaning": "To fix something broken so it works again.",
+   "example": "Coral can repair small wounds on its own.",
+   "form": "repair",
+   "antonyms": [],
+   "synonyms": [
+    "fix"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-03",
+   "word": "Renovate",
+   "meaning": "To repair and update a building.",
+   "example": "The plan to renovate the old mill into flats stalled.",
+   "form": "renovate",
+   "antonyms": [],
+   "synonyms": [
+    "refurbish"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-04",
+   "word": "Rehabilitate",
+   "meaning": "To bring someone back to a normal life.",
+   "example": "The programme aims to rehabilitate rather than just hold them.",
+   "form": "rehabilitate",
+   "antonyms": [],
+   "synonyms": [
+    "reform"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-19-05",
+   "word": "Preserve",
+   "meaning": "To keep something safe from damage or decay.",
+   "example": "Cold and dark preserve the wreck almost perfectly.",
+   "form": "preserve",
+   "antonyms": [],
+   "synonyms": [
+    "protect"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-06",
+   "word": "Outmoded",
+   "meaning": "No longer suitable; belonging to an earlier time.",
+   "example": "The method was outmoded the moment the new tool appeared.",
+   "form": "outmoded",
+   "antonyms": [],
+   "synonyms": [
+    "outdated"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-07",
+   "word": "Obsolete",
+   "meaning": "No longer used; fully replaced by something newer.",
+   "example": "The skill became obsolete almost overnight.",
+   "form": "obsolete",
+   "antonyms": [],
+   "synonyms": [
+    "disused"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-08",
+   "word": "Repository",
+   "meaning": "A place where things are stored and kept.",
+   "example": "The seed bank is a repository of crop variety.",
+   "form": "repository",
+   "antonyms": [],
+   "synonyms": [
+    "store"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-19-09",
+   "word": "Relevant",
+   "meaning": "Closely connected to the matter at hand.",
+   "example": "A study can be careful and still not relevant.",
+   "form": "relevant",
+   "antonyms": [],
+   "synonyms": [
+    "pertinent"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-10",
+   "word": "Outdated",
+   "meaning": "No longer current or useful.",
+   "example": "The factory ran on software that was badly outdated.",
+   "form": "outdated",
+   "antonyms": [],
+   "synonyms": [
+    "old-fashioned"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-11",
+   "word": "Forensic",
+   "meaning": "Using science and evidence in careful study.",
+   "example": "A single forensic clue broke the suspect’s story.",
+   "form": "forensic",
+   "antonyms": [],
+   "synonyms": [
+    "investigative"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-12",
+   "word": "Defunct",
+   "meaning": "No longer existing or working.",
+   "example": "The map still showed a railway defunct for thirty years.",
+   "form": "defunct",
+   "antonyms": [],
+   "synonyms": [
+    "dead"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-19-13",
+   "word": "Confidentiality",
+   "meaning": "The duty to keep information private.",
+   "example": "A doctor’s confidentiality makes honesty possible.",
+   "form": "confidentiality",
+   "antonyms": [],
+   "synonyms": [
+    "privacy"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-14",
+   "word": "Circled",
+   "meaning": "Moved in a ring around; surrounded.",
+   "example": "Birds circled high above the ridge.",
+   "form": "circled",
+   "antonyms": [],
+   "synonyms": [
+    "surrounded"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-15",
+   "word": "Abridge",
+   "meaning": "To shorten a piece of writing.",
+   "example": "The editor had to abridge the huge manuscript.",
+   "form": "abridge",
+   "antonyms": [],
+   "synonyms": [
+    "condense"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-19-16",
+   "word": "Illusory",
+   "meaning": "Not real, though it seems so.",
+   "example": "The market’s calm proved illusory.",
+   "form": "illusory",
+   "antonyms": [],
+   "synonyms": [
+    "false"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-19-17",
+   "word": "Proclamations of",
+   "meaning": "Loud public declarations of something.",
+   "example": "Grand proclamations of reform filled every speech.",
+   "form": "proclamations of",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-19-18",
+   "word": "Compensate for",
+   "meaning": "To make up for a weakness or loss.",
+   "example": "Thicker walls can compensate for a colder climate.",
+   "form": "compensate for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-19-19",
+   "word": "Self-servingly",
+   "meaning": "In a way that benefits oneself unfairly.",
+   "example": "He read the unclear clause self-servingly.",
+   "form": "self-servingly",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-19-20",
+   "word": "Grudgingly",
+   "meaning": "Done with clear reluctance.",
+   "example": "The general grudgingly admitted the new way had worked.",
+   "form": "grudgingly",
+   "antonyms": [],
+   "synonyms": [
+    "unwillingly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-21",
+   "word": "Unfailingly",
+   "meaning": "Reliably, without ever falling short.",
+   "example": "The keeper lit the lamp unfailingly every night.",
+   "form": "unfailingly",
+   "antonyms": [],
+   "synonyms": [
+    "consistently"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-22",
+   "word": "Plentiful",
+   "meaning": "Available in large amounts.",
+   "example": "Water seems plentiful until a dry decade comes.",
+   "form": "plentiful",
+   "antonyms": [],
+   "synonyms": [
+    "abundant"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-23",
+   "word": "Rejection",
+   "meaning": "The act of refusing to accept something.",
+   "example": "A quick rejection of new ideas buries good thinking.",
+   "form": "rejection",
+   "antonyms": [],
+   "synonyms": [
+    "refusal"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-19-24",
+   "word": "Complacency about",
+   "meaning": "A smug satisfaction that ignores a real problem.",
+   "example": "Years of calm bred complacency about the flood defences.",
+   "form": "complacency about",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-19-25",
+   "word": "Inefficient",
+   "meaning": "Not making good use of time or resources.",
+   "example": "The old furnace was inefficient, losing heat up the chimney.",
+   "form": "inefficient",
+   "antonyms": [],
+   "synonyms": [
+    "wasteful"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Saving Knowledge: the Islamic Golden Age",
+  "subtitle": "Preserving, repairing, and what falls out of use",
+  "paragraphs": [
+   "There are moments in history when the knowledge of the past comes very close to being lost, and survives only because someone takes the trouble to *preserve* it. One of the largest such rescues took place more than a thousand years ago, across the Islamic world, and the scholars of Central Asia were at the heart of it.",
+   "When the ancient Greek and Persian empires fell, much of their learning in mathematics, medicine, astronomy, and philosophy was scattered and in danger of becoming *obsolete*, the texts decaying in forgotten libraries. From the eighth century onward, scholars working in Baghdad, Bukhara, Khwarazm, and other centres set out to gather these works, translate them into Arabic, and *restore* them to use. A great library in Baghdad, the House of Wisdom, became the most important *repository* of knowledge in the world, a place where books that might otherwise have become *defunct* were copied, corrected, and kept alive.",
+   "This was far more than copying. The scholars who did it were not content to *preserve* old knowledge unchanged; they tested it, corrected its errors, and built on it. A mathematician from Khwarazm, al-Khwarizmi, whose very name gives us the word algorithm, set out the rules of algebra so clearly that they have never become *outdated*. Ibn Sina, born near Bukhara, wrote a medical encyclopaedia so complete that European doctors were still using it five hundred years later, long after much else of that era had grown *outmoded*. Al-Biruni, another son of Khwarazm, measured the size of the earth and wrote with rare fairness about the lands and faiths around him.",
+   "What allowed this was a simple conviction: that knowledge is precious, worth the effort and expense of keeping. Where an earlier age might have let a difficult text decay, these scholars treated learning as something to *rehabilitate* and pass on, a *plentiful* inheritance to be added to rather than spent. Some chose to *abridge* the great works into shorter forms so that more people could study them, and a steady traffic of books moved between the cities of the Islamic world.",
+   "The debt the rest of the world owes to this is hard to overstate. When Europe began its own revival of learning centuries later, much of what it recovered came through these Arabic translations and the original work built around them. Greek thought that had nearly vanished returned to Europe by way of Baghdad, Bukhara, and Cordoba. A great deal of what later looked like European discovery was in fact knowledge that had been kept and improved elsewhere, then handed on.",
+   "The lesson belongs to the present as much as the past. Knowledge does not keep itself. It survives only where a society values it enough to *repair* what is damaged, store what is precious, and teach it to the next generation. The scholars of the Golden Age understood that, and the modern world still lives partly on what they chose to save."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The technology was not just old; it was entirely ___, with no parts made.",
+   "options": [
+    "relevant",
+    "obsolete",
+    "plentiful",
+    "illusory"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The inquiry was a ___ one, driven by scientists rather than officials.",
+   "options": [
+    "forensic",
+    "obsolete",
+    "defunct",
+    "inefficient"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The calm of those years proved ___, hiding failures underneath.",
+   "options": [
+    "plentiful",
+    "relevant",
+    "illusory",
+    "outmoded"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The aim was to ___ the original paintwork exactly, not improve it.",
+   "options": [
+    "preserve",
+    "renovate",
+    "abridge",
+    "restore"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Years of safe landings bred ___ schedules later blamed for the crash.",
+   "options": [
+    "confidentiality about",
+    "complacency about",
+    "proclamations of",
+    "rejection of"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The railway had been ___ for thirty years, its tracks long gone.",
+   "options": [
+    "repair",
+    "renovate",
+    "outdated",
+    "defunct"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The archive serves as a ___ for documents no one else can store.",
+   "options": [
+    "complacency",
+    "repository",
+    "rejection",
+    "confidentiality"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He ___ admitted his rival had made the stronger case.",
+   "options": [
+    "forensically",
+    "grudgingly",
+    "self-servingly",
+    "unfailingly"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The team delivered its report ___, on the same day for twelve years.",
+   "options": [
+    "inefficiently",
+    "self-servingly",
+    "grudgingly",
+    "unfailingly"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The whole system rests on ___ — patients speak honestly only in trust.",
+   "options": [
+    "confidentiality",
+    "proclamation",
+    "complacency",
+    "rejection"
+   ],
+   "answer": 0
+  }
+ ]
+}

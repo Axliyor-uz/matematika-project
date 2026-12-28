@@ -1,0 +1,415 @@
+{
+ "id": "st-33",
+ "part": "sat-words",
+ "set": 33,
+ "title": "The Silk Road: When the World Traded",
+ "words": [
+  {
+   "id": "st-33-01",
+   "word": "Impart",
+   "meaning": "To pass on knowledge or a quality.",
+   "example": "A good teacher imparts more than just facts.",
+   "form": "imparts",
+   "antonyms": [],
+   "synonyms": [
+    "pass on"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-02",
+   "word": "Disseminated",
+   "meaning": "Spread widely across many people or places.",
+   "example": "The news was disseminated through every village.",
+   "form": "disseminated",
+   "antonyms": [],
+   "synonyms": [
+    "spread"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-03",
+   "word": "Convey",
+   "meaning": "To pass on a message or feeling.",
+   "example": "Her face conveyed more than her words did.",
+   "form": "conveyed",
+   "antonyms": [],
+   "synonyms": [
+    "communicate"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-04",
+   "word": "Undertake",
+   "meaning": "To take on a task or duty.",
+   "example": "He agreed to undertake the long journey.",
+   "form": "undertake",
+   "antonyms": [],
+   "synonyms": [
+    "take on"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-05",
+   "word": "Ubiquitous",
+   "meaning": "Found everywhere.",
+   "example": "Plastic is now ubiquitous in the ocean.",
+   "form": "ubiquitous",
+   "antonyms": [],
+   "synonyms": [
+    "widespread"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-06",
+   "word": "Traverse",
+   "meaning": "To travel across an area.",
+   "example": "The route traverses the whole desert.",
+   "form": "traverses",
+   "antonyms": [],
+   "synonyms": [
+    "cross"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-07",
+   "word": "Transpose",
+   "meaning": "To swap the places of two things.",
+   "example": "He transposed two letters and spelled the word wrong.",
+   "form": "transposed",
+   "antonyms": [],
+   "synonyms": [
+    "swap"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-08",
+   "word": "Trade-off",
+   "meaning": "A balance between two things you cannot both have fully.",
+   "example": "There is a trade-off between speed and safety.",
+   "form": "trade-off",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-33-09",
+   "word": "Scatter",
+   "meaning": "To throw or spread in many directions.",
+   "example": "The wind scattered the leaves across the yard.",
+   "form": "scattered",
+   "antonyms": [],
+   "synonyms": [
+    "spread"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-10",
+   "word": "Reciprocity",
+   "meaning": "An exchange where both sides give and get.",
+   "example": "Trade runs on reciprocity between buyer and seller.",
+   "form": "reciprocity",
+   "antonyms": [],
+   "synonyms": [
+    "give and take"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-11",
+   "word": "Purchases",
+   "meaning": "Things bought.",
+   "example": "She kept the receipts for all her purchases.",
+   "form": "purchases",
+   "antonyms": [],
+   "synonyms": [
+    "buys"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-12",
+   "word": "Proliferate",
+   "meaning": "To spread or grow quickly in number.",
+   "example": "Cheap copies began to proliferate everywhere.",
+   "form": "proliferate",
+   "antonyms": [],
+   "synonyms": [
+    "multiply"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-13",
+   "word": "Prevalent",
+   "meaning": "Common; widely found.",
+   "example": "The belief was prevalent across the whole region.",
+   "form": "prevalent",
+   "antonyms": [],
+   "synonyms": [
+    "widespread"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-14",
+   "word": "Pervade",
+   "meaning": "To spread through every part of something.",
+   "example": "A smell of bread pervaded the house.",
+   "form": "pervaded",
+   "antonyms": [],
+   "synonyms": [
+    "fill"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-15",
+   "word": "Permeate",
+   "meaning": "To spread all through something.",
+   "example": "Fear permeated the whole town.",
+   "form": "permeated",
+   "antonyms": [],
+   "synonyms": [
+    "spread through"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-16",
+   "word": "Perform",
+   "meaning": "To carry out a task or action.",
+   "example": "The team performed the test twice.",
+   "form": "performed",
+   "antonyms": [],
+   "synonyms": [
+    "carry out"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-17",
+   "word": "Melodic",
+   "meaning": "Having a pleasant sound like a tune.",
+   "example": "The song had a soft, melodic line.",
+   "form": "melodic",
+   "antonyms": [],
+   "synonyms": [
+    "musical"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-18",
+   "word": "Mediated by",
+   "meaning": "Made possible or carried through by.",
+   "example": "The deal was mediated by a neutral country.",
+   "form": "mediated by",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-33-19",
+   "word": "Interchangeable with",
+   "meaning": "Able to be swapped with.",
+   "example": "The new part is interchangeable with the old.",
+   "form": "interchangeable with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-33-20",
+   "word": "Impartiality",
+   "meaning": "Fair treatment of all sides.",
+   "example": "A judge must show complete impartiality.",
+   "form": "impartiality",
+   "antonyms": [],
+   "synonyms": [
+    "fairness"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-21",
+   "word": "Hired",
+   "meaning": "Took someone on for paid work.",
+   "example": "They hired three new workers last week.",
+   "form": "hired",
+   "antonyms": [],
+   "synonyms": [
+    "employed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-22",
+   "word": "Disperse",
+   "meaning": "To scatter over a wide area.",
+   "example": "The crowd began to disperse after the rain.",
+   "form": "disperse",
+   "antonyms": [],
+   "synonyms": [
+    "scatter"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-33-23",
+   "word": "Dispassionate",
+   "meaning": "Calm and not swayed by feeling.",
+   "example": "She gave a dispassionate account of the events.",
+   "form": "dispassionate",
+   "antonyms": [],
+   "synonyms": [
+    "objective"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-24",
+   "word": "Diffusion",
+   "meaning": "The slow spread of something across an area.",
+   "example": "The diffusion of paper changed the world.",
+   "form": "diffusion",
+   "antonyms": [],
+   "synonyms": [
+    "spreading"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-33-25",
+   "word": "Apprentice",
+   "meaning": "A person learning a trade under an expert.",
+   "example": "The young apprentice watched the master closely.",
+   "form": "apprentice",
+   "antonyms": [],
+   "synonyms": [
+    "trainee"
+   ],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Silk Road: When the World Traded",
+  "subtitle": "How goods, and far more importantly ideas, travelled across Asia",
+  "paragraphs": [
+   "For most of history the fastest way for an idea to cross the world was to load it onto a camel. The Silk Road was not a single road but a web of routes that *traversed* the deserts and mountains of Asia, linking China in the east to Persia and the Mediterranean in the west, and Samarkand and Bukhara sat at its very centre. What moved along it changed the world, though not always in the way the traders intended.",
+   "The obvious cargo was goods: silk, of course, but also spices, gems, glass, and horses, carried thousands of miles and sold at each stage for a profit. Trade of this kind runs on *reciprocity*: each side has something the other wants, and the exchange leaves both better off. A merchant in Samarkand might *undertake* a journey of months, knowing that the goods he carried would *be interchangeable* for silver at the far end, and that the silver would buy goods to carry back. But the deeper story of the Silk Road is not the silk. It is everything that travelled alongside it without being sold. Religions were *disseminated* along the trade routes, carried by merchants and missionaries from one city to the next. Styles of art and music spread the same way, until certain motifs became *ubiquitous* from one end of Asia to the other. Knowledge moved with the caravans too, and a single technology could *permeate* a whole civilisation once it arrived.",
+   "The clearest example is paper. The skill of making it began in China and was, for centuries, a closely held secret. Then, through contact along the Silk Road, the knowledge reached Samarkand, where paper mills were built, and from there it began to *proliferate* westward across the Islamic world and eventually into Europe. A craft that had been confined to one country came to *pervade* the whole connected world, *mediated by* the traders who carried it. The spread of paper made the great libraries of the Golden Age possible; without that quiet movement of a single skill, much of what followed could not have happened.",
+   "This is what makes the Silk Road worth studying. Its real product was not any object but *diffusion* itself, the slow movement of ideas from the places that had them to the places that did not. An idea that one city could *impart* to the next would *disperse* along the whole network, until what had been local became *prevalent* everywhere. Cultures that never met directly still shaped one another across thousands of miles, each able to *convey* something of itself to the rest.",
+   "When the sea routes opened centuries later the overland Silk Road declined, and the cities that had grown rich on it lost their place at the centre of the world. But the pattern it set never really ended. The world has been exchanging goods and, far more importantly, ideas across great distances ever since, and Samarkand’s centuries as a crossroads are a reminder of how much of any culture is in fact borrowed, carried in from somewhere else by someone willing to make the journey."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A good teacher will ___ far more than a list of facts.",
+   "options": [
+    "perform",
+    "traverse",
+    "impart",
+    "scatter"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Plastic is now ___, turning up even in the deep ocean.",
+   "options": [
+    "melodic",
+    "ubiquitous",
+    "dispassionate",
+    "prevalent"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Trade runs on ___: each side gives and each side gets.",
+   "options": [
+    "trade-off",
+    "impartiality",
+    "diffusion",
+    "reciprocity"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "Cheap copies began to ___ in every market.",
+   "options": [
+    "traverse",
+    "proliferate",
+    "convey",
+    "undertake"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A smell of fresh bread ___ the whole house.",
+   "options": [
+    "pervaded",
+    "conveyed",
+    "undertook",
+    "hired"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "There is always a ___ between speed and safety.",
+   "options": [
+    "impartiality",
+    "trade-off",
+    "diffusion",
+    "reciprocity"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A judge must show complete ___ toward both sides.",
+   "options": [
+    "impartiality",
+    "spectacle",
+    "diffusion",
+    "reciprocity"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She gave a ___ account, free of any strong feeling.",
+   "options": [
+    "ubiquitous",
+    "melodic",
+    "dispassionate",
+    "prevalent"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The deal was ___ a neutral country trusted by both.",
+   "options": [
+    "performed by",
+    "scattered by",
+    "conveyed by",
+    "mediated by"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The slow ___ of paper changed how knowledge spread.",
+   "options": [
+    "diffusion",
+    "impartiality",
+    "reciprocity",
+    "spectacle"
+   ],
+   "answer": 0
+  }
+ ]
+}

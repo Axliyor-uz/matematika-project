@@ -1,0 +1,418 @@
+{
+ "id": "st-14",
+ "part": "sat-words",
+ "set": 14,
+ "title": "When a Country Changes Its Alphabet",
+ "words": [
+  {
+   "id": "st-14-01",
+   "word": "Orthodox",
+   "meaning": "Following accepted, traditional beliefs.",
+   "example": "The orthodox view held for decades that it had no cause.",
+   "form": "orthodox",
+   "antonyms": [],
+   "synonyms": [
+    "conventional"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-02",
+   "word": "Heterodox",
+   "meaning": "Going against accepted beliefs in a field.",
+   "example": "Her heterodox view was dismissed for years.",
+   "form": "heterodox",
+   "antonyms": [],
+   "synonyms": [
+    "unorthodox"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-03",
+   "word": "Conventional",
+   "meaning": "Following normal, expected practice.",
+   "example": "She left a conventional career to start a risky firm.",
+   "form": "conventional",
+   "antonyms": [],
+   "synonyms": [
+    "traditional"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-04",
+   "word": "Legitimacy",
+   "meaning": "The state of being lawful or properly accepted.",
+   "example": "A government that takes power by force lacks legitimacy at first.",
+   "form": "legitimacy",
+   "antonyms": [],
+   "synonyms": [
+    "validity"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-05",
+   "word": "Bohemian",
+   "meaning": "Living in an unusual, artistic way.",
+   "example": "The area’s bohemian feel lasted until rents rose.",
+   "form": "bohemian",
+   "antonyms": [],
+   "synonyms": [
+    "unconventional"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-06",
+   "word": "Illicit",
+   "meaning": "Not allowed by law or custom.",
+   "example": "The port’s quiet trade in illicit goods was well known.",
+   "form": "illicit",
+   "antonyms": [],
+   "synonyms": [
+    "illegal"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-07",
+   "word": "Iconoclastic",
+   "meaning": "Attacking long-held beliefs or institutions.",
+   "example": "Her iconoclastic idea rejected the field’s main rule.",
+   "form": "iconoclastic",
+   "antonyms": [],
+   "synonyms": [
+    "radical"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-08",
+   "word": "Customary",
+   "meaning": "Done according to usual practice.",
+   "example": "It is customary to send a note of thanks.",
+   "form": "customary",
+   "antonyms": [],
+   "synonyms": [
+    "usual"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-09",
+   "word": "Approved",
+   "meaning": "Officially accepted by the right authority.",
+   "example": "The drug was approved on the strength of two trials.",
+   "form": "approved",
+   "antonyms": [],
+   "synonyms": [
+    "endorsed"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-10",
+   "word": "Acquiesced",
+   "meaning": "Agreed to something without resisting.",
+   "example": "Outnumbered and tired, the group finally acquiesced.",
+   "form": "acquiesced",
+   "antonyms": [],
+   "synonyms": [
+    "gave in"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-11",
+   "word": "Irrelevant",
+   "meaning": "Not connected to the matter at hand.",
+   "example": "Half the data proved irrelevant to the question.",
+   "form": "irrelevant",
+   "antonyms": [],
+   "synonyms": [
+    "unrelated"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-12",
+   "word": "Amass in",
+   "meaning": "To gather a large amount within a place.",
+   "example": "Sediment can amass in a harbour very quickly.",
+   "form": "amass in",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-14-13",
+   "word": "Reluctantly",
+   "meaning": "In an unwilling way.",
+   "example": "The board reluctantly approved the merger.",
+   "form": "reluctantly",
+   "antonyms": [],
+   "synonyms": [
+    "unwillingly"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-14",
+   "word": "Identify",
+   "meaning": "To recognise and name what something is.",
+   "example": "Modern tests can identify a disease from a tiny sample.",
+   "form": "identify",
+   "antonyms": [],
+   "synonyms": [
+    "recognise"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-15",
+   "word": "Applicable",
+   "meaning": "Relevant and right for a situation.",
+   "example": "A rule for one sector is not always applicable to another.",
+   "form": "applicable",
+   "antonyms": [],
+   "synonyms": [
+    "relevant"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-16",
+   "word": "Remove",
+   "meaning": "To take something away.",
+   "example": "Surgeons can now remove a small tumour through a tiny cut.",
+   "form": "remove",
+   "antonyms": [],
+   "synonyms": [
+    "take away"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-17",
+   "word": "Enact",
+   "meaning": "To make a plan or law take effect.",
+   "example": "It took ten years to enact the reform.",
+   "form": "enact",
+   "antonyms": [],
+   "synonyms": [
+    "pass"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-18",
+   "word": "Omit",
+   "meaning": "To leave something out.",
+   "example": "To omit one clause can shift a lot of money.",
+   "form": "omit",
+   "antonyms": [],
+   "synonyms": [
+    "leave out"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-19",
+   "word": "Evade",
+   "meaning": "To avoid a duty or law in a sneaky way.",
+   "example": "Complex structures let some firms evade taxes.",
+   "form": "evade",
+   "antonyms": [],
+   "synonyms": [
+    "dodge"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-20",
+   "word": "Minimal",
+   "meaning": "Of the smallest possible amount.",
+   "example": "The surgery left a minimal scar.",
+   "form": "minimal",
+   "antonyms": [],
+   "synonyms": [
+    "least"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-21",
+   "word": "Indolence",
+   "meaning": "A habit of avoiding work; laziness.",
+   "example": "What looked like indolence was a refusal to rush.",
+   "form": "indolence",
+   "antonyms": [],
+   "synonyms": [
+    "laziness"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-22",
+   "word": "Abatement",
+   "meaning": "A reduction in strength or amount.",
+   "example": "The treaty promised an abatement of pollution.",
+   "form": "abatement",
+   "antonyms": [],
+   "synonyms": [
+    "reduction"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-23",
+   "word": "Aggregation",
+   "meaning": "The act of gathering separate parts into one.",
+   "example": "The site’s value lay in the aggregation of many sources.",
+   "form": "aggregation",
+   "antonyms": [],
+   "synonyms": [
+    "collection"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-14-24",
+   "word": "Dissonance",
+   "meaning": "A clash between things that do not fit.",
+   "example": "The dissonance between the words and the emails was clear.",
+   "form": "dissonance",
+   "antonyms": [],
+   "synonyms": [
+    "discord"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-14-25",
+   "word": "Conflated with",
+   "meaning": "Wrongly treated as the same as something else.",
+   "example": "Confidence is often conflated with skill.",
+   "form": "conflated with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "When a Country Changes Its Alphabet",
+  "subtitle": "Orthodoxy, reform, and the politics of writing",
+  "paragraphs": [
+   "An alphabet feels permanent. The letters you learned as a child seem as fixed as the language itself, and the idea of changing them sounds almost absurd, like changing the numbers. And yet Uzbekistan has changed its alphabet not once but several times in a single century, and the story of those changes says a great deal about how a deeply settled convention can be remade, and what it costs when it is.",
+   "For centuries the Uzbek language was written in the Arabic script, the *customary* and *orthodox* way to put the language on paper, bound up with religion and a long tradition of learning. In the 1920s that changed: the Arabic script was set aside for a Latin alphabet, a sharp break with what had been *conventional* for generations. The first change was a genuinely *iconoclastic* act, a deliberate departure from a sacred and long-established way of writing. Two decades later it changed again, this time to the Cyrillic script, the alphabet of Russian, formally *enacted* across the region and kept in use for the rest of the Soviet period. Then, after independence in 1991, the country began moving back toward a Latin alphabet once more.",
+   "Each of these changes was driven less by writers than by the larger forces of the day. A new script could be *approved* from above and made the only *legitimate* way to write, while the old one became, in official terms, something close to *illicit*. People did not always welcome the shifts; many *reluctantlyacquiesced*, learning the new letters because the schools, the newspapers, and the state offices required them, whatever they felt privately.",
+   "The cost of changing an alphabet is easy to miss until you see it. Each change cuts a generation off from what the one before it wrote. A young person who learns only the newest script cannot easily read the books, letters, and records of their grandparents, which now sit in a form they have no way to open. A whole library of a nation’s writing can become, in effect, locked, not destroyed but unreadable to those who come after, opening a quiet *dissonance* between a people and its own past.",
+   "Why, then, do countries do it? Because an alphabet is never only a technical tool. It is also a statement of who a people is and whom they wish to stand with. To take up the script of a powerful neighbour is to be drawn toward that neighbour’s world; to change it again is to declare a different belonging. The choice of letters becomes *conflated with* the choice of identity, and that is why such changes tend to come at moments of upheaval, when a society is deciding what it wants to be.",
+   "Uzbekistan’s long passage through four alphabets in a hundred years is, in that sense, a history of the country itself written in its changing letters. The lesson is not that one script is right and another wrong. It is that the most established convention a people has, the one thing that seems beyond changing, can be changed, and that doing so reaches far deeper than it first appears."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The network ran for years before the ___ trade beneath it was found.",
+   "options": [
+    "illicit",
+    "customary",
+    "conventional",
+    "orthodox"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Her ___ approach won no allies at first but later changed the field.",
+   "options": [
+    "applicable",
+    "approved",
+    "heterodox",
+    "customary"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The losing side eventually ___, though it hid its bitterness poorly.",
+   "options": [
+    "identified",
+    "enacted",
+    "evaded",
+    "acquiesced"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "A government that seizes power spends years seeking the ___ a vote would give.",
+   "options": [
+    "abatement",
+    "legitimacy",
+    "dissonance",
+    "indolence"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The structure was built to ___ the rules through sheer complexity.",
+   "options": [
+    "omit",
+    "identify",
+    "evade",
+    "enact"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Sending a thank-you note is ___, though younger people rarely do it.",
+   "options": [
+    "customary",
+    "applicable",
+    "illicit",
+    "heterodox"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The ___ between the firm’s promises and its targets was impossible to hide.",
+   "options": [
+    "abatement",
+    "dissonance",
+    "aggregation",
+    "indolence"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A writer who chooses to ___ whole years must expect readers to wonder why.",
+   "options": [
+    "remove",
+    "evade",
+    "enact",
+    "omit"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "What was once a ___ minority view is now the default assumption.",
+   "options": [
+    "heterodox",
+    "conventional",
+    "orthodox",
+    "customary"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The committee ___ extended the deadline, swayed by the cost of refusing.",
+   "options": [
+    "minimally",
+    "reluctantly",
+    "customarily",
+    "illicitly"
+   ],
+   "answer": 1
+  }
+ ]
+}

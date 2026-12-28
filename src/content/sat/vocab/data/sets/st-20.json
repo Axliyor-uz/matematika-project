@@ -1,0 +1,414 @@
+{
+ "id": "st-20",
+ "part": "sat-words",
+ "set": 20,
+ "title": "The Sea That Was Spent",
+ "words": [
+  {
+   "id": "st-20-01",
+   "word": "Waste",
+   "meaning": "To use something valuable in a wasteful way.",
+   "example": "Drip irrigation reduces water waste.",
+   "form": "waste",
+   "antonyms": [],
+   "synonyms": [
+    "squander"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-02",
+   "word": "Squander",
+   "meaning": "To use up something valuable for nothing.",
+   "example": "It is easier to squander trust than to build it.",
+   "form": "squander",
+   "antonyms": [],
+   "synonyms": [
+    "throw away"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-03",
+   "word": "Deplete",
+   "meaning": "To use up or greatly reduce a supply.",
+   "example": "Pumping too fast will deplete the ancient water store.",
+   "form": "deplete",
+   "antonyms": [],
+   "synonyms": [
+    "drain"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-04",
+   "word": "Decimate",
+   "meaning": "To destroy a large part of something.",
+   "example": "One new fungus can decimate a whole forest.",
+   "form": "decimate",
+   "antonyms": [],
+   "synonyms": [
+    "devastate"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-05",
+   "word": "Vestigial",
+   "meaning": "Left as a trace of something once useful.",
+   "example": "The bird’s tiny wings are vestigial.",
+   "form": "vestigial",
+   "antonyms": [],
+   "synonyms": [
+    "remnant"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-06",
+   "word": "Salvage",
+   "meaning": "To rescue something useful from loss.",
+   "example": "Engineers raced to salvage the data before the power died.",
+   "form": "salvage",
+   "antonyms": [],
+   "synonyms": [
+    "recover"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-07",
+   "word": "Preserved",
+   "meaning": "Kept safe in its original state.",
+   "example": "Buried in peat, the body was perfectly preserved.",
+   "form": "preserved",
+   "antonyms": [],
+   "synonyms": [
+    "protected"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-08",
+   "word": "Harming",
+   "meaning": "Causing damage to something.",
+   "example": "The pesticide was harming the bees it never targeted.",
+   "form": "harming",
+   "antonyms": [],
+   "synonyms": [
+    "damaging"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-09",
+   "word": "Detrimental",
+   "meaning": "Causing harm; having a bad effect.",
+   "example": "The change proved detrimental to morale.",
+   "form": "detrimental",
+   "antonyms": [],
+   "synonyms": [
+    "harmful"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-10",
+   "word": "Abolished",
+   "meaning": "Officially ended; put out of existence.",
+   "example": "The tax was abolished and quietly brought back later.",
+   "form": "abolished",
+   "antonyms": [],
+   "synonyms": [
+    "ended"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-11",
+   "word": "Emissary for",
+   "meaning": "A person sent to act on behalf of another.",
+   "example": "She served as an emissary for a divided coalition.",
+   "form": "emissary for",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": true
+  },
+  {
+   "id": "st-20-12",
+   "word": "Dwindling",
+   "meaning": "Slowly becoming smaller or fewer.",
+   "example": "With the river dwindling, cities planned to ration water.",
+   "form": "dwindling",
+   "antonyms": [],
+   "synonyms": [
+    "shrinking"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-13",
+   "word": "Situated",
+   "meaning": "Placed in a particular location.",
+   "example": "The observatory is situated on the driest peak.",
+   "form": "situated",
+   "antonyms": [],
+   "synonyms": [
+    "located"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-14",
+   "word": "Constantly",
+   "meaning": "Without stopping or changing.",
+   "example": "The reef is constantly built and worn away at once.",
+   "form": "constantly",
+   "antonyms": [],
+   "synonyms": [
+    "continually"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-15",
+   "word": "Fearfully",
+   "meaning": "In a way driven by fear.",
+   "example": "The villagers watched the smoking mountain fearfully.",
+   "form": "fearfully",
+   "antonyms": [],
+   "synonyms": [
+    "anxiously"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-16",
+   "word": "Continuously",
+   "meaning": "Without any break over time.",
+   "example": "The vent has erupted continuously for thousands of years.",
+   "form": "continuously",
+   "antonyms": [],
+   "synonyms": [
+    "without pause"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-17",
+   "word": "Obtrusive",
+   "meaning": "Very noticeable in an unwelcome way.",
+   "example": "The new sign was so obtrusive that neighbours complained.",
+   "form": "obtrusive",
+   "antonyms": [],
+   "synonyms": [
+    "intrusive"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-18",
+   "word": "Expansive",
+   "meaning": "Covering a wide area or range.",
+   "example": "The reform’s expansive wording gave regulators wide power.",
+   "form": "expansive",
+   "antonyms": [],
+   "synonyms": [
+    "broad"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-19",
+   "word": "Extemporaneous",
+   "meaning": "Done without preparation; on the spot.",
+   "example": "Her extemporaneous remarks moved the room.",
+   "form": "extemporaneous",
+   "antonyms": [],
+   "synonyms": [
+    "impromptu"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-20",
+   "word": "Inconsolable",
+   "meaning": "Too sad to be comforted.",
+   "example": "The town was inconsolable after the accident.",
+   "form": "inconsolable",
+   "antonyms": [],
+   "synonyms": [
+    "heartbroken"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-21",
+   "word": "Reacts to",
+   "meaning": "Responds to something.",
+   "example": "The immune system reacts to a known germ much faster.",
+   "form": "reacts to",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-20-22",
+   "word": "Argues with",
+   "meaning": "Disputes or challenges a position.",
+   "example": "The book essentially argues with an earlier famous theory.",
+   "form": "argues with",
+   "antonyms": [],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "st-20-23",
+   "word": "Renounce",
+   "meaning": "To formally give up a claim or right.",
+   "example": "The heir chose to renounce the title and all it held.",
+   "form": "renounce",
+   "antonyms": [],
+   "synonyms": [
+    "give up"
+   ],
+   "top300": false
+  },
+  {
+   "id": "st-20-24",
+   "word": "Headstrong",
+   "meaning": "Determined to do things one’s own way.",
+   "example": "Too headstrong to take advice, the captain sailed on.",
+   "form": "headstrong",
+   "antonyms": [],
+   "synonyms": [
+    "wilful"
+   ],
+   "top300": true
+  },
+  {
+   "id": "st-20-25",
+   "word": "Meddlesome",
+   "meaning": "Inclined to interfere in others’ affairs.",
+   "example": "A meddlesome board drives away the people it hires.",
+   "form": "meddlesome",
+   "antonyms": [],
+   "synonyms": [
+    "interfering"
+   ],
+   "top300": true
+  }
+ ],
+ "passage": {
+  "title": "The Sea That Was Spent",
+  "subtitle": "The Aral, and what it means to lose something too big to lose",
+  "paragraphs": [
+   "A hundred years ago the Aral Sea was one of the largest lakes on earth, an *expansive* body of water *situated* between two deserts and fed by two great rivers. Today most of it is gone. What happened to it is one of the clearest warnings the modern world has produced about what it means to *squander* a resource that looks too big to lose.",
+   "The rivers that fed the sea were turned aside to water enormous cotton fields. Year after year more water was taken than the rivers could spare, until the inflow could no longer keep pace with what the sun drew back. Slowly, then quickly, the sea began *dwindling*. Each season *depleted* it a little more, the shoreline retreating until fishing boats sat on dry sand miles from any water. The cost was not only the water. As the sea shrank it left a plain of salt and dust laced with the chemicals that had run off the fields for decades, *harming* the health of everyone downwind. The fishing towns that had lived on the sea for generations were *decimated*: their harbours dried and their fleets left to rust. A way of life built over centuries was, in effect, quietly *abolished*. What makes the Aral such a hard lesson is how ordinary each decision was. No one set out to destroy a sea. Each year’s diversion seemed reasonable on its own, and the harm, though *detrimental*, was gradual and easy to weigh lightly against the season’s harvest. The water was treated as something to *waste* freely because it had always been there, and by the time the loss was undeniable the damage had compounded beyond easy repair.",
+   "In recent years there have been real efforts to *salvage* what remains. A dam across the northern basin has held back enough water to bring one part of the sea back, and a small, *vestigial* fishing trade has returned to its shores. There the water is rising again, and what has been *preserved* of the old life is slowly recovering.",
+   "But the great southern sea is, for now, beyond saving. Its bed lies open to the wind, a desert where a sea once was. The Aral does not need to be called a tragedy to teach its lesson. It is enough to say plainly what it shows: that a shared resource taken faster than it can be replaced will not last simply because it is large, and that the bill for using it carelessly comes due, in full, to the people who live closest to it."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "A single drought can ___ a herder’s livestock in months.",
+   "options": [
+    "decimate",
+    "abolish",
+    "salvage",
+    "deplete"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The snake’s tiny hidden pelvis is ___, left from four-legged ancestors.",
+   "options": [
+    "inconsolable",
+    "vestigial",
+    "expansive",
+    "dwindling"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Her best speech was ___, given without notes when the speaker was late.",
+   "options": [
+    "extemporaneous",
+    "expansive",
+    "headstrong",
+    "meddlesome"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The side that built a big lead went on to ___ it and lose.",
+   "options": [
+    "abolish",
+    "deplete",
+    "squander",
+    "decimate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The long hours proved ___ to focus, eroding the work quietly.",
+   "options": [
+    "obtrusive",
+    "detrimental",
+    "expansive",
+    "vestigial"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "A ___ board that questions every hire destroys local judgement.",
+   "options": [
+    "inconsolable",
+    "headstrong",
+    "extemporaneous",
+    "meddlesome"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "She chose to ___ her citizenship rather than obey an unjust law.",
+   "options": [
+    "renounce",
+    "salvage",
+    "abolish",
+    "deplete"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "With options ___ and time short, they accepted poor terms.",
+   "options": [
+    "obtrusive",
+    "dwindling",
+    "expansive",
+    "continuously"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "Once the ship had sunk, the priority was to ___ the cargo.",
+   "options": [
+    "squander",
+    "deplete",
+    "waste",
+    "salvage"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The new signage was so ___ that three neighbours complained.",
+   "options": [
+    "expansive",
+    "extemporaneous",
+    "obtrusive",
+    "vestigial"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -34,14 +34,15 @@ import { difficultyLevel, domainTone, testTitle } from "./meta";
 import { Modal, pillButton } from "./modal";
 import { Pips } from "./pips";
 import { attempts, customTests, sessions, useStore } from "./store";
+import { SatVocabularies } from "./vocab/teaser";
 
 type Labels = Dictionary["teacher"]["sat"];
 const fill = (s: string, n: number | string) => s.replace("{n}", String(n));
 const TONE = "var(--color-mod-violet)";
 
 /**
- * The teacher's SAT page: what the adaptive test is, the tests (samples and
- * the teacher's own), the question bank they come from, and recent results.
+ * The teacher's SAT page: what the adaptive test is, the English words, the tests
+ * (samples and the teacher's own), the question bank they come from, and recent results.
  */
 export function SatHub({
   labels: L,
@@ -50,6 +51,7 @@ export function SatHub({
   runBase,
   resultBase,
   diagnosisHref,
+  vocabHref,
 }: {
   labels: Labels;
   domainTitle: Record<SatDomain, string>;
@@ -57,6 +59,7 @@ export function SatHub({
   runBase: string;
   resultBase: string;
   diagnosisHref: string;
+  vocabHref: string;
 }) {
   const mine = useStore(customTests);
   const history = useStore(attempts);
@@ -107,6 +110,8 @@ export function SatHub({
           <Flow L={L} />
         </div>
       </section>
+
+      <SatVocabularies L={L.vocab} href={vocabHref} />
 
       {/* Tests */}
       <section aria-labelledby="sat-tests">

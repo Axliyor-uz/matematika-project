@@ -1,0 +1,448 @@
+{
+ "id": "cp-13",
+ "part": "college-panda",
+ "set": 13,
+ "title": "Weary with Toil: Interpreting Human Nature in Sonnet 27",
+ "words": [
+  {
+   "id": "cp-13-01",
+   "word": "Swath",
+   "meaning": "A long strip or area of something",
+   "example": "The farmer cut a wide swath through the field, leaving a neat row of wheat behind him.",
+   "form": "swath",
+   "antonyms": [
+    "Fragment",
+    "Patch"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-02",
+   "word": "Dabble",
+   "meaning": "To try an activity in a casual way",
+   "example": "He likes to dabble in painting, though he’s not ready to call himself an artist just yet.",
+   "form": "dabble",
+   "antonyms": [
+    "Specialize",
+    "Master"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-03",
+   "word": "Earnest",
+   "meaning": "Sincere and serious",
+   "example": "His earnest apology made it clear he truly regretted his mistake",
+   "form": "earnest",
+   "antonyms": [
+    "Insincere",
+    "Flippant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-04",
+   "word": "Vitality",
+   "meaning": "Life, energy, and strength",
+   "example": "The dancer’s vitality was contagious, filling the entire room with excitement.",
+   "form": "vitality",
+   "antonyms": [
+    "Lethargy",
+    "Weakness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-05",
+   "word": "Mimic",
+   "meaning": "To imitate or copy (someone’s actions or words)",
+   "example": "The parrot loved to mimic his owner, repeating everything in a high-pitched voice.",
+   "form": "mimic",
+   "antonyms": [
+    "Differ",
+    "Originate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-06",
+   "word": "Agitate",
+   "meaning": "1) To make someone troubled or nervous 2) To campaign for something in public",
+   "example": "The loud noises outside began to agitate the baby, who started to cry.",
+   "form": "agitate",
+   "antonyms": [
+    "Calm",
+    "Soothe"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-07",
+   "word": "Practical",
+   "meaning": "Likely to succeed or be effective in real circumstances, relating to actual experience rather than knowledge only",
+   "example": "His practical solution to the problem saved time and effort, proving his experience was valuable",
+   "form": "practical",
+   "antonyms": [
+    "Impractical",
+    "Theoretical"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-08",
+   "word": "Ominous",
+   "meaning": "Suggesting something unpleasant will happen",
+   "example": "The dark clouds looked ominous, hinting at a storm on the way",
+   "form": "ominous",
+   "antonyms": [
+    "Bright",
+    "Promising"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-09",
+   "word": "Dominion",
+   "meaning": "1) Control over a country or people 2) The land that belongs to a ruler",
+   "example": "The king’s dominion stretched across vast lands, but his people lived peacefully.",
+   "form": "dominion",
+   "antonyms": [
+    "Submission",
+    "Subordination"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-10",
+   "word": "Pretense",
+   "meaning": "A false display, an attempt to deceive",
+   "example": "Under the pretense of being friendly, he gathered information for his own gain.",
+   "form": "pretense",
+   "antonyms": [
+    "Honesty",
+    "Sincerity"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-11",
+   "word": "Egocentric",
+   "meaning": "Thinking only of oneself; self-centered",
+   "example": "His egocentric attitude made him forget that his friends also had opinions and feelings.",
+   "form": "egocentric",
+   "antonyms": [
+    "Altruistic",
+    "Selfless"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-12",
+   "word": "Exploit",
+   "meaning": "To make full use of (a resource), to use (a person) in an unfair or selfish way",
+   "example": "The company was criticized for exploiting its workers, offering low pay for long hours.",
+   "form": "exploiting",
+   "antonyms": [
+    "Support",
+    "Nurture"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-13",
+   "word": "Comprise",
+   "meaning": "To consist of or to be made up of",
+   "example": "The team comprises players from five different countries, making it truly international.",
+   "form": "comprises",
+   "antonyms": [
+    "Exclude",
+    "Lack"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-14",
+   "word": "Plight",
+   "meaning": "A dangerous, difficult, or otherwise unfortunate situation",
+   "example": "The plight of the stranded hikers was worsened by the sudden snowstorm",
+   "form": "plight",
+   "antonyms": [
+    "Blessing",
+    "Advantage"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-15",
+   "word": "Exemplify",
+   "meaning": "To be a typical example of something",
+   "example": "His work ethic exemplified what it means to be a dedicated student.",
+   "form": "exemplified",
+   "antonyms": [
+    "Misrepresent",
+    "Distort"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-16",
+   "word": "Momentous",
+   "meaning": "Very important (in reference to a decision or event)",
+   "example": "The signing of the peace treaty was a momentous event in the nation’s history.",
+   "form": "momentous",
+   "antonyms": [
+    "Trivial",
+    "Unimportant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-17",
+   "word": "Reverberate",
+   "meaning": "To continue to be heard; to echo repeatedly",
+   "example": "The sound of the bell reverberated through the empty halls, filling the space with a low hum.",
+   "form": "reverberated",
+   "antonyms": [
+    "Mute",
+    "Silence"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-18",
+   "word": "Paternal",
+   "meaning": "Behaving or feeling as a father does toward his child",
+   "example": "His paternal instincts kicked in when he saw the child lost in the store, and he immediately offered help.",
+   "form": "paternal",
+   "antonyms": [
+    "Maternal",
+    "Distant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-19",
+   "word": "Lament",
+   "meaning": "To express sadness and regret about something",
+   "example": "She lamented the loss of her favorite necklace, which had sentimental value.",
+   "form": "lamented",
+   "antonyms": [
+    "Celebrate",
+    "Rejoice"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-20",
+   "word": "Mediation",
+   "meaning": "The process by which someone tries to end a disagreement by helping the two sides to talk about and agree on a solution",
+   "example": "The mediation between the two companies helped resolve the dispute without going to court",
+   "form": "mediation",
+   "antonyms": [
+    "Dispute",
+    "Argument"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-21",
+   "word": "Miser",
+   "meaning": "Someone who has a great desire to possess money and hates to spend it",
+   "example": "The old miser refused to part with a single coin, even though he had more money than he could ever use",
+   "form": "miser",
+   "antonyms": [
+    "Spender",
+    "Philanthropist"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-22",
+   "word": "Supple",
+   "meaning": "Bending or able to be bent easily; not stiff; flexible",
+   "example": "The gymnast’s supple body allowed her to perform moves most people could only dream of",
+   "form": "supple",
+   "antonyms": [
+    "Rigid",
+    "Stiff"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-23",
+   "word": "Oblivious",
+   "meaning": "Not aware of what is happening around you",
+   "example": "He was so engrossed in his book that he was oblivious to the chaos happening around him.",
+   "form": "oblivious",
+   "antonyms": [
+    "Aware",
+    "Attentive"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-24",
+   "word": "Sullen",
+   "meaning": "Silent and unpleasant; depressed; gloomy",
+   "example": "After losing the game, he sat in sullen silence, refusing to talk to anyone",
+   "form": "sullen",
+   "antonyms": [
+    "Cheerful",
+    "Joyful"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-13-25",
+   "word": "Imperative",
+   "meaning": "1) Extremely important or urgent 2) Something that needs to be done immediately",
+   "example": "It’s imperative that we finish the project by Friday, or we’ll miss the deadline.",
+   "form": "imperative",
+   "antonyms": [
+    "Optional",
+    "Unimportant"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Weary with Toil: Interpreting Human Nature in Sonnet 27",
+  "subtitle": null,
+  "paragraphs": [
+   "Shakespeare’s Sonnet 27 serves as a profound exploration of human nature, casting a *swath* of insight across the themes of love, duty, and the burden of thought. This poem not only *comprises* the depth of nighttime contemplations but also *exemplifies* the inner conflict experienced by the weary soul.",
+   "As the poet journeys through the dark, his mind *agitates* with thoughts of the distant beloved, a process devoid of any *pretense* but filled with a raw and *earnest* emotion. The imagery employed by Shakespeare *mimics* the physical exhaustion tied to mental toil, reflecting a universal *plight* of those who love deeply. Each line *reverberate* with the weight of solitude, enhancing the *vitality* of the speaker’s internal dialogue, which is as vivid and active as the day despite the body's rest.",
+   "In this sonnet, the use of the *sullen* night as a backdrop is not just a setting—it is an *ominous* symbol of the *dominion* that thoughts wield over the mind. The poet’s ideas travel (or *dabble*) through shadows, highlighting his separation not only from his beloved but also from the peace that darkness typically brings. This separation becomes a *momentous* metaphor for the isolation felt by those caught between their duties and their desires.",
+   "The poet's *lament* for his state—*earnestly* yearning yet bound by the constraints of his reality—captures a *paternal* aspect of Shakespeare's voice, guiding the reader through the complex emotions that accompany love and responsibility. The *miser* within each human, hoarding time and energy, becomes especially *egocentric*, prioritizing personal grief and fatigue over the potential joys that await in rest and reunion.",
+   "Shakespeare’s skillful *mediation* between the themes of love, duty, and contemplation makes Sonnet 27 a *practical* yet profound piece. The speaker’s journey through the *supple* corridors of his own consciousness, where he is simultaneously *oblivious* to the world yet acutely aware of his internal dilemma, serves as an *imperative* reflection on the human condition. His mental voyage *exploits* the theme of weariness, using it to delve deep into the essence of human emotional and psychological experiences.",
+   "As the sonnet closes, the *ominous* tone and the *sullen* imagery *reverberate* beyond the lines, leaving readers to ponder the *imperative* truth about human nature: that we are often caught in a battle between what we must do and what we desire, a timeless and universal struggle that Shakespeare masterfully captures and conveys.",
+   "This exploration within Sonnet 27 is not just an artistic depiction but a mirror reflecting the often *miser* realities of our passions and the incessant demands they place on our souls. Through Shakespeare’s eyes, we see the intricate dance of light and shadow that shapes our understanding of ourselves and each other in the world’s unending night."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The tornado left a wide ___ of destruction across the farmland, with a long strip of ruined crops and debris. The path of damage was visible for miles.",
+   "options": [
+    "swath",
+    "plight",
+    "dominion",
+    "mediation"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She likes to ___ in painting from time to time, though she never takes it too seriously. Her casual approach to the hobby keeps it fun and low-pressure.",
+   "options": [
+    "exploit",
+    "lament",
+    "dabble",
+    "comprise"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His ___ dedication to his studies impressed everyone around him. He took his schoolwork seriously and always put in his best effort.",
+   "options": [
+    "egocentric",
+    "ominous",
+    "earnest",
+    "sullen"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "After recovering from her illness, she regained her usual ___ and was full of life again. Her energy and strength made everyone around her feel more optimistic.",
+   "options": [
+    "swath",
+    "pretense",
+    "dominion",
+    "vitality"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The child loved to ___ his teacher, copying her exact words and gestures during class. His playful imitation made everyone laugh.",
+   "options": [
+    "lament",
+    "exploit",
+    "mimic",
+    "mediate"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The dark clouds rolling in gave the sky an ___ appearance, making everyone feel uneasy. It looked as if a storm was about to hit.",
+   "options": [
+    "paternal",
+    "ominous",
+    "practical",
+    "supple"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The king’s ___ stretched over several regions, giving him control of vast lands and people. His rule extended far beyond the borders of his castle.",
+   "options": [
+    "sullen",
+    "pretense",
+    "swath",
+    "dominion"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His apology felt insincere, like a ___ to hide his true intentions. The false display only made people more suspicious of his motives.",
+   "options": [
+    "vitality",
+    "pretense",
+    "plight",
+    "lament"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The company was eager to ___ every possible advantage from the new software, using it to increase profits and efficiency. Their focus was on maximizing every resource.",
+   "options": [
+    "mimic",
+    "comprise",
+    "exploit",
+    "lament"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The refugees’ ___ was heartbreaking, as they struggled to find food and shelter in dangerous conditions. Their unfortunate situation gained worldwide attention.",
+   "options": [
+    "dominion",
+    "pretense",
+    "swath",
+    "plight"
+   ],
+   "answer": 3
+  }
+ ]
+}

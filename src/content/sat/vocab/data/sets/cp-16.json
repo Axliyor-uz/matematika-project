@@ -1,0 +1,448 @@
+{
+ "id": "cp-16",
+ "part": "college-panda",
+ "set": 16,
+ "title": "Stones of Time: Unearthing the Architectural Wonders of Ancient Civilizations",
+ "words": [
+  {
+   "id": "cp-16-01",
+   "word": "Conducive",
+   "meaning": "Providing the right conditions for something to happen or exist; to help bring about",
+   "example": "The quiet library was conducive to studying, allowing him to focus without distractions.",
+   "form": "conducive",
+   "antonyms": [
+    "Inhibitive",
+    "Unfavorable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-02",
+   "word": "Reserved",
+   "meaning": "Tending to keep feelings or thoughts private; quiet",
+   "example": "She was reserved during the meeting, listening carefully but not sharing her opinions.",
+   "form": "reserved",
+   "antonyms": [
+    "Outgoing",
+    "Expressive"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-03",
+   "word": "Medley",
+   "meaning": "A mixture of different things",
+   "example": "The chef prepared a medley of vegetables, blending flavors from around the world.",
+   "form": "medley",
+   "antonyms": [
+    "Uniformity",
+    "Similarity"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-04",
+   "word": "Advocate",
+   "meaning": "1) To support an idea 2) A person who publicly supports an idea",
+   "example": "She is a strong advocate for animal rights, often speaking at rallies to raise awareness.",
+   "form": "advocate",
+   "antonyms": [
+    "Oppose",
+    "Critic"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-05",
+   "word": "Undulate",
+   "meaning": "To move with a smooth, wavelike motion",
+   "example": "The flags undulated in the breeze, creating a mesmerizing display",
+   "form": "undulated",
+   "antonyms": [
+    "Stiffen",
+    "Stabilize"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-06",
+   "word": "Magnitude",
+   "meaning": "1) The great size or importance of something 2) The extent or degree of something",
+   "example": "The magnitude of the earthquake was so great that buildings across the city were damaged",
+   "form": "magnitude",
+   "antonyms": [
+    "Insignificance",
+    "Smallness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-07",
+   "word": "Aggrandize",
+   "meaning": "To make someone more powerful or important",
+   "example": "The company’s new advertising campaign was designed to aggrandize its CEO as a visionary leader.",
+   "form": "aggrandize",
+   "antonyms": [
+    "Belittle",
+    "Diminish"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-08",
+   "word": "Pummel",
+   "meaning": "To hit someone or something repeatedly",
+   "example": "The boxer pummeled his opponent with a series of rapid punches, securing his victory.",
+   "form": "pummeled",
+   "antonyms": [
+    "Pat",
+    "Soothe"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-09",
+   "word": "Timid",
+   "meaning": "Easily frightened; shy",
+   "example": "The timid puppy hid behind the couch whenever a loud noise startled him",
+   "form": "timid",
+   "antonyms": [
+    "Bold",
+    "Confident"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-10",
+   "word": "Bias",
+   "meaning": "An unfair personal opinion that influences your judgment",
+   "example": "His bias against certain groups clouded his ability to make fair decisions.",
+   "form": "bias",
+   "antonyms": [
+    "Fairness",
+    "Impartiality"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-11",
+   "word": "Refine",
+   "meaning": "To improve something by making small changes",
+   "example": "The artist refined her painting, adding details that made it more realistic",
+   "form": "refined",
+   "antonyms": [
+    "Deteriorate",
+    "Worsen"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-12",
+   "word": "Oscillate",
+   "meaning": "To swing back and forth",
+   "example": "The fan oscillated, cooling different parts of the room as it moved",
+   "form": "oscillated",
+   "antonyms": [
+    "Stabilize",
+    "Steady"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-13",
+   "word": "Esteem",
+   "meaning": "Respect and admiration for someone",
+   "example": "He was held in high esteem by his colleagues for his dedication and hard work.",
+   "form": "esteem",
+   "antonyms": [
+    "Disrespect",
+    "Contempt"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-14",
+   "word": "Displace",
+   "meaning": "To force something or someone out of its usual or original place",
+   "example": "The flood displaced many families, forcing them to leave their homes",
+   "form": "displaced",
+   "antonyms": [
+    "Settle",
+    "Anchor"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-15",
+   "word": "Pulpit",
+   "meaning": "A raised platform in a church from which the preacher speaks",
+   "example": "The preacher delivered his sermon from the pulpit, his voice echoing through the church",
+   "form": "pulpit",
+   "antonyms": [
+    "Floor",
+    "Audience"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-16",
+   "word": "Ingenious",
+   "meaning": "Clever, original, and inventive (in reference to a person)",
+   "example": "His ingenious solution to the problem impressed everyone in the room",
+   "form": "ingenious",
+   "antonyms": [
+    "Unimaginative",
+    "Ordinary"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-17",
+   "word": "Constitute",
+   "meaning": "To be the parts that form something",
+   "example": "The committee constitutes members from various departments to ensure fair representation.",
+   "form": "constitutes",
+   "antonyms": [
+    "Dismantle",
+    "Ruin"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-18",
+   "word": "Insatiable",
+   "meaning": "Impossible to satisfy",
+   "example": "His insatiable appetite for knowledge meant he was always reading or asking questions.",
+   "form": "insatiable",
+   "antonyms": [
+    "Satisfied",
+    "Content"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-19",
+   "word": "Volition",
+   "meaning": "The power to make one’s own decisions",
+   "example": "She left the company of her own volition, deciding it was time to pursue new opportunities.",
+   "form": "volition",
+   "antonyms": [
+    "Coercion",
+    "Compulsion"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-20",
+   "word": "Relish",
+   "meaning": "To like or enjoy something",
+   "example": "He relished every bite of the delicious meal, savoring the flavors.",
+   "form": "relished",
+   "antonyms": [
+    "Dislike",
+    "Detest"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-21",
+   "word": "Facilitate",
+   "meaning": "To make (an action or process) possible or easier",
+   "example": "The new software will facilitate communication between the teams, making collaboration more efficient.",
+   "form": "facilitate",
+   "antonyms": [
+    "Hinder",
+    "Block"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-22",
+   "word": "Threshold",
+   "meaning": "The level or point at which something starts",
+   "example": "They were on the threshold of a scientific breakthrough, with only a few more experiments to go.",
+   "form": "threshold",
+   "antonyms": [
+    "End",
+    "Conclusion"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-23",
+   "word": "Reform",
+   "meaning": "To make changes in something in order to improve it",
+   "example": "The government promised to reform the education system to provide better opportunities for students.",
+   "form": "reform",
+   "antonyms": [
+    "Worsen",
+    "Deteriorate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-24",
+   "word": "Sneer",
+   "meaning": "To make a facial expression that shows disapproval or disrespect",
+   "example": "He sneered at his rival, showing his contempt for the competitor’s success.",
+   "form": "sneered",
+   "antonyms": [
+    "Smile",
+    "Praise"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-16-25",
+   "word": "Profound",
+   "meaning": "1) Intense, extreme 2) Requiring deep thought",
+   "example": "His speech left a profound impact on the audience, moving many to tears.",
+   "form": "profound",
+   "antonyms": [
+    "Superficial",
+    "Shallow"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "Stones of Time: Unearthing the Architectural Wonders of Ancient Civilizations",
+  "subtitle": null,
+  "paragraphs": [
+   "Recent archaeological findings have continued to *facilitate* our understanding of ancient civilizations, uncovering structures that *constitute* a direct link to our past. Each discovery acts as a *threshold* into a world long gone, revealing the *magnitude* of human achievement and the architectural *medley* that characterized ancient societies.",
+   "The sites, often hidden beneath earth and vegetation, *oscillate* between the realms of myth and reality until unearthed. Once exposed, these findings offer a *profound* insight into the civilizations that shaped them. The artifacts and ruins, from the grand temples to the utilitarian homes, *aggrandize* the societies that built them, showcasing an *ingenious* use of materials and techniques tailored to their environments.",
+   "Archaeologists, acting as both *advocates* and stewards of these cultural treasures, work in conditions that are rarely *conducive* to preservation. Their efforts *refine* our understanding of how ancient people lived, worshiped, and governed. For example, the discovery of a *pulpit* in an ancient city square might *reform* previous theories about political and religious life in that society.",
+   "However, this field of study is not without its *biases*. Some scholars may *sneer* at interpretations that challenge established views, displaying a *timid* approach to new ideas. Nonetheless, the *insatiable* curiosity of most researchers drives the field forward, uncovering *reserved* secrets that *undulate* through the sands of time.",
+   "The *relish* with which these findings are received by the public often depends on the narrative crafted by archaeologists. It is their *esteem* for the subject that helps *displace* outdated notions and paves the way for new understanding. Each artifact, no matter how small, adds to the *medley* of evidence that can either *pummel* old ideas or give rise to new ones.",
+   "In their quest to uncover the secrets of the past, archaeologists must remain mindful of their own *volition*, ensuring that their interpretations are both respectful and accurate. The *oscillate* nature of archaeological interpretation, swaying between different theories and evidences, mirrors the very civilizations they study, which were themselves subject to change and evolution.",
+   "In conclusion, the architectural history revealed through these archaeological efforts offers a *profound* connection to our ancestors. As we *aggrandize* their achievements, we also learn valuable lessons about human creativity and resilience, qualities that are timeless and continue to inspire us today. Each new discovery is a reminder of the rich tapestry of human history and the unending quest to understand our place within it."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The quiet library provided a ___ environment for studying, helping students focus without distractions. The peaceful atmosphere was perfect for concentrating.",
+   "options": [
+    "reserved",
+    "profound",
+    "conducive",
+    "timid"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Though he was friendly, he remained ___ about his personal life, preferring to keep his thoughts and feelings private. His quiet nature made him seem mysterious.",
+   "options": [
+    "oscillating",
+    "reserved",
+    "ingenious",
+    "insatiable"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The dish was a ___ of flavors, combining sweet, savory, and spicy elements into one delicious meal. The mixture of ingredients created a unique taste.",
+   "options": [
+    "medley",
+    "bias",
+    "oscillation",
+    "esteem"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "She became a strong ___ for environmental protection, constantly speaking out in favor of policies that would preserve nature. Her support helped raise awareness.",
+   "options": [
+    "displacer",
+    "pummel",
+    "sneer",
+    "advocate"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The snake seemed to ___ as it moved across the sand, its body forming smooth, wavelike motions. Its fluid movement was mesmerizing to watch.",
+   "options": [
+    "oscillate",
+    "pummel",
+    "undulate",
+    "refine"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "The earthquake was of such great ___ that it was felt hundreds of miles away, causing widespread damage. Its size and impact were shocking.",
+   "options": [
+    "volition",
+    "magnitude",
+    "threshold",
+    "bias"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The CEO used his position to ___ his own reputation, making himself seem more important and powerful than he really was. His efforts to boost his image were obvious.",
+   "options": [
+    "aggrandize",
+    "refine",
+    "advocate",
+    "displace"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "The boxer continued to ___ his opponent until the referee stopped the fight, delivering blow after blow with no mercy. His repeated hits overwhelmed his rival.",
+   "options": [
+    "sneer",
+    "oscillate",
+    "pummel",
+    "relish"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "His ___ for his mentor was clear from the way he always spoke highly of her. His deep respect and admiration were obvious to everyone.",
+   "options": [
+    "magnitude",
+    "bias",
+    "threshold",
+    "esteem"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The speaker’s message was ___, requiring the audience to think deeply about their own lives and values. The intensity and depth of his words left everyone in thoughtful silence.",
+   "options": [
+    "profound",
+    "reserved",
+    "timid",
+    "conducive"
+   ],
+   "answer": 0
+  }
+ ]
+}

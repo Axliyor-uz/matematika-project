@@ -1,0 +1,446 @@
+{
+ "id": "cp-03",
+ "part": "college-panda",
+ "set": 3,
+ "title": "The River's Gift: Change and Tradition in the Heart of the Village",
+ "words": [
+  {
+   "id": "cp-03-01",
+   "word": "Paucity",
+   "meaning": "Poverty, scarcity",
+   "example": "The paucity of snacks at the party led to a fierce competition over the last slice of pizza",
+   "form": "paucity",
+   "antonyms": [
+    "Abundance",
+    "Plentifulness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-02",
+   "word": "Ephemeral",
+   "meaning": "Temporary, short-lived",
+   "example": "His enthusiasm for working out was ephemeral—lasting just long enough to post about it on social media",
+   "form": "ephemeral",
+   "antonyms": [
+    "Permanent",
+    "Lasting"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-03",
+   "word": "Prompt",
+   "meaning": "To cause (someone) to take a course of action",
+   "example": "The sight of chocolate cake promptly caused him to break his diet with zero hesitation",
+   "form": "promptly",
+   "antonyms": [
+    "Discourage",
+    "Deter"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-04",
+   "word": "Reverence",
+   "meaning": "Deep respect for someone or something",
+   "example": "He showed great reverence for his grandma’s cooking, bowing before every plate of lasagna like it was a royal feast",
+   "form": "reverence",
+   "antonyms": [
+    "Disrespect",
+    "Scorn"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-05",
+   "word": "Disparity",
+   "meaning": "A great difference",
+   "example": "The disparity between his baking skills and his sister’s was obvious when his cookies looked like rocks and hers like art",
+   "form": "disparity",
+   "antonyms": [
+    "Similarity",
+    "Equality"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-06",
+   "word": "Dispassionate",
+   "meaning": "Not influenced by strong emotion, fair-minded",
+   "example": "As the judge, she remained dispassionate, even when the defendant made a very emotional argument about losing his last donut",
+   "form": "dispassionate",
+   "antonyms": [
+    "Emotional",
+    "Biased"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-07",
+   "word": "Phenomenon",
+   "meaning": "A noteworthy occurrence or situation",
+   "example": "The sudden appearance of a double rainbow after the storm was such a phenomenon that everyone stopped to take selfies with it",
+   "form": "phenomenon",
+   "antonyms": [
+    "Ordinary",
+    "Normality"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-08",
+   "word": "Boast",
+   "meaning": "To brag, to show off",
+   "example": "He boasted so much about his new car that his friends started pretending they couldn’t hear him",
+   "form": "boasted",
+   "antonyms": [
+    "Humble",
+    "Conceal"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-09",
+   "word": "Irksome",
+   "meaning": "Irritating, annoying",
+   "example": "The irksome sound of his neighbor’s endless lawn mowing made him wish grass would just stop growing",
+   "form": "irksome",
+   "antonyms": [
+    "Pleasant",
+    "Agreeable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-10",
+   "word": "Allude",
+   "meaning": "To suggest or call attention to indirectly, to make a reference to something",
+   "example": "She alluded to the surprise party by “accidentally” mentioning how much she loved cake in every conversation",
+   "form": "alluded",
+   "antonyms": [
+    "State Directly",
+    "Declare"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-11",
+   "word": "Omnipotence",
+   "meaning": "Having unlimited or great power",
+   "example": "He felt a sense of omnipotence when he finally found the TV remote, as if he could control the whole universe",
+   "form": "omnipotence",
+   "antonyms": [
+    "Powerlessness",
+    "Weakness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-12",
+   "word": "Provoke",
+   "meaning": "To cause a reaction or emotion (usually anger); to trigger",
+   "example": "His joke about pineapple on pizza provoked a heated debate that threatened to divide the whole group of friends",
+   "form": "provoked",
+   "antonyms": [
+    "Pacify",
+    "Calm"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-13",
+   "word": "Indulge",
+   "meaning": "To allow oneself to enjoy the pleasure of",
+   "example": "He decided to indulge in a whole tub of ice cream after a long day of pretending to eat salads.",
+   "form": "indulge",
+   "antonyms": [
+    "Abstain",
+    "Deny"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-14",
+   "word": "Entrenched",
+   "meaning": "Firmly established and unlikely to change",
+   "example": "His entrenched belief that socks and sandals were the height of fashion would not be swayed by any amount of ridicule",
+   "form": "entrenched",
+   "antonyms": [
+    "Flexible",
+    "Unstable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-15",
+   "word": "Inherent",
+   "meaning": "Built-in, existing in something as a permanent or essential characteristic",
+   "example": "His inherent love of naps made him the best couch tester in the world",
+   "form": "inherent",
+   "antonyms": [
+    "Acquired",
+    "External"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-16",
+   "word": "Vernacular",
+   "meaning": "Everyday informal language, local dialect",
+   "example": "He quickly picked up the local vernacular, casually saying “y’all” after just one day in Texas.",
+   "form": "vernacular",
+   "antonyms": [
+    "Formal Language",
+    "Literary Language"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-17",
+   "word": "Inquisition",
+   "meaning": "Interrogation, questioning",
+   "example": "His mom’s inquisition about his missing homework felt more intense than a detective show",
+   "form": "inquisition",
+   "antonyms": [
+    "Neglect",
+    "Ignorance"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-18",
+   "word": "Anecdote",
+   "meaning": "A short personal story",
+   "example": "He told an amusing anecdote about the time he accidentally walked into the wrong Zoom meeting—and stayed for an hour",
+   "form": "anecdote",
+   "antonyms": [
+    "Epic",
+    "Long Narrative"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-19",
+   "word": "Malign",
+   "meaning": "Evil in nature, harmful",
+   "example": "The villain’s malign plot to steal all the world’s ice cream was met with global outrage",
+   "form": "malign",
+   "antonyms": [
+    "Benevolent",
+    "Kind"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-20",
+   "word": "Anomaly",
+   "meaning": "Oddity, something that is not normal",
+   "example": "His punctuality was such an anomaly that everyone asked if he was feeling okay when he arrived on time",
+   "form": "anomaly",
+   "antonyms": [
+    "Normality",
+    "Usualness"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-21",
+   "word": "Inhibit",
+   "meaning": "To hold someone or something back, to suppress, to prevent",
+   "example": "His fear of public speaking inhibited him from raising his hand in class, even when he knew all the answers",
+   "form": "inhibited",
+   "antonyms": [
+    "Encourage",
+    "Allow"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-22",
+   "word": "Mutable",
+   "meaning": "Changeable",
+   "example": "His mutable schedule meant that nobody ever knew when he’d actually show up",
+   "form": "mutable",
+   "antonyms": [
+    "Fixed",
+    "Stable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-23",
+   "word": "Petty",
+   "meaning": "1) Of little importance 2) Caring too much about trivial matters",
+   "example": "The argument over whose turn it was to pick a movie was so petty that even the dog rolled his eyes",
+   "form": "petty",
+   "antonyms": [
+    "Significant",
+    "Important"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-24",
+   "word": "Avid",
+   "meaning": "Passionate about something",
+   "example": "He was such an avid collector of rare comic books that he could smell a first edition from a mile away.",
+   "form": "avid",
+   "antonyms": [
+    "Indifferent",
+    "Apathetic"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-03-25",
+   "word": "Invoke",
+   "meaning": "To call on or refer to something",
+   "example": "He tried to invoke the “5-second rule” after dropping his sandwich, but it was too late—the dog already had it",
+   "form": "invoke",
+   "antonyms": [
+    "Dismiss",
+    "Ignore"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The River's Gift: Change and Tradition in the Heart of the Village",
+  "subtitle": null,
+  "paragraphs": [
+   "In a quaint village, known for its *reverence* and traditions, there existed a noticeable *disparity* between the old and the young. The elders often *indulged* in recounting *anecdotes* that spoke of the village's history and the *phenomenon* of the mystical river that was said to change its course at will—showcasing the *mutable* manner of nature itself.",
+   "One day, during an annual gathering, the village chief decided to *boast* about the community’s recent achievements. However, his speech was met with *dispassionate* reactions from the younger attendees, who found his tales *irksome* and overly traditional. They were more *avid* in their desire for progress and change, often *provoking* discussions that would *invoke* the idea of *omnipotence*—not of gods, but of human innovation and science.",
+   "The *entrenched* views of the older generation were challenged when a young villager presented an idea to harness the river's power for electricity. The elders, fearing the *anomaly* this project represented, sought to *inhibit* any actions that might disrupt their *inherent* traditions. The village became a ground for an *inquisition*, not of the religious kind, but one that questioned the veracity and intentions behind the young villager's proposal.",
+   "The young innovator, undeterred, used the *vernacular* of the village to *allude* to ancient scriptures that supported change and adaptation. Despite the *petty* objections raised by a few, the proposal was eventually accepted. This decision was *prompt* by the *paucity* of resources, making it clear that the *ephemeral* solutions of the past were no longer viable.",
+   "As the project began, the village saw the *malign* effects of resistance wane. The river, once a symbol of unpredictability, became a testament to the community's ability to adapt and thrive. The project not only brought light to their homes but also illuminated minds, reinforcing the idea that reverence for the past and the courage to *embrace* the future are not mutually exclusive."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "Due to the ___ of resources in the region, many families struggled to access clean water. The scarcity of this vital resource led to widespread concern.",
+   "options": [
+    "reverence",
+    "boast",
+    "disparity",
+    "paucity"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The cherry blossoms in Japan are famous for their ___ beauty, blooming for just a short period each year. Visitors travel from all over to witness this fleeting display.",
+   "options": [
+    "dispassionate",
+    "entrenched",
+    "irksome",
+    "ephemeral"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The teacher’s praise seemed to ___ the student into working even harder. The encouragement pushed the student to complete the project ahead of time.",
+   "options": [
+    "allude",
+    "prompt",
+    "provoke",
+    "inhibit"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The monks showed great ___ during their ceremony, bowing their heads in deep respect. Their admiration for their spiritual leader was clear in their actions.",
+   "options": [
+    "boast",
+    "paucity",
+    "reverence",
+    "anomaly"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "There is a significant ___ in income between the richest and poorest individuals in the country. This gap has led to discussions about economic reform.",
+   "options": [
+    "disparity",
+    "anecdote",
+    "vernacular",
+    "mutable"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "Although the movie was meant to entertain, the constant advertisements became ___. Many in the audience found the interruptions annoying and distracting.",
+   "options": [
+    "ephemeral",
+    "reverence",
+    "irksome",
+    "boast"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "During her speech, the politician chose to ___ her past achievements without going into much detail. This indirect reference highlighted her success without being overtly boastful.",
+   "options": [
+    "boast",
+    "indulge",
+    "provoke",
+    "allude"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The dictator’s sense of ___ was evident in his belief that he could control every aspect of his citizens’ lives. He ruled with the confidence of someone who believed himself to be all-powerful.",
+   "options": [
+    "phenomenon",
+    "omnipotence",
+    "irksome",
+    "entrenched"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The coach’s harsh criticism seemed to ___ the team, causing them to lose motivation. Instead of inspiring them, his words made the players doubt themselves.",
+   "options": [
+    "prompt",
+    "inhibit",
+    "indulge",
+    "boast"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "He was so ___ about his new promotion that he couldn’t stop talking about it at every opportunity. His constant bragging annoyed his coworkers.",
+   "options": [
+    "indulge",
+    "allude",
+    "boast",
+    "irksome"
+   ],
+   "answer": 2
+  }
+ ]
+}

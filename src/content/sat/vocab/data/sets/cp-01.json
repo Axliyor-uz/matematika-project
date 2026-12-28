@@ -1,0 +1,425 @@
+{
+ "id": "cp-01",
+ "part": "college-panda",
+ "set": 1,
+ "title": "The Architectural Dance: Understanding Planetary Formation",
+ "words": [
+  {
+   "id": "cp-01-01",
+   "word": "Erratic",
+   "meaning": "Unpredictable, inconsistent, irregular",
+   "example": "His erratic dance moves were so unpredictable that even the DJ couldn’t keep up with the beat",
+   "form": "erratic",
+   "antonyms": [
+    "Predictable"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-02",
+   "word": "Secluded",
+   "meaning": "Hard to reach, hidden away",
+   "example": "The WiFi signal was so bad in the secluded cabin that they had to make friends with the squirrels just for entertainment",
+   "form": "secluded",
+   "antonyms": [
+    "Accessible"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-03",
+   "word": "Fluctuate",
+   "meaning": "To rise and fall irregularly",
+   "example": "His mood fluctuates like the stock market — happy when he gets pizza, but plummeting when it runs out.",
+   "form": "fluctuates",
+   "antonyms": [
+    "Stabilize"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-04",
+   "word": "Exalt",
+   "meaning": "To praise, to worship",
+   "example": "She exalted her coffee maker every morning, whispering, “You are my hero,” as it brewed her life-saving caffeine",
+   "form": "exalted",
+   "antonyms": [
+    "Criticize"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-05",
+   "word": "Admonish",
+   "meaning": "To warn or scold someone",
+   "example": "The cat was admonished for knocking over the vase, but its smug face said, “I regret nothing!”",
+   "form": "admonished",
+   "antonyms": [
+    "Praise"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-06",
+   "word": "Abrupt",
+   "meaning": "Sudden, unexpected, without warning",
+   "example": "His abrupt decision to cut his hair at 3 a.m. left him looking like a porcupine in a windstorm.",
+   "form": "abrupt",
+   "antonyms": [
+    "Gradual"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-07",
+   "word": "Content",
+   "meaning": "Satisfied",
+   "example": "After eating an entire pizza by himself, he was so content that even the thought of dessert couldn’t move him.",
+   "form": "content",
+   "antonyms": [
+    "Discontent"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-08",
+   "word": "Eccentric",
+   "meaning": "Uncommon, strange",
+   "example": "His eccentric habit of wearing socks over his shoes made people think he was either a genius or just really confused",
+   "form": "eccentric",
+   "antonyms": [
+    "Conventional"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-09",
+   "word": "Mired",
+   "meaning": "Stuck in mud",
+   "example": "She was so mired in paperwork that even a bulldozer wouldn’t be able to dig her out of her office.",
+   "form": "mired",
+   "antonyms": [
+    "Free"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-10",
+   "word": "Colloquial",
+   "meaning": "Used in casual conversation",
+   "example": "His speech was so full of colloquial slang that even his grandma said, “Bruh, I don’t understand you.”",
+   "form": "colloquial",
+   "antonyms": [
+    "Formal"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-11",
+   "word": "Reconcile",
+   "meaning": "Settle one’s differences, make compatible, bring back to peace",
+   "example": "They finally reconciled after their epic debate over whether pineapple belongs on pizza. Spoiler: It doesn’t",
+   "form": "reconciled",
+   "antonyms": [
+    "Estrange"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-12",
+   "word": "Alienate",
+   "meaning": "To cause someone to feel isolated or lonely",
+   "example": "His decision to start every conversation with a detailed history of traffic lights quickly alienated all his friends",
+   "form": "alienated",
+   "antonyms": [
+    "Befriend"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-13",
+   "word": "Distinguish",
+   "meaning": "To tell the difference between",
+   "example": "He could barely distinguish between his identical twin brothers until one started wearing neon green socks every day.",
+   "form": "distinguish",
+   "antonyms": [
+    "Confuse"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-14",
+   "word": "Adequate",
+   "meaning": "Sufficient, enough, acceptable",
+   "example": "His cooking skills were adequate—let’s just say the fire alarm got a workout, but the pizza wasn’t that burnt.",
+   "form": "adequate",
+   "antonyms": [
+    "Inadequate"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-15",
+   "word": "Contend",
+   "meaning": "1) To deal with someone or something 2) To claim or state a belief confidently",
+   "example": "He contended with his alarm clock every morning as if it was a fierce battle between sleep and reality.",
+   "form": "contended",
+   "antonyms": [
+    "Surrender"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-16",
+   "word": "Skeptical",
+   "meaning": "Having doubts",
+   "example": "She was skeptical about the “miracle” face cream that claimed to make her look 20 years younger overnight.",
+   "form": "skeptical",
+   "antonyms": [
+    "Trusting"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-17",
+   "word": "Enfranchise",
+   "meaning": "To give the right to vote",
+   "example": "The town held a parade to celebrate when they finally enfranchised the local raccoons… though they immediately voted for more trash cans.",
+   "form": "enfranchised",
+   "antonyms": [
+    "Disenfranchise",
+    "enslave"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-18",
+   "word": "Sophisticated",
+   "meaning": "1) Having a lot of worldly experience and knowledge 2) Complicated",
+   "example": "His sophisticated taste in cheese made him the only person who actually knew what “gorgonzola” was at the party.",
+   "form": "sophisticated",
+   "antonyms": [
+    "naive"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-19",
+   "word": "Radical",
+   "meaning": "1) Thorough, complete, extensive 2) Fundamental, essential 3) Revolutionary, extreme",
+   "example": "His radical idea to solve all the world’s problems by making every Friday “Free Ice Cream Day” was met with mixed reviews, mostly from lactose-intolerant folks",
+   "form": "radical",
+   "antonyms": [
+    "Conservative"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-20",
+   "word": "Formulate",
+   "meaning": "To create or think up",
+   "example": "She formulated a foolproof plan to sneak past her dog—step one: tiptoe; step two: realize dogs can hear everything",
+   "form": "formulated",
+   "antonyms": [
+    "Destroy"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-21",
+   "word": "Attest",
+   "meaning": "To confirm or verify",
+   "example": "He could attest to the fact that eating 10 tacos in one sitting was not a good life decision.",
+   "form": "attest",
+   "antonyms": [
+    "Deny"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-22",
+   "word": "Vexing",
+   "meaning": "Annoying, irritating",
+   "example": "The constant buzzing of the fly around his head was so vexing that he considered giving it a name just to yell at it properly.",
+   "form": "vexing",
+   "antonyms": [
+    "Pleasing"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-23",
+   "word": "Unassuming",
+   "meaning": "Humble, low-key",
+   "example": "The unassuming librarian turned out to be a ninja in her free time, proving you can’t judge a book by its cover",
+   "form": "unassuming",
+   "antonyms": [
+    "Arrogant"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-24",
+   "word": "Coerce",
+   "meaning": "To pressure or force someone to do something",
+   "example": "He coerced his little brother into trading his chocolate bar for a carrot by promising it was “just as tasty.” It wasn’t.",
+   "form": "coerced",
+   "antonyms": [
+    "Persuade (gently)"
+   ],
+   "synonyms": [],
+   "top300": false
+  },
+  {
+   "id": "cp-01-25",
+   "word": "Adept",
+   "meaning": "Very skilled at something",
+   "example": "She was so adept at parallel parking that she could fit a bus into a space meant for a bicycle.",
+   "form": "adept",
+   "antonyms": [
+    "Inept",
+    "mediocre",
+    "amateur"
+   ],
+   "synonyms": [],
+   "top300": false
+  }
+ ],
+ "passage": {
+  "title": "The Architectural Dance: Understanding Planetary Formation",
+  "subtitle": null,
+  "paragraphs": [
+   "The formation of planets is a process that has long *vexed* and fascinated astronomers and astrophysicists alike. This celestial phenomenon begins within the *secluded* depths of stellar nurseries—vast clouds of gas and dust *mired* in the gravity of newly forming stars. As these clouds *fluctuate* under gravitational forces, clumps of matter start to coalesce, setting the stage for planet formation.",
+   "In these early stages, tiny particles collide and stick together, a process both *erratic* and *radical* in its nature. Over time, these particles grow into larger bodies known as planetesimals, which are *adept* at gathering more mass due to their increased gravitational pull. It’s a process that *attests* to the *sophisticated* dance of cosmic forces, where each action and reaction can lead to the birth of a world.",
+   "As these planetesimals gather more material, their growth becomes more *abrupt*, *coercing* neighboring debris into a growing planetary body. This phase is *alienating* for smaller objects that are pushed away or absorbed, leaving behind a *secluded* proto-planet that gradually clears its orbit. The *eccentric* behaviors of these emerging planets are crucial as they *contend* with residual gas and debris to carve out their definitive paths.",
+   "Astronomers *exalt* these processes, using *colloquial* terms like \"cosmic snowballs\" or \"protoplanetary ballet\" to describe them. They remain *skeptical*, however, about our current understanding, always pushing for more data to *reconcile* theories with observable evidence. This ongoing quest to *distinguish* the specifics of planetary genesis highlights both the *adequate* and inadequate aspects of our current knowledge.",
+   "*Sophisticated* simulations and observations from telescopes allow scientists to *formulate* models that explain how serene discs of gas and dust can transform into vibrant planetary systems. These systems, often *unassuming* in their early stages, may eventually evolve to *enfranchise* environments capable of supporting life, a testament to the *inevitable* progression from simplicity to complexity.",
+   "As the scientific community continues to delve deeper into the mysteries of planetary formation, there remains a need to *reconcile* the discrepancies between theoretical predictions and empirical observations. Senior researchers often *admonish* younger scientists to approach these anomalies with a critical eye, warning that a failure to rigorously test and challenge existing theories could *alienate* the field from foundational scientific principles. Moreover, the data itself can sometimes seem to *coerce* a change in long-standing beliefs or theories, pushing the boundaries of what is known and expanding the horizons of our cosmic understanding. This dynamic interaction ensures that the study of planetary formation evolves continually, preventing any single hypothesis from stagnating without due consideration."
+  ]
+ },
+ "quiz": [
+  {
+   "question": "The weather was so ___ that no one could predict if the picnic would be rained out. The constant changes made it hard to plan anything outdoors.",
+   "options": [
+    "content",
+    "erratic",
+    "adequate",
+    "unassuming"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The old house was ___ deep in the woods, making it the perfect hideaway for those seeking privacy. Few people ever ventured that far into the forest.",
+   "options": [
+    "eccentric",
+    "vexing",
+    "secluded",
+    "radical"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "Stock prices tend to ___ throughout the day, with values rising and falling unpredictably. Investors need to be prepared for these constant changes.",
+   "options": [
+    "alienate",
+    "fluctuate",
+    "coerce",
+    "reconcile"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "The community gathered to ___ their leader, showing their admiration with songs and speeches. His contributions were widely recognized and celebrated.",
+   "options": [
+    "contend",
+    "admonish",
+    "distinguish",
+    "exalt"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "The teacher had to ___ the students for not completing their homework on time. Her warning made it clear they needed to be more responsible.",
+   "options": [
+    "attest",
+    "coerce",
+    "reconcile",
+    "admonish"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His departure from the meeting was so ___ that no one had time to ask him any questions. The sudden exit caught everyone by surprise.",
+   "options": [
+    "eccentric",
+    "abrupt",
+    "erratic",
+    "vexing"
+   ],
+   "answer": 1
+  },
+  {
+   "question": "She was ___ with her meal, feeling satisfied with the delicious food. She leaned back in her chair with a smile.",
+   "options": [
+    "vexing",
+    "skeptical",
+    "alienate",
+    "content"
+   ],
+   "answer": 3
+  },
+  {
+   "question": "His ___ clothing choices often drew attention, as he preferred to wear mismatched patterns and bright colors. People found his style both strange and intriguing.",
+   "options": [
+    "eccentric",
+    "secluded",
+    "erratic",
+    "coerce"
+   ],
+   "answer": 0
+  },
+  {
+   "question": "After the heavy rain, the tractor became ___ in the field and couldn’t move. The mud made it impossible to get the wheels out.",
+   "options": [
+    "unassuming",
+    "radical",
+    "mired",
+    "vexing"
+   ],
+   "answer": 2
+  },
+  {
+   "question": "He prefers using ___ expressions when talking to friends, opting for casual, everyday language instead of formal speech. It makes the conversation feel more relaxed.",
+   "options": [
+    "radical",
+    "colloquial",
+    "adequate",
+    "skeptical"
+   ],
+   "answer": 1
+  }
+ ]
+}
